@@ -42,7 +42,7 @@
       <canon id="論語-子罕-03-01">○子曰。麻冕。禮也。今也純。儉。吾從衆。</canon>
       <commentary id="論語-子罕-03-01-C01" commentator="朱熹">麻冕。緇<annotation type="sound">莊持反</annotation>布冠也。純。絲也。儉。謂省約。緇布冠。以三十升布爲之。升。八十縷<annotation type="sound">隴主反</annotation>。則其經二千四百縷矣。細密難成。不如用絲之省約。</commentary>
       <sub_commentary id="論語-子罕-03-01-C01-S01" commentator="朱熹">朱子曰。八十縷爲升。古尺一幅。只闊二尺二寸。如深衣用十五升布。已似如今極細絹一般。這處又曉未得。古尺又短於今尺。若盡一千二百縷。須是一幅。闊不止二尺二寸方得。</sub_commentary>
-      <sub_commentary id="論語-子罕-03-01-C01-S02" commentator="胡安國">○胡氏曰。麻。績麻爲布。冕。冠上板也。謂之緇布冠者。染布爲赤黑色也。冠者。首服之總名。冕者。冠中之別號。禮。朝服十五升。冠倍之。鄭註。八十縷爲升。升字當爲登。登。成也。</sub_commentary>
+      <sub_commentary id="論語-子罕-03-01-C01-S02" commentator="胡寅">○胡氏曰。麻。績麻爲布。冕。冠上板也。謂之緇布冠者。染布爲赤黑色也。冠者。首服之總名。冕者。冠中之別號。禮。朝服十五升。冠倍之。鄭註。八十縷爲升。升字當爲登。登。成也。</sub_commentary>
       <sub_commentary id="論語-子罕-03-01-C01-S03" commentator="饒魯">○雙峯饒氏曰。前漢書食貨志。周布幅廣二尺二寸。程子言古尺。僅當今五寸五分弱。如此則二尺一寸。只是今一尺二寸爾。却用二千四百縷爲經。是一寸布。用二百經也。其細密難成可知。</sub_commentary>
     </hanmun_text>
   </text_unit>
@@ -66,13 +66,13 @@
       <canon id="論語-子罕-04-01">○子絶四。毋意毋必毋固毋我。</canon>
       <commentary id="論語-子罕-04-01-C01" commentator="朱熹">絶。無之盡者。毋。史記作無。是也。意。私意也。</commentary>
       <sub_commentary id="論語-子罕-04-01-C01-S01" commentator="">程子曰。意是發動處。意發而當。卽是理也。發而不當。是私意也。問聖人莫是任理而不任意否。曰。是。</sub_commentary>
-      <sub_commentary id="論語-子罕-04-01-C01-S02" commentator="胡安國">○胡氏曰。理本於天。意出於己。大學以誠意爲言。蓋好善惡惡。一有不實。則所謂意者爲私意。意不可以孤行。必根於理而後可。此獨以意言。卽私心之發也。</sub_commentary>
+      <sub_commentary id="論語-子罕-04-01-C01-S02" commentator="胡寅">○胡氏曰。理本於天。意出於己。大學以誠意爲言。蓋好善惡惡。一有不實。則所謂意者爲私意。意不可以孤行。必根於理而後可。此獨以意言。卽私心之發也。</sub_commentary>
       <commentary id="論語-子罕-04-01-C02" commentator="朱熹">必。期必也。固。執滯也。我。私己也。四者相爲終始。</commentary>
       <sub_commentary id="論語-子罕-04-01-C02-S01" commentator="趙順孫">趙氏曰。四者。分之則各爲一事。合之則相爲終始。</sub_commentary>
       <commentary id="論語-子罕-04-01-C03" commentator="朱熹">起於意。遂於必。</commentary>
       <sub_commentary id="論語-子罕-04-01-C03-S01" commentator="">遂。謂將成而勢不容已。</sub_commentary>
       <commentary id="論語-子罕-04-01-C04" commentator="朱熹">留於固。而成於我也。蓋意必常在事前。固我常在事後。</commentary>
-      <sub_commentary id="論語-子罕-04-01-C04-S01" commentator="胡安國">胡氏曰。意必在方有作爲之先。故曰事前。固我在已有作爲之後。故曰事後。</sub_commentary>
+      <sub_commentary id="論語-子罕-04-01-C04-S01" commentator="胡寅">胡氏曰。意必在方有作爲之先。故曰事前。固我在已有作爲之後。故曰事後。</sub_commentary>
       <commentary id="論語-子罕-04-01-C05" commentator="朱熹">至於我又生意。則物欲牽引。循環不窮矣。</commentary>
       <sub_commentary id="論語-子罕-04-01-C05-S01" commentator="范祖禹">華陽范氏曰。私意動於內而係於事。則有必。必則守而不移。故有固。固則不能忘己。故有我。是三者皆出於意。故意爲之先。○問意如何毋得。朱子曰。凡事順理。則意自正。毋意者。主理而言。不順理。則只是自家私意。○問意必固我。曰。意。是初創如此。有私意。便到那必處。必。便到固滯不通處。固。便到有我之私處。○凡人做事。必先起意。不問理之是非。必期欲事成而已。事旣成。是非得失已定。又復執滯不化。是之謂固。三者只成就得一箇我。及至我之根源愈大。少間三者又從這裏生出。意又生必。必又生固。固又歸宿於我。○必者迎之於前。固者滯之於後。意是爲惡先鋒。我是爲惡成就。此四字。如元亨利貞循環不已。但元亨利貞是好事。此是不好事。貞是好底成就。我是惡厎成就。○無意者。渾然天理。不任私意。無必者。隨事順理。不先期必也。無固者。過而不留。無所凝滯也。無我者。大同於物。不私一身也。四者始於意。而行於必。留於固。而成於我。必之時淺。固之時長。意是始。我是終。固必在中間。一節重似一節也。</sub_commentary>
       <sub_commentary id="論語-子罕-04-01-C05-S02" commentator="黃淵">○黃氏曰。卽事而言。其別有四。以心而論。其本則一。天理流行。廓然大公。物各付物。泊然順應。此心如鑑空水止。而一毫之繫累。無所容焉。此其所以自始至終。而絶無四者之病也。</sub_commentary>
@@ -251,7 +251,7 @@
     <hanmun_text>
       <canon id="論語-子罕-11-01">○子疾病。子路使門人。爲臣。</canon>
       <commentary id="論語-子罕-11-01-C01" commentator="朱熹">夫子時已去位。無家臣。子路欲以家臣。治其喪。其意實尊聖人。而未知所以尊也。</commentary>
-      <sub_commentary id="論語-子罕-11-01-C01-S01" commentator="胡安國">胡氏曰。此必夫子失司寇之後。未致其事之前也。若夢奠。則子路死於衛久矣。大夫老而致仕後得從其列。無家臣者。無祿故也。</sub_commentary>
+      <sub_commentary id="論語-子罕-11-01-C01-S01" commentator="胡寅">胡氏曰。此必夫子失司寇之後。未致其事之前也。若夢奠。則子路死於衛久矣。大夫老而致仕後得從其列。無家臣者。無祿故也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子罕-11-02">
@@ -290,7 +290,7 @@
   <text_unit id="論語集註大全-子罕-13-01">
     <hanmun_text>
       <canon id="論語-子罕-13-01">○子欲居九夷。</canon>
-      <commentary id="論語-子罕-13-01-C01" commentator="朱熹">東方之夷有九種<annotation type="sound">上聲。</annotation><annotation commentator="" type="gloss">○後漢東夷傳夷。有九種曰。畎夷。于夷。方夷。黃夷。白夷。赤夷。玄夷。風夷。陽夷。○九種見書旅獒。</annotation>欲居之者。亦乘桴浮海之意</commentary>
+      <commentary id="論語-子罕-13-01-C01" commentator="朱熹">東方之夷有九種<annotation type="sound">上聲。</annotation><annotation type="gloss">○後漢東夷傳夷。有九種曰。畎夷。于夷。方夷。黃夷。白夷。赤夷。玄夷。風夷。陽夷。○九種見書旅獒。</annotation>欲居之者。亦乘桴浮海之意</commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子罕-13-02">
@@ -311,7 +311,7 @@
       <sub_commentary id="論語-子罕-14-01-C01-S01" commentator="朱熹">朱子曰。是時王迹熄而詩亡。其存者謬亂失次。孔子自衛反魯。復得之他國以歸。定著爲三百五篇。於是雅頌各得其所。</sub_commentary>
       <sub_commentary id="論語-子罕-14-01-C01-S02" commentator="張栻">○南軒張氏曰。聖人未刪詩以前。篇章交錯。不以其序者亦多矣。故反魯之後。然後樂正。雅頌各得其所。獨擧雅頌。蓋其大者耳。</sub_commentary>
       <sub_commentary id="論語-子罕-14-01-C01-S03" commentator="陳淳">○陳氏曰。不及風者。列國多不正之聲。廟朝所不奏。二南亦用之房中耳。故正樂只言雅頌。</sub_commentary>
-      <sub_commentary id="論語-子罕-14-01-C01-S04" commentator="胡安國">○胡氏曰。聖人雖生知。然於聲音節奏。必考而後詳。必驗而後信。在齊聞韶學之三月。亦其事也。</sub_commentary>
+      <sub_commentary id="論語-子罕-14-01-C01-S04" commentator="胡寅">○胡氏曰。聖人雖生知。然於聲音節奏。必考而後詳。必驗而後信。在齊聞韶學之三月。亦其事也。</sub_commentary>
       <sub_commentary id="論語-子罕-14-01-C01-S05" commentator="陳櫟">○新安陳氏曰。晩知道不行於當時。故歸而正詩樂。以傳之來世。詩者。樂之章。詩得其所而後。樂得其正。聖人追言其效。故先樂而後詩耳。</sub_commentary>
     </hanmun_text>
   </text_unit>
@@ -339,7 +339,7 @@
       <sub_commentary id="論語-子罕-16-01-C02-S03" commentator="陳櫟">○新安陳氏曰。此又發言外意。欲學者於川流上。察識道體之自然不息。而法之以自强不息也。</sub_commentary>
       <commentary id="論語-子罕-16-01-C03" commentator="朱熹">○程子曰。此道體也。天運而不已。日往則月來。寒往則暑來。水流而不息。物生而不窮。皆與道爲體。運乎晝夜。未嘗已也。</commentary>
       <sub_commentary id="論語-子罕-16-01-C03-S01" commentator="朱熹">朱子曰。此是形容道體。伊川所謂與道爲體。此一句最妙。某嘗爲人作觀瀾詞。其中有兩句云。觀川流之不息兮。悟有本之無窮。道之本然之體不可見。觀此則可見無體之體。如陰陽五行。爲大極之體。○日往月來等未是道。然無這道。便無這箇了。有這道。方有這箇。旣有這箇。就上面便可見得道。是與道做箇骨了。若說天只如此高。地只如此厚。便也無說了。須看其所以如此者如何。○道本無體。此四者非道之體也。但因此可見道之體耳。那無聲無臭底便是道。只於無聲無臭上推究。如何見得道。因有四者。方見得那無聲無臭底。所以說與道爲體。○道無形體。却是這物事盛載那道出來。所以指物以見道。道之體便在這許多物事上。只是水上較親切易見。</sub_commentary>
-      <sub_commentary id="論語-子罕-16-01-C03-S02" commentator="胡安國">○胡氏曰。夫子因所見之一物而言。程子因夫子之說。倂擧三者而言。夫道體可見。固不專於水。亦不專於四者。大而造化之流行。近而口鼻之呼吸。莫不皆然。</sub_commentary>
+      <sub_commentary id="論語-子罕-16-01-C03-S02" commentator="胡寅">○胡氏曰。夫子因所見之一物而言。程子因夫子之說。倂擧三者而言。夫道體可見。固不專於水。亦不專於四者。大而造化之流行。近而口鼻之呼吸。莫不皆然。</sub_commentary>
       <sub_commentary id="論語-子罕-16-01-C03-S03" commentator="黃榦">○勉齋黃氏曰。夫子所云。蓋合道器兼體用而言。</sub_commentary>
       <sub_commentary id="論語-子罕-16-01-C03-S04" commentator="陳櫟">○新安陳氏曰。天之運。日月寒暑之往來。水之流。萬物之生。皆自然不息者。程子雜水流於其中言之。水流蓋其一端耳。道無形體之可見。就此有形體之數端上發見出來。所謂與道爲形體也。</sub_commentary>
       <commentary id="論語-子罕-16-01-C04" commentator="朱熹">是以君子法之。自强不息。</commentary>
@@ -493,7 +493,7 @@
       <commentary id="論語-子罕-27-01-C01" commentator="朱熹">范氏曰。小人之在治<annotation type="sound">去聲</annotation>世。或與君子無異。惟臨利害遇事變。然後君子之所守。可見也。</commentary>
       <sub_commentary id="論語-子罕-27-01-C01-S01" commentator="張栻">南軒張氏曰。力量之淺深。平時未易見也。惟當利害艱難之際。則可見其所守者矣。人徒見其臨事之能處也。而不知其所守之有素也。松柏之質堅剛矣。獨於歲寒之時而後。人知其後凋耳。</sub_commentary>
       <sub_commentary id="論語-子罕-27-01-C01-S02" commentator="輔廣">○慶源輔氏曰。小人之在世。或被化而彊於爲善。或畏威而覬其免罪。故其迹或與君子無異也。臨利害遇事變。則彊於爲善者。或汨於欲。而忘其勉彊之心。則惟利之趨。顗於免罪者。或乘其變。而以爲罪之未必及已。則放僻邪侈。故其眞情。發露而不可揜。惟成德之君子。則素其位而行。雖造次顚沛。而未嘗違也。故其所守。然後可見。○物之受於天者獨正。故不凋於歲寒。人之得於天者必周。故能不變於邪世。</sub_commentary>
-      <sub_commentary id="論語-子罕-27-01-C01-S03" commentator="胡安國">○胡氏曰。小人在治世。或與君子無異者。猶春夏之交。萬物靑葱。雖有堅脆之不齊。然未可辨也。及事變之來。小人則隨時變遷。君子則所守不易。非死生禍福可得而移。亦猶重陰沍寒。生意憔悴。而松柏獨蒼然不變。</sub_commentary>
+      <sub_commentary id="論語-子罕-27-01-C01-S03" commentator="胡寅">○胡氏曰。小人在治世。或與君子無異者。猶春夏之交。萬物靑葱。雖有堅脆之不齊。然未可辨也。及事變之來。小人則隨時變遷。君子則所守不易。非死生禍福可得而移。亦猶重陰沍寒。生意憔悴。而松柏獨蒼然不變。</sub_commentary>
       <sub_commentary id="論語-子罕-27-01-C01-S04" commentator="馮椅">○厚齋馮氏曰。歲寒。今之建丑月也。木葉無不凋。而是時松柏獨不凋。則知後於衆木之凋也。</sub_commentary>
       <sub_commentary id="論語-子罕-27-01-C01-S05" commentator="陳櫟">○新安陳氏曰。松柏在春夏。無異衆木。必經歲寒。方見其後衆木而凋零。以比君子在平時無異衆人。必經事變。方見其異衆人而特立。後凋雖待歲寒而後可見。松柏之有心。則貫四時而有常。托物以比君子。其意深矣。此章如詩六義之比。</sub_commentary>
       <commentary id="論語-子罕-27-01-C02" commentator="朱熹">○謝氏曰。士窮見節義。世亂識忠臣。欲學者必周于德。</commentary>
@@ -508,7 +508,7 @@
       <commentary id="論語-子罕-28-01-C01" commentator="朱熹">明足以燭理。故不惑。理足以勝私。故不憂。</commentary>
       <sub_commentary id="論語-子罕-28-01-C01-S01" commentator="">程子曰。仁者不憂。樂天者也。</sub_commentary>
       <sub_commentary id="論語-子罕-28-01-C01-S02" commentator="朱熹">○朱子曰。仁者天下之公。私欲不萌。而天下之公在我。何憂之有。</sub_commentary>
-      <sub_commentary id="論語-子罕-28-01-C01-S03" commentator="胡安國">○胡氏曰。公理不能勝私欲。則憂患多端。仁者至公無私。與理爲一。理所當然。則貧賤夷狄患難。皆素其位而行。無往而不自得。所以不憂也。</sub_commentary>
+      <sub_commentary id="論語-子罕-28-01-C01-S03" commentator="胡寅">○胡氏曰。公理不能勝私欲。則憂患多端。仁者至公無私。與理爲一。理所當然。則貧賤夷狄患難。皆素其位而行。無往而不自得。所以不憂也。</sub_commentary>
       <commentary id="論語-子罕-28-01-C02" commentator="朱熹">氣足以配道義。故不懼。</commentary>
       <sub_commentary id="論語-子罕-28-01-C02-S01" commentator="朱熹">朱子曰。孟子說配義與道。無是餒也。今有見得道理分曉。而反懾怯者。氣不足也。</sub_commentary>
       <sub_commentary id="論語-子罕-28-01-C02-S02" commentator="輔廣">○慶源輔氏曰。勇而謂氣足以配道義者。配則合而有助之意。如陰配陽也。有義理之勇。有血氣之勇。氣本麤厲。惟配乎道義。則爲道義之助。而可以言勇。所謂不懼者。非悍然不顧也。主乎義理而言。故以配乎道義明之。</sub_commentary>
