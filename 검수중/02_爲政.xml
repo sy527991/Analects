@@ -48,7 +48,7 @@
       <sub_commentary id="論語-爲政-02-01-C05-S03" commentator="陳櫟">○新安陳氏曰。程子此說。是論誠。非論詩。</sub_commentary>
       <sub_commentary id="論語-爲政-02-01-C05-S04" commentator="許謙">○東陽許氏曰。誠是實理。在人則爲實心。而君子不可不盡者也。程子指出此誠字。以明思無邪之實。學者必使心之所思一於無邪。方能全乎人心之實理也。</sub_commentary>
       <commentary id="論語-爲政-02-01-C06" commentator="朱熹">范氏曰。學者必務知要。知要則能守約。守約則足以盡博矣。經禮三百。曲禮三千。亦可以一言以蔽之。曰毋不敬。</commentary>
-      <sub_commentary id="論語-爲政-02-01-C06-S01" commentator="">禮器篇云。禮有大有小有顯有微。大者不可損。小者不可益。顯者不可掩。微者不可大也。經禮三百。曲禮三千。其致一也。註。經禮。儀禮也。如士冠禮。諸侯冠禮之類。此是大節有三百條。曲禮。禮記也。如冠禮始加再加三加。坐如尸之類。此是小目有三千餘條。○曲禮篇首云。毋不敬。</sub_commentary>
+      <sub_commentary id="論語-爲政-02-01-C06-S01" commentator="">禮器篇云。禮有大有小有顯有微。大者不可損。小者不可益。顯者不可掩。微者不可大也。經禮三百。曲禮三千。其致一也。<annotation type="gloss">註。經禮。儀禮也。如士冠禮。諸侯冠禮之類。此是大節有三百條。曲禮。禮記也。如冠禮始加再加三加。坐如尸之類。此是小目有三千餘條。</annotation>○曲禮篇首云。毋不敬。</sub_commentary>
       <sub_commentary id="論語-爲政-02-01-C06-S02" commentator="胡炳文">○雲峯胡氏曰。執中二字。是書五十八篇之要。時之一字。是易三百八十四爻之要。亦不可不知。</sub_commentary>
     </hanmun_text>
   </text_unit>
@@ -65,7 +65,7 @@
       <canon id="論語-爲政-03-02">道之以德。齊之以禮。有恥且格</canon>
       <commentary id="論語-爲政-03-02-C01" commentator="朱熹">禮。謂制度品節也。</commentary>
       <sub_commentary id="論語-爲政-03-02-C01-S01" commentator="陳櫟">新安陳氏曰。前訓禮字。云天理節文。人事儀則。是以禮字之理而言。此指五禮之文物而言。</sub_commentary>
-      <sub_commentary id="論語-爲政-03-02-C01-S02" commentator="胡安國">○胡氏曰。品謂。尊卑高下之差。節。謂界限等級之分。</sub_commentary>
+      <sub_commentary id="論語-爲政-03-02-C01-S02" commentator="胡寅">○胡氏曰。品謂。尊卑高下之差。節。謂界限等級之分。</sub_commentary>
       <commentary id="論語-爲政-03-02-C02" commentator="朱熹">格。至也。言躬行以率之。則民固有所觀感而興起矣。而其淺深厚薄之不一者。又有禮以一之。則民恥於不善。而又有以至於善也。</commentary>
       <sub_commentary id="論語-爲政-03-02-C02-S01" commentator="朱熹">朱子曰。道之以德。是躬行其實以爲民先。必自盡其孝。而後可以敎民孝。自盡其弟。而後可以敎民弟。如宜其家人。而後可以敎國人。宜兄宜弟。而後可以敎國人也。○淺深厚薄之不一。謂其間資禀信向之不齊。雖是感之以德。自有太過不及底。故齊一之以禮。禮者。吉凶軍賓嘉五禮。須令他一齊如此。所以賢者俯而就。不肖者企而及也。○人之氣質。有淺深厚薄之不同。故感者不能齊一。必有禮以齊之。如周官一書。何者非禮。以至歲時屬民讀法之屬。無不備具者。正所以齊民也。</sub_commentary>
       <sub_commentary id="論語-爲政-03-02-C02-S02" commentator="黃榦">○勉齋黃氏曰。義理人心所同得。故善之當爲。不善之可惡。皆人心所同然者。敎之以德禮。則示之以所同得者。故惡不善而進於善。有不待勉而從。若徒以政刑强之。彼但知君上之令。不得不從。初不知吾心所有之理。尙不知不善之可惡。又安能進於善耶。</sub_commentary>
@@ -160,7 +160,7 @@
     <hanmun_text>
       <canon id="論語-爲政-05-02">樊遲御。子告之曰。孟孫。問孝於我。我對曰無違。</canon>
       <commentary id="論語-爲政-05-02-C01" commentator="朱熹">樊遲。孔子弟子。名須<annotation type="biographical">魯人</annotation>。御。爲<annotation type="sound">去聲</annotation>孔子御車也。孟孫。卽仲孫也。</commentary>
-      <sub_commentary id="論語-爲政-05-02-C01-S01" commentator="胡安國">胡氏曰。三家皆魯桓公庶子。初以仲叔季爲氏。其後加以孫字。公子之子稱公孫也。仲改爲孟者。庶子自爲長少。不敢與莊公爲伯仲叔季。公孫不敢祖諸侯也。故自以庶長爲孟。杜預作公子譜云。仲慶父弑君。故改爲孟。</sub_commentary>
+      <sub_commentary id="論語-爲政-05-02-C01-S01" commentator="胡寅">胡氏曰。三家皆魯桓公庶子。初以仲叔季爲氏。其後加以孫字。公子之子稱公孫也。仲改爲孟者。庶子自爲長少。不敢與莊公爲伯仲叔季。公孫不敢祖諸侯也。故自以庶長爲孟。杜預作公子譜云。仲慶父弑君。故改爲孟。</sub_commentary>
       <commentary id="論語-爲政-05-02-C02" commentator="朱熹">夫子以懿子未達而不能問。恐其失指。而以從親之令爲孝。</commentary>
       <sub_commentary id="論語-爲政-05-02-C02-S01" commentator="陳櫟">新安陳氏曰。恐其以從親之令爲無違。則失其本指。</sub_commentary>
       <commentary id="論語-爲政-05-02-C03" commentator="朱熹">故語<annotation type="sound">音御</annotation>樊遲以發之。</commentary>
@@ -178,7 +178,7 @@
       <sub_commentary id="論語-爲政-05-03-C02-S03" commentator="黃士毅">○莆田黃氏曰。若不以禮。便是不以君子之道待其親。便是違背於理。</sub_commentary>
       <commentary id="論語-爲政-05-03-C03" commentator="朱熹">○胡氏曰。人之欲孝其親。心雖無窮。而分<annotation type="sound">去聲</annotation>則有限。得爲而不爲。<annotation type="gloss">謂苟簡儉陋者。</annotation>與不得爲而爲之。<annotation type="gloss">謂僭禮者。</annotation>均於不孝。所謂以禮者。爲其所得爲者而已矣。</commentary>
       <sub_commentary id="論語-爲政-05-03-C03-S01" commentator="朱熹">朱子曰。爲所得爲。只是合做底。大夫以大夫之禮事親。諸侯以諸侯之禮事親便是。</sub_commentary>
-      <sub_commentary id="論語-爲政-05-03-C03-S02" commentator="">○齊氏曰。說與何忌。孟僖子之子。昭七年。僖子從昭公如楚。病不能相禮。乃講學之二十四年。僖子將卒。屬說與何忌於夫子。使事之而學禮焉。時孔子年三十四。樊遲爲孔子御。必在哀十三年。魯以幣召還孔子後。時孔子年七十矣。僖子殁已久。而懿子猶問孝。可謂賢矣。僖子嘗令二子學禮。孔子不過卽其垂殁所命以敎其子爾。時三家習於僭。非不欲以尊親也。而不知適以陷其親於惡。使懿子不違其親之命。而悉以孔子所敎生事而死葬祭之。則凡其所用。皆親所得爲。而僖子之心慰矣。奈之何其不然也。聖人言不迫切。而意深到。學者所宜細玩。</sub_commentary>
+      <sub_commentary id="論語-爲政-05-03-C03-S02" commentator="齊夢龍">○齊氏曰。說與何忌。孟僖子之子。昭七年。僖子從昭公如楚。病不能相禮。乃講學之二十四年。僖子將卒。屬說與何忌於夫子。使事之而學禮焉。時孔子年三十四。樊遲爲孔子御。必在哀十三年。魯以幣召還孔子後。時孔子年七十矣。僖子殁已久。而懿子猶問孝。可謂賢矣。僖子嘗令二子學禮。孔子不過卽其垂殁所命以敎其子爾。時三家習於僭。非不欲以尊親也。而不知適以陷其親於惡。使懿子不違其親之命。而悉以孔子所敎生事而死葬祭之。則凡其所用。皆親所得爲。而僖子之心慰矣。奈之何其不然也。聖人言不迫切。而意深到。學者所宜細玩。</sub_commentary>
       <sub_commentary id="論語-爲政-05-03-C03-S03" commentator="陳櫟">○新安陳氏曰。孔子此言。雖若告衆人。實警孟孫。雖警孟孫。仍可用於衆人。含蓄深切。所以爲聖人之言也。</sub_commentary>
       <sub_commentary id="論語-爲政-05-03-C03-S04" commentator="許謙">○東陽許氏曰。夫子曰生事葬祭皆以禮。集註亦曰。人之事親。始終一於禮而不苟。此是就禮之中正處說。過於此不可。不及於此亦不可。夫子雖戒孟孫之僭。然當時於所當爲者。豈皆盡善。則不及之意。亦在其中。故又曰語意渾然。又若不專爲三家發者。謂推廣之無不包也。</sub_commentary>
     </hanmun_text>
@@ -198,11 +198,12 @@
     <hanmun_text>
       <canon id="論語-爲政-07-01">○子游問孝。子曰。今之孝者。是謂能養。至於犬馬。皆能有養。不敬。何以別乎。<annotation type="sound">養去聲。別彼列反。</annotation>
 </canon>
-      <commentary id="論語-爲政-07-01-C01" commentator="朱熹">子游。孔子弟子。姓言。名偃<annotation type="biographical">吳人</annotation>。養。謂飮食供奉也。犬馬。待人而食。亦若養。然言人畜<annotation type="sound">許六反</annotation>犬馬。皆能有以養之。若能養其親。而敬不至。則與養犬馬者何異。甚言不敬之罪。所以深警之也。○胡氏曰。世俗事親。能養足矣。狎恩恃愛。而不知其漸流於不敬。則非小失也。子游。聖門高弟。未必至此。聖人直恐其愛踰於敬。故以是深警發之也。</commentary>
-      <sub_commentary id="論語-爲政-07-01-C01-S01" commentator="李侗">問犬馬不能自食。待人而食者也。故畜犬馬者。必有以養之。但不敬爾。然則養其親而敬有所不至。不幾於以犬馬視其親乎。敬者。尊敬而不敢忽忘之謂。非特恭謹而已也。人雖至愚。孰忍以犬馬視其親者。然幾微之間。尊敬之心。一有不至。則是所以視其親者。實無以異於犬馬。而不自知也。聖人之言警乎人子。未有若是之切者。延平李氏曰。此一段恐當時之人。習矣而不察。只以能養爲孝。雖孔門學者。亦恐未免如此。故夫子警切以告之。使之反諸心也。苟推測至此。孝敬之心。一不存焉。卽陷於犬馬之養矣。</sub_commentary>
-      <sub_commentary id="論語-爲政-07-01-C01-S02" commentator="朱熹">○朱子曰。子游是箇簡易人。如灑掃應對。便忽略了。如喪致乎哀而止。便見他節文有未至處。○或問父母至尊親。犬馬至卑賤。聖人之言。豈若是之不倫乎。曰。此設戒之言也。故特以尊卑懸絶之甚者明之。所以深著夫能養而不能敬者之罪也。</sub_commentary>
-      <sub_commentary id="論語-爲政-07-01-C01-S03" commentator="輔廣">○慶源輔氏曰。能養未必能敬。能敬則不至於不能養也。記曰。仁人之事親如事天。可徒愛而不知敬乎。</sub_commentary>
-      <sub_commentary id="論語-爲政-07-01-C01-S04" commentator="饒魯">○雙峯饒氏曰。是謂能養。皆能有養。看兩箇能字。便見是說養親之人。與養犬馬之人。言養親之人。能養而不能敬。則與養犬馬之人。無所分別。非謂父母與犬馬無別也。集註云。與養犬馬者何異。卽是人字。</sub_commentary>
+      <commentary id="論語-爲政-07-01-C01" commentator="朱熹">子游。孔子弟子。姓言。名偃<annotation type="biographical">吳人</annotation>。養。謂飮食供奉也。犬馬。待人而食。亦若養。然言人畜<annotation type="sound">許六反</annotation>犬馬。皆能有以養之。若能養其親。而敬不至。則與養犬馬者何異。甚言不敬之罪。所以深警之也。</commentary>
+      <commentary id="論語-爲政-07-01-C02" commentator="胡寅">○胡氏曰。世俗事親。能養足矣。狎恩恃愛。而不知其漸流於不敬。則非小失也。子游。聖門高弟。未必至此。聖人直恐其愛踰於敬。故以是深警發之也。</commentary>
+      <sub_commentary id="論語-爲政-07-01-C02-S01" commentator="李侗">問犬馬不能自食。待人而食者也。故畜犬馬者。必有以養之。但不敬爾。然則養其親而敬有所不至。不幾於以犬馬視其親乎。敬者。尊敬而不敢忽忘之謂。非特恭謹而已也。人雖至愚。孰忍以犬馬視其親者。然幾微之間。尊敬之心。一有不至。則是所以視其親者。實無以異於犬馬。而不自知也。聖人之言警乎人子。未有若是之切者。延平李氏曰。此一段恐當時之人。習矣而不察。只以能養爲孝。雖孔門學者。亦恐未免如此。故夫子警切以告之。使之反諸心也。苟推測至此。孝敬之心。一不存焉。卽陷於犬馬之養矣。</sub_commentary>
+      <sub_commentary id="論語-爲政-07-01-C02-S02" commentator="朱熹">○朱子曰。子游是箇簡易人。如灑掃應對。便忽略了。如喪致乎哀而止。便見他節文有未至處。○或問父母至尊親。犬馬至卑賤。聖人之言。豈若是之不倫乎。曰。此設戒之言也。故特以尊卑懸絶之甚者明之。所以深著夫能養而不能敬者之罪也。</sub_commentary>
+      <sub_commentary id="論語-爲政-07-01-C02-S03" commentator="輔廣">○慶源輔氏曰。能養未必能敬。能敬則不至於不能養也。記曰。仁人之事親如事天。可徒愛而不知敬乎。</sub_commentary>
+      <sub_commentary id="論語-爲政-07-01-C02-S04" commentator="饒魯">○雙峯饒氏曰。是謂能養。皆能有養。看兩箇能字。便見是說養親之人。與養犬馬之人。言養親之人。能養而不能敬。則與養犬馬之人。無所分別。非謂父母與犬馬無別也。集註云。與養犬馬者何異。卽是人字。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-爲政-08-01">
@@ -211,9 +212,11 @@
 </canon>
       <commentary id="論語-爲政-08-01-C01" commentator="朱熹">色難。謂事親之際。惟色爲難也。食。飯也。先生。父兄也。饌。飮食之也。曾。猶嘗也。蓋孝子之有深愛者。必有和氣。有和氣者。必有愉色。有愉色者。必有婉容。</commentary>
       <sub_commentary id="論語-爲政-08-01-C01-S01" commentator="陳櫟">新安陳氏曰。愉。悅也。色見於面者。婉。順也。容。擧一身之容儀言之。此三句。禮記祭義篇之文。色非可以偽爲也。惟深愛之心根於中。而後愉婉之色容見於外。其所以難者。乃有深愛和氣之難也。</sub_commentary>
-      <commentary id="論語-爲政-08-01-C02" commentator="朱熹">故事親之際。惟色爲難耳。服勞奉養<annotation type="sound">去聲</annotation>。○此事親之常事。</commentary>
+      <commentary id="論語-爲政-08-01-C02" commentator="朱熹">故事親之際。惟色爲難耳。服勞奉養<annotation type="sound">去聲</annotation>。</commentary>
+      <sub_commentary id="論語-爲政-08-01-C02-S01" commentator="">○此事親之常事。</sub_commentary>
       <commentary id="論語-爲政-08-01-C03" commentator="朱熹">未足爲孝也。舊說。承順父母之色。爲難。亦通。</commentary>
-      <sub_commentary id="論語-爲政-08-01-C03-S01" commentator="陳櫟">新安陳氏曰。後說添承順父母字方可解。○問知敬親者。其色必恭。知愛親者。其色必和。此皆誠實之發見。不可以偽爲。故子夏問孝。孔子答之以色難。朱子曰。此說亦好。</sub_commentary>
+      <sub_commentary id="論語-爲政-08-01-C03-S01" commentator="陳櫟">新安陳氏曰。後說添承順父母字方可解。</sub_commentary>
+      <sub_commentary id="論語-爲政-08-01-C03-S02" commentator="朱熹">○問知敬親者。其色必恭。知愛親者。其色必和。此皆誠實之發見。不可以偽爲。故子夏問孝。孔子答之以色難。朱子曰。此說亦好。</sub_commentary>
       <commentary id="論語-爲政-08-01-C04" commentator="朱熹">程子曰。告懿子。告衆人者也。</commentary>
       <sub_commentary id="論語-爲政-08-01-C04-S01" commentator="陳櫟">新安陳氏曰。事親以禮。人所通行。</sub_commentary>
       <commentary id="論語-爲政-08-01-C05" commentator="朱熹">告武伯者。以其人多可憂之事。</commentary>
@@ -270,9 +273,10 @@
   <text_unit id="論語集註大全-爲政-10-04">
     <hanmun_text>
       <canon id="論語-爲政-10-04">人焉廋哉。人焉廋哉。</canon>
-      <commentary id="論語-爲政-10-04-C01" commentator="朱熹">焉。何也。廋。匿也。重<annotation type="sound">平聲</annotation>言以深明之。○程子曰。在己者能知言窮理。則能以此察人。如聖人也。</commentary>
-      <sub_commentary id="論語-爲政-10-04-C01-S01" commentator="洪興祖">洪氏曰。此夫子觀人之法。聽其言觀眸子。人焉廋哉。此孟子觀人之法。孟子之法。非有過人之聰明者不能。夫子之法。人皆可用。亦可以自考。</sub_commentary>
-      <sub_commentary id="論語-爲政-10-04-C01-S02" commentator="陳櫟">○新安陳氏曰。在我者不明。則亦何以察人。集註引程子之言。以補本文之意。知言。如孟子我知言。能知人言之是非。窮盡事物之理。則心如明鏡。方能如聖人觀人之法以察人也。</sub_commentary>
+      <commentary id="論語-爲政-10-04-C01" commentator="朱熹">焉。何也。廋。匿也。重<annotation type="sound">平聲</annotation>言以深明之。</commentary>
+      <commentary id="論語-爲政-10-04-C02" commentator="朱熹">○程子曰。在己者能知言窮理。則能以此察人。如聖人也。</commentary>
+      <sub_commentary id="論語-爲政-10-04-C02-S01" commentator="洪興祖">洪氏曰。此夫子觀人之法。聽其言觀眸子。人焉廋哉。此孟子觀人之法。孟子之法。非有過人之聰明者不能。夫子之法。人皆可用。亦可以自考。</sub_commentary>
+      <sub_commentary id="論語-爲政-10-04-C02-S02" commentator="陳櫟">○新安陳氏曰。在我者不明。則亦何以察人。集註引程子之言。以補本文之意。知言。如孟子我知言。能知人言之是非。窮盡事物之理。則心如明鏡。方能如聖人觀人之法以察人也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-爲政-11-01">
@@ -343,12 +347,13 @@
       <sub_commentary id="論語-爲政-16-01-C02-S01" commentator="朱熹">或問有以攻爲攻擊之攻。言異端不必深排者。如何。朱子曰。正道異端。如水火之相勝。彼盛則此衰。此强則彼弱。熟視異端之害。而不一言以正之。亦何以祛習俗之蔽哉。觀孟子所以答公都子好辨之問。則可見矣。○異端不是天生出來。天下只是這一箇道理。緣人心不正。則流於邪說。習於彼必害於此。旣入於邪。必害於正。○問集註云。攻。專治之也。若爲學便當專治之。異端則不可專治也。曰。不惟說不可專治。便略去理會他也不得。若是自家學有定止。去看他病痛却得。○楊氏爲我。拔一毛而利天下不爲。墨氏兼愛。至不知有父。如此等事。世人見他無道理。自不去學。</sub_commentary>
       <sub_commentary id="論語-爲政-16-01-C02-S02" commentator="輔廣">○慶源輔氏曰。常言一事一件皆爲一端。異端非聖人之道。而別自爲一件道理也。楊氏以爲我爲義。而非聖人所謂義。墨氏以兼愛爲仁。而非聖人所謂仁。所以爲異端。</sub_commentary>
       <sub_commentary id="論語-爲政-16-01-C02-S03" commentator="眞德秀">○西山眞氏曰。異端之名。始見於此。孔子所指。未知爲誰。老聃楊朱墨翟。皆與孔子同時。特以洙泗之敎方明。其說未得肆耳。或謂孔子不闢異端。非也。如悖德悖禮之訓。已是闢墨。潔身亂倫之訓。已是闢楊矣。</sub_commentary>
-      <sub_commentary id="論語-爲政-16-01-C02-S04" commentator="胡安國">○胡氏曰。楊朱卽莊周所謂楊子居者。與老聃同時。墨翟又在楊朱之前。宗師大禹而晏嬰學之者也。</sub_commentary>
+      <sub_commentary id="論語-爲政-16-01-C02-S04" commentator="胡寅">○胡氏曰。楊朱卽莊周所謂楊子居者。與老聃同時。墨翟又在楊朱之前。宗師大禹而晏嬰學之者也。</sub_commentary>
       <sub_commentary id="論語-爲政-16-01-C02-S05" commentator="陳櫟">○新安陳氏曰。孔子之時。楊朱未肆。故集註下一如字。然則異端何所指乎。孔子謂鄕原德之賊。孟子謂其自以爲是。而不可與入堯舜之道。則鄕原亦異端也。老聃正同時。而孔子於禮曰。吾聞諸老聃。則老聃在當時。未可以異端目之。今之老子書。先儒謂後人託爲之。蒙莊出而祖老氏。自此以後。始爲虛無之祖。而爲異端不可辭矣。楊子雲曰。非堯舜文王者爲他道。故凡非聖人之道者。皆異端云。</sub_commentary>
       <commentary id="論語-爲政-16-01-C03" commentator="朱熹">○程子曰。佛氏之言。比之楊墨。尤爲近理。所以其害爲尤甚。學者當如淫聲美色以遠<annotation type="sound">去聲</annotation>之。不爾則駸駸<annotation type="sound">音侵</annotation>然入於其中矣。</commentary>
-      <sub_commentary id="論語-爲政-16-01-C03-S01" commentator="汪炎昶">汪氏炎昶曰。程朱之時。儒學亦有流於禪者。故集註有取於程說之痛切。今學者絶口於此。程朱之功爲多。○問何以只言佛而不及老。朱子曰。老便是楊氏。孟子闢楊。便是闢老。如隱遁長往不來者。皆老之流。他本不是學老。所見與之相似。○楊墨只是硬恁地做爲我兼愛。做得來也淡。不能惑人。佛氏最有精微動人處。初見他說出自有理。從他說愈深愈害人。問佛氏所以差。曰。劈初頭便錯了。如天命之謂性。他把這箇便都做空虛說了。吾儒見得都是實。</sub_commentary>
-      <sub_commentary id="論語-爲政-16-01-C03-S02" commentator="熊禾">○勿軒熊氏曰。韓愈云。佛者夷狄之一法。自後漢時流入中國。其初不過論緣業以誘愚民而已。後來却說心說性。雖聰明之士。亦爲之惑。學者不可不力察而明辨也。</sub_commentary>
-      <sub_commentary id="論語-爲政-16-01-C03-S03" commentator="陳櫟">○新安陳氏曰。程子之時。名公高材。皆爲佛氏之言所陷溺。惟其近理。所以害甚。集註采此條。而中庸序亦曰老佛之徒出。則彌近理而大亂眞矣。皆所以闢異端也。</sub_commentary>
+      <sub_commentary id="論語-爲政-16-01-C03-S01" commentator="汪炎昶">汪氏炎昶曰。程朱之時。儒學亦有流於禪者。故集註有取於程說之痛切。今學者絶口於此。程朱之功爲多。</sub_commentary>
+      <sub_commentary id="論語-爲政-16-01-C03-S02" commentator="朱熹">○問何以只言佛而不及老。朱子曰。老便是楊氏。孟子闢楊。便是闢老。如隱遁長往不來者。皆老之流。他本不是學老。所見與之相似。○楊墨只是硬恁地做爲我兼愛。做得來也淡。不能惑人。佛氏最有精微動人處。初見他說出自有理。從他說愈深愈害人。問佛氏所以差。曰。劈初頭便錯了。如天命之謂性。他把這箇便都做空虛說了。吾儒見得都是實。</sub_commentary>
+      <sub_commentary id="論語-爲政-16-01-C03-S03" commentator="熊禾">○勿軒熊氏曰。韓愈云。佛者夷狄之一法。自後漢時流入中國。其初不過論緣業以誘愚民而已。後來却說心說性。雖聰明之士。亦爲之惑。學者不可不力察而明辨也。</sub_commentary>
+      <sub_commentary id="論語-爲政-16-01-C03-S04" commentator="陳櫟">○新安陳氏曰。程子之時。名公高材。皆爲佛氏之言所陷溺。惟其近理。所以害甚。集註采此條。而中庸序亦曰老佛之徒出。則彌近理而大亂眞矣。皆所以闢異端也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-爲政-17-01">
@@ -391,12 +396,14 @@
   <text_unit id="論語集註大全-爲政-19-01">
     <hanmun_text>
       <canon id="論語-爲政-19-01">○哀公問曰。何爲則民服。孔子對曰。擧直錯諸枉則民服。擧枉錯諸直則民不服。</canon>
-      <commentary id="論語-爲政-19-01-C01" commentator="朱熹">哀公。魯君。名蔣<annotation type="sound">子兩反</annotation>。凡君問。皆稱孔子對曰者。尊君也。錯<annotation type="sound">倉故反</annotation>。捨置也。諸。衆也。程子曰。擧錯得義。則人心服。○謝氏曰。好<annotation type="sound">去聲</annotation>直而惡<annotation type="sound">去聲</annotation>枉。天下之至情也。順之則服。逆之則去。必然之理也。</commentary>
-      <sub_commentary id="論語-爲政-19-01-C01-S01" commentator="陳櫟">新安陳氏曰。大學云。好人之所惡。惡人之所好。是謂拂人之性。謝氏之論。蓋本於此。至情卽性之發也。</sub_commentary>
-      <commentary id="論語-爲政-19-01-C02" commentator="朱熹">然或無道以照之。則以直爲枉。以枉爲直者多矣。是以君子。大居敬而貴窮理也。</commentary>
-      <sub_commentary id="論語-爲政-19-01-C02-S01" commentator="陳櫟">新安陳氏曰。居敬窮理者。明吾心以照枉直之本。而居敬又爲窮理之本。本文無此意。乃謝氏推本之論也。大居敬。法公羊傳君子大居正之文。以居敬爲大。而又窮理爲貴也。</sub_commentary>
-      <sub_commentary id="論語-爲政-19-01-C02-S02" commentator="胡寅">○致堂胡氏曰。當時三家專魯。公安得擅擧錯之權哉。使公復問孰爲枉直。而付擧錯之柄於夫子。夫子必有所處矣。民心旣服。公室自張。何至乞師於越而卒以旅死哉。</sub_commentary>
-      <sub_commentary id="論語-爲政-19-01-C02-S03" commentator="朱熹">○朱子曰。當時哀。公擧錯之權不在己。問了只恁休了。他若會問時。夫子尙須有說。○是便是直。非便是枉。○問哀公問何爲則民服。往往只是要得人畏服他。聖人却告之以進賢退不肖。乃是治國之大本。而人心自服者。蓋好賢而惡不肖。乃人之正情。若擧錯得義。則人心豈有不服。謝氏又謂若無道以照之。則以直爲枉。以枉爲直矣。君子大居敬而貴窮理。此又極本原而言。若人君無知人之明。則枉直交錯。而擧錯未必得宜矣。曰。此說得分明。</sub_commentary>
+      <commentary id="論語-爲政-19-01-C01" commentator="朱熹">哀公。魯君。名蔣<annotation type="sound">子兩反</annotation>。凡君問。皆稱孔子對曰者。尊君也。錯<annotation type="sound">倉故反</annotation>。捨置也。諸。衆也。</commentary>
+      <commentary id="論語-爲政-19-01-C02" commentator="程子">程子曰。擧錯得義。則人心服。</commentary>
+      <commentary id="論語-爲政-19-01-C03" commentator="謝氏">○謝氏曰。好<annotation type="sound">去聲</annotation>直而惡<annotation type="sound">去聲</annotation>枉。天下之至情也。順之則服。逆之則去。必然之理也。</commentary>
+      <sub_commentary id="論語-爲政-19-01-C03-S01" commentator="陳櫟">新安陳氏曰。大學云。好人之所惡。惡人之所好。是謂拂人之性。謝氏之論。蓋本於此。至情卽性之發也。</sub_commentary>
+      <commentary id="論語-爲政-19-01-C04" commentator="朱熹">然或無道以照之。則以直爲枉。以枉爲直者多矣。是以君子。大居敬而貴窮理也。</commentary>
+      <sub_commentary id="論語-爲政-19-01-C04-S01" commentator="陳櫟">新安陳氏曰。居敬窮理者。明吾心以照枉直之本。而居敬又爲窮理之本。本文無此意。乃謝氏推本之論也。\n大居敬。\n法公羊傳君子大居正之文。\n以居敬爲大。\n而又窮理爲貴也。</sub_commentary>
+      <sub_commentary id="論語-爲政-19-01-C04-S02" commentator="胡寅">○致堂胡氏曰。\n當時三家專魯。\n公安得擅擧錯之權哉。\n使公復問孰爲枉直。\n而付擧錯之柄於夫子。\n夫子必有所處矣。\n民心旣服。\n公室自張。\n何至乞師於越而卒以旅死哉。</sub_commentary>
+      <sub_commentary id="論語-爲政-19-01-C04-S03" commentator="朱熹">○朱子曰。\n當時哀。\n公擧錯之權不在己。\n問了只恁休了。\n他若會問時。\n夫子尙須有說。\n○是便是直。\n非便是枉。\n○問哀公問何爲則民服。\n往往只是要得人畏服他。\n聖人却告之以進賢退不肖。\n乃是治國之大本。\n而人心自服者。\n蓋好賢而惡不肖。\n乃人之正情。\n若擧錯得義。\n則人心豈有不服。\n謝氏又謂若無道以照之。\n則以直爲枉。\n以枉爲直矣。\n君子大居敬而貴窮理。\n此又極本原而言。\n若人君無知人之明。\n則枉直交錯。\n而擧錯未必得宜矣。\n曰。\n此說得分明。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-爲政-20-01">
