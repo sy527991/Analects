@@ -4,7 +4,10 @@
   <text_unit id="論語集註大全-公冶長">
     <hanmun_text>
       <heading id="論語-公冶長">論語集註大全 / 公冶長</heading>
-      <commentary id="論語-公冶長-C01" commentator="朱熹">此篇。皆論古今人物賢否得失。<annotation type="gloss">公冶長以下。在當時爲今人也。孔文子以下。古人也。</annotation>蓋格物窮理之一端也。凡二十七章。胡氏以爲疑多子貢之徒所記云。<annotation type="gloss">以子貢方人。故疑其然。</annotation></commentary>
+      <commentary id="論語-公冶長-C01" commentator="朱熹">此篇。皆論古今人物賢否得失。</commentary>
+      <sub_commentary id="論語-公冶長-C01-S01" commentator="">公冶長以下。在當時爲今人也。孔文子以下。古人也。</sub_commentary>
+      <commentary id="論語-公冶長-C02" commentator="朱熹">蓋格物窮理之一端也。凡二十七章。胡氏以爲疑多子貢之徒所記云。</commentary>
+      <sub_commentary id="論語-公冶長-C02-S01" commentator="">以子貢方人。故疑其然。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-01-01">
@@ -25,23 +28,27 @@
       <commentary id="論語-公冶長-01-02-C01" commentator="朱熹">南容。孔子弟子。居南宮。名縚<annotation type="sound">音滔</annotation>。又名适。字子容。諡<annotation type="sound">神至反</annotation><annotation type="gloss">正作諡</annotation>敬叔。孟懿子之兄也<annotation type="biographical">魯人</annotation>。不廢。言必見用也。以其謹於言行<annotation type="sound">去聲</annotation>。故能見用於治<annotation type="sound">去聲</annotation>朝<annotation type="sound">音潮</annotation>。免禍於亂世也。事又見<annotation type="sound">賢遍反</annotation>第十一篇。</commentary>
       <sub_commentary id="論語-公冶長-01-02-C01-S01" commentator="朱熹">朱子曰。三復白圭。見其謹言。言行相表裏。謹言必能謹行矣。又曰。邦有道。是君子道長之時。南容必不廢棄。邦無道。是小人得志以陷害君子之時。南容能謹其言行。必不陷於刑戮。</sub_commentary>
       <sub_commentary id="論語-公冶長-01-02-C01-S02" commentator="陳櫟">○新安陳氏曰。此章本不見謹於言行意。參以三復白圭章。故云。</sub_commentary>
-      <commentary id="論語-公冶長-01-02-C02" commentator="朱熹">○或曰。公冶長之賢。不及南容。故聖人以其子妻長。而以兄子妻容。蓋厚於兄而薄於己也。程子曰。此以己之私心。窺聖人也。凡人避嫌者。皆內不足也。聖人自至公。何避嫌之有。況嫁女必量其才而求配。尤不當有所避也。<annotation type="gloss">配。合也。夫婦皆可以配言。</annotation>若孔子之事。則其年之長<annotation type="sound">上聲</annotation>幼。時之先後。皆不可知。惟以爲避嫌則大不可。避嫌之事。賢者且不爲。況聖人乎。</commentary>
-      <sub_commentary id="論語-公冶長-01-02-C02-S01" commentator="馮椅">厚齋馮氏曰。免於刑戮。非必免於縲絏也。縲絏之不免。聖人所不能計。特計其能保首領耳。蓋世亂而刑戮易於陷之也。唯謹身免禍。庶保其妻子爾。</sub_commentary>
+      <commentary id="論語-公冶長-01-02-C02" commentator="朱熹">○或曰。公冶長之賢。不及南容。故聖人以其子妻長。而以兄子妻容。蓋厚於兄而薄於己也。程子曰。此以己之私心。窺聖人也。凡人避嫌者。皆內不足也。聖人自至公。何避嫌之有。況嫁女必量其才而求配。尤不當有所避也。</commentary>
+      <sub_commentary id="論語-公冶長-01-02-C02-S01" commentator="">配。合也。夫婦皆可以配言。</sub_commentary>
+      <commentary id="論語-公冶長-01-02-C03" commentator="朱熹">若孔子之事。則其年之長<annotation type="sound">上聲</annotation>幼。時之先後。皆不可知。惟以爲避嫌則大不可。避嫌之事。賢者且不爲。況聖人乎。</commentary>
+      <sub_commentary id="論語-公冶長-01-02-C03-S01" commentator="馮椅">厚齋馮氏曰。免於刑戮。非必免於縲絏也。縲絏之不免。聖人所不能計。特計其能保首領耳。蓋世亂而刑戮易於陷之也。唯謹身免禍。庶保其妻子爾。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-02-01">
     <hanmun_text>
       <canon id="論語-公冶長-02-01">○子謂子賤。君子哉。若人。魯無君子者。斯焉取斯。<annotation type="sound">焉於虔反。</annotation>
 </canon>
-      <commentary id="論語-公冶長-02-01-C01" commentator="朱熹">子賤。孔子弟子。姓宓。<annotation type="sound">考之韻書。此字音密。</annotation><annotation type="gloss">又云姓也。通作虙。</annotation><annotation type="sound">音伏。</annotation>名不齊<annotation type="biographical">魯人</annotation>。上斯斯此人。下斯斯此德。子賤蓋能尊賢取友。以成其德者。</commentary>
-      <sub_commentary id="論語-公冶長-02-01-C01-S01" commentator="">說苑。子賤爲單父宰。所父事者二人。所兄事者五人。所友者十一人。皆敎子賤以治人之術。</sub_commentary>
-      <sub_commentary id="論語-公冶長-02-01-C01-S02" commentator="朱熹">○朱子曰。居鄕而多賢。其老者吾當尊敬師事以求其益。其行輩與吾相若者。則納交取友。親炙漸磨。以涵養德性。薰陶氣質。</sub_commentary>
-      <sub_commentary id="論語-公冶長-02-01-C01-S03" commentator="胡寅">○胡氏曰。家語云。子賤少孔子四十九歲。有才智仁愛。爲單父宰。民不忍欺。以年計之。孔子卒時。子賤方年二十餘歲。意其進師夫子。退從諸弟子遊。而切磋以成其德者。故夫子歎之如此。</sub_commentary>
-      <commentary id="論語-公冶長-02-01-C02" commentator="朱熹">故夫子旣歎其賢。而又言若魯無君子。則此人何所取以成此德乎。因以見<annotation type="sound">賢遍反</annotation>魯之多賢也。</commentary>
-      <sub_commentary id="論語-公冶長-02-01-C02-S01" commentator="朱熹">朱子曰。論語中說君子。有說最高者。有大槩說者。如言賢者之類。聖人於子賤南宮适。皆曰君子哉若人。皆大槩說。</sub_commentary>
-      <sub_commentary id="論語-公冶長-02-01-C02-S02" commentator="張栻">○南軒張氏曰。非特歎魯之多賢。言美質係乎薫陶之效如此也。</sub_commentary>
-      <commentary id="論語-公冶長-02-01-C03" commentator="朱熹">○蘇氏曰。稱人之善。必本其父兄師友。厚之至也。</commentary>
-      <sub_commentary id="論語-公冶長-02-01-C03-S01" commentator="饒魯">雙峯饒氏曰。稱人善。已可言厚。又推本其父兄師友。乃厚之至也。</sub_commentary>
+      <commentary id="論語-公冶長-02-01-C01" commentator="朱熹">子賤。孔子弟子。姓宓。</commentary>
+      <sub_commentary id="論語-公冶長-02-01-C01-S01" commentator="">考之韻書。此字音密。又云姓也。通作虙。音伏。</sub_commentary>
+      <commentary id="論語-公冶長-02-01-C02" commentator="朱熹">名不齊<annotation type="biographical">魯人</annotation>。上斯斯此人。下斯斯此德。子賤蓋能尊賢取友。以成其德者。</commentary>
+      <sub_commentary id="論語-公冶長-02-01-C02-S01" commentator="">說苑。子賤爲單父宰。所父事者二人。所兄事者五人。所友者十一人。皆敎子賤以治人之術。</sub_commentary>
+      <sub_commentary id="論語-公冶長-02-01-C02-S02" commentator="朱熹">○朱子曰。居鄕而多賢。其老者吾當尊敬師事以求其益。其行輩與吾相若者。則納交取友。親炙漸磨。以涵養德性。薰陶氣質。</sub_commentary>
+      <sub_commentary id="論語-公冶長-02-01-C02-S03" commentator="胡寅">○胡氏曰。家語云。子賤少孔子四十九歲。有才智仁愛。爲單父宰。民不忍欺。以年計之。孔子卒時。子賤方年二十餘歲。意其進師夫子。退從諸弟子遊。而切磋以成其德者。故夫子歎之如此。</sub_commentary>
+      <commentary id="論語-公冶長-02-01-C03" commentator="朱熹">故夫子旣歎其賢。而又言若魯無君子。則此人何所取以成此德乎。因以見<annotation type="sound">賢遍反</annotation>魯之多賢也。</commentary>
+      <sub_commentary id="論語-公冶長-02-01-C03-S01" commentator="朱熹">朱子曰。論語中說君子。有說最高者。有大槩說者。如言賢者之類。聖人於子賤南宮适。皆曰君子哉若人。皆大槩說。</sub_commentary>
+      <sub_commentary id="論語-公冶長-02-01-C03-S02" commentator="張栻">○南軒張氏曰。非特歎魯之多賢。言美質係乎薫陶之效如此也。</sub_commentary>
+      <commentary id="論語-公冶長-02-01-C04" commentator="朱熹">○蘇氏曰。稱人之善。必本其父兄師友。厚之至也。</commentary>
+      <sub_commentary id="論語-公冶長-02-01-C04-S01" commentator="饒魯">雙峯饒氏曰。稱人善。已可言厚。又推本其父兄師友。乃厚之至也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-03-01">
@@ -55,7 +62,8 @@
       <sub_commentary id="論語-公冶長-03-01-C02-S02" commentator="朱熹">○朱子曰。子貢畢竟只是器。非不器也。子貢是器之貴者。與賤器不同。然可貴而不可賤。宜於宗廟朝廷而不可退處。此子貢之偏處。</sub_commentary>
       <sub_commentary id="論語-公冶長-03-01-C02-S03" commentator="張栻">○南軒張氏曰。瑚璉雖貴。終未免於可器也。賜能因其所至。而勉其所未至。則亦何所限量哉。</sub_commentary>
       <sub_commentary id="論語-公冶長-03-01-C02-S04" commentator="饒魯">○雙峯饒氏曰。用之宗廟。故曰貴。盛黍稷。故曰重。飾以珠玉。故曰華美。子貢之才。可使從政爲卿大夫。是貴重也。而又有言語文章之可觀。是華美也。</sub_commentary>
-      <sub_commentary id="論語-公冶長-03-01-C02-S05" commentator="胡寅">○胡氏曰。器者。各適其用而不能相通。此以爲有用之成材者。因下文瑚璉而加重其詞爾。○或問子貢未至於子賤之君子歟。雲峯胡氏曰。子賤亦未便不是器之君子。特子賤能有所取以成德。可充之以至於不器。子貢雖有用之成材。尙有所局。而未至於不器也。</sub_commentary>
+      <sub_commentary id="論語-公冶長-03-01-C02-S05" commentator="胡寅">○胡氏曰。器者。各適其用而不能相通。此以爲有用之成材者。因下文瑚璉而加重其詞爾。</sub_commentary>
+      <sub_commentary id="論語-公冶長-03-01-C02-S06" commentator="胡炳文">○或問子貢未至於子賤之君子歟。雲峯胡氏曰。子賤亦未便不是器之君子。特子賤能有所取以成德。可充之以至於不器。子貢雖有用之成材。尙有所局。而未至於不器也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-04-01">
@@ -110,24 +118,21 @@
       <sub_commentary id="論語-公冶長-05-01-C06-S01" commentator="朱熹">朱子曰。據他之材。已自可仕。只是他不伏如此小用了。又欲求進。是他先見大意了。方肯不安於小成。若不見大意者。只安於小成耳。如人食藜藿未食芻豢。只知藜藿之美。及食芻豢。則藜藿不足食矣。又曰。他是不肯便做小底。所謂有天民者。達可行於天下而後行之者也。○問開之未信。若一理見未透。卽是未信否。曰。也不止說一理。行一不義。殺一不辜。得天下不爲。須是眞見得不義不辜處。便不可以得天下。若說略行不義。略殺不辜。做到九分也未甚害。也不妨。這便是未信處。這裏更須玩味省察。體認存養。亦會見得決定恁地。而不可不恁地。所謂脫然如大寐之得醒。方始是信處耳。○開所謂斯。是他見得此箇道理了。只是信未及。他眼前看得闊。只是踐履猶未純熟。他是見得箇規模大。不入這小底窠坐。曾點被他見得高。下面許多事。皆所不屑爲。到他說時便都恁地脫灑。想見他只是天資高。便見得恁地。都不曾做工夫。○點見得高。却於工夫上有疎略處。開見處不如點。然有向進之意。點規模大。開尤縝密。○論資禀之誠慤。則開優於點。語其見趣超詣。脫然無毫髮之累。則點賢於開。然開之進則未已也。</sub_commentary>
       <sub_commentary id="論語-公冶長-05-01-C06-S02" commentator="輔廣">○慶源輔氏曰。器言其志量也。所見者大。所知者明。則其志量。自然不肯安於小成。其進進不已之意。不至於大而化。化而不知之神不止也。則他日所就。果可量乎。</sub_commentary>
       <sub_commentary id="論語-公冶長-05-01-C06-S03" commentator="胡寅">○胡氏曰。開得其大而不局於小。</sub_commentary>
-      <sub_commentary id="論語-公冶長-05-01-C06-S04" commentator="饒魯">○雙峯饒氏曰。集註釋悅字有三。朱子謂悅其篤志。程子謂悅其已見大意。謝氏謂悅其不安於小成。其實相貫。惟其見大意。故不安於小成。惟其不安於小成。故篤志。○按程氏遺書曰。曾點漆雕開已見大意。集註采之。以曾點事在後。不欲學者躐之。故去上二字。</sub_commentary>
-      <sub_commentary id="論語-公冶長-05-01-C06-S05" commentator="胡炳文">○雲峯胡氏曰。已見大意。已字有意味。蓋漆雕開已見大意。而未析其微。曾點已見大意。而易略於細。使二子之學。各有所進。則其已然者固如此。而其未然者。當不止於此也。已字當如此看。</sub_commentary>
+      <sub_commentary id="論語-公冶長-05-01-C06-S04" commentator="饒魯">○雙峯饒氏曰。集註釋悅字有三。朱子謂悅其篤志。程子謂悅其已見大意。謝氏謂悅其不安於小成。其實相貫。惟其見大意。故不安於小成。惟其不安於小成。故篤志。</sub_commentary>
+      <sub_commentary id="論語-公冶長-05-01-C06-S05" commentator="程頤">○按程氏遺書曰。曾點漆雕開已見大意。集註采之。以曾點事在後。不欲學者躐之。故去上二字。</sub_commentary>
+      <sub_commentary id="論語-公冶長-05-01-C06-S06" commentator="胡炳文">○雲峯胡氏曰。已見大意。已字有意味。蓋漆雕開已見大意。而未析其微。曾點已見大意。而易略於細。使二子之學。各有所進。則其已然者固如此。而其未然者。當不止於此也。已字當如此看。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-06-01">
     <hanmun_text>
       <canon id="論語-公冶長-06-01">○子曰。道不行。乘桴。浮于海。從我者。其由與。子路聞之喜。子曰。由也。好勇。過我。無所取材。<annotation type="sound">桴音孚。從好並去聲。與平聲。材與裁同。古字借用。</annotation>
 </canon>
-      <commentary id="論語-公冶長-06-01-C01" commentator="朱熹">桴。筏也。<annotation type="sound">筏房越反。</annotation>
-</commentary>
-      <sub_commentary id="論語-公冶長-06-01-C01-S01" commentator="">編竹木爲之。</sub_commentary>
-      <commentary id="論語-公冶長-06-01-C02" commentator="朱熹">程子曰。浮海之歎。傷天下之無賢君也。子路勇於義。故謂其能從己。皆假設之言耳。</commentary>
-      <sub_commentary id="論語-公冶長-06-01-C02-S01" commentator="">此歎與欲居九夷同意。</sub_commentary>
-      <commentary id="論語-公冶長-06-01-C03" commentator="朱熹">子路以爲實然。而喜夫子之與己。故夫子美其勇。而譏其不能裁度<annotation type="sound">待洛反</annotation>事理。以適於義也。</commentary>
-      <sub_commentary id="論語-公冶長-06-01-C03-S01" commentator="輔廣">慶源輔氏曰。聖人欲浮海。豈有憤世長往之意。其憂時閔道之心。蓋有不得已者。子路不惟今日遂以夫子爲必行。而喜其與己。其平日所爲。多傷於剛果。而不能裁度以適義。如率爾之對。迂也之言。皆是也。夫子所以敎之。</sub_commentary>
-      <sub_commentary id="論語-公冶長-06-01-C03-S02" commentator="胡寅">○胡氏曰。得時行道。使天下無不被其澤。此聖人之本心。世衰道否。至於無所容其身。豈聖人之得已。乘桴浮海。雖假設之辭。然傷時之不我用也。如子路之勇於義。不以流離困苦而二其心。故謂其能從我。是皆憂深思遠而形於言也。子路不知夫子之本心。而喜夫子之與己。可謂直情徑行。而無所忖度也。</sub_commentary>
-      <sub_commentary id="論語-公冶長-06-01-C03-S03" commentator="汪炎昶">○汪氏炎昶曰。集註能不能字。是揚而抑之處。所能者。禀賦之剛果。所不能者。學力之未至也。</sub_commentary>
-      <sub_commentary id="論語-公冶長-06-01-C03-S04" commentator="陳櫟">○新安陳氏曰。旣云勇於義。又云不能裁度事理以適於義。何也。蓋勇於義。是略見大意。能勇於行。不能裁度事理以適於義。是不能審察精義。而有誤勇決行之者。故其仕於衛也。知食焉不避其難之爲義而死之。是勇於義。不知食出公之食爲非義。是不能裁度事理以適於義也。</sub_commentary>
+      <commentary id="論語-公冶長-06-01-C01" commentator="朱熹">桴。筏也。<annotation type="sound">筏房越反。編竹木爲之。</annotation></commentary>
+      <commentary id="論語-公冶長-06-01-C02" commentator="朱熹">程子曰。浮海之歎。傷天下之無賢君也。子路勇於義。故謂其能從己。皆假設之言耳。<annotation type="gloss">此歎與欲居九夷同意。</annotation>子路以爲實然。而喜夫子之與己。故夫子美其勇。而譏其不能裁度<annotation type="sound">待洛反</annotation>事理。以適於義也。</commentary>
+      <sub_commentary id="論語-公冶長-06-01-C02-S01" commentator="輔廣">慶源輔氏曰。聖人欲浮海。豈有憤世長往之意。其憂時閔道之心。蓋有不得已者。子路不惟今日遂以夫子爲必行。而喜其與己。其平日所爲。多傷於剛果。而不能裁度以適義。如率爾之對。迂也之言。皆是也。夫子所以敎之。</sub_commentary>
+      <sub_commentary id="論語-公冶長-06-01-C02-S02" commentator="胡寅">○胡氏曰。得時行道。使天下無不被其澤。此聖人之本心。世衰道否。至於無所容其身。豈聖人之得已。乘桴浮海。雖假設之辭。然傷時之不我用也。如子路之勇於義。不以流離困苦而二其心。故謂其能從我。是皆憂深思遠而形於言也。子路不知夫子之本心。而喜夫子之與己。可謂直情徑行。而無所忖度也。</sub_commentary>
+      <sub_commentary id="論語-公冶長-06-01-C02-S03" commentator="汪炎昶">○汪氏炎昶曰。集註能不能字。是揚而抑之處。所能者。禀賦之剛果。所不能者。學力之未至也。</sub_commentary>
+      <sub_commentary id="論語-公冶長-06-01-C02-S04" commentator="陳櫟">○新安陳氏曰。旣云勇於義。又云不能裁度事理以適於義。何也。蓋勇於義。是略見大意。能勇於行。不能裁度事理以適於義。是不能審察精義。而有誤勇決行之者。故其仕於衛也。知食焉不避其難之爲義而死之。是勇於義。不知食出公之食爲非義。是不能裁度事理以適於義也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-07-01">
@@ -140,10 +145,8 @@
     <hanmun_text>
       <canon id="論語-公冶長-07-02">又問。子曰。由也。千乘之國。可使治其賦也。不知其仁也。<annotation type="sound">乘去聲。</annotation>
 </canon>
-      <commentary id="論語-公冶長-07-02-C01" commentator="朱熹">賦。兵也。古者。以田賦出兵。故謂兵爲賦。春秋傳<annotation type="sound">去聲後凡言春秋傳者同</annotation>所謂悉索<annotation type="sound">所白反</annotation>敝賦。是也。</commentary>
-      <sub_commentary id="論語-公冶長-07-02-C01-S01" commentator="">左傳。襄公八年。悉索敝賦以討于蔡。三十一年。悉索敝賦以來會時事。</sub_commentary>
-      <commentary id="論語-公冶長-07-02-C02" commentator="朱熹">言子路之才可見者如此。仁則不能知也。</commentary>
-      <sub_commentary id="論語-公冶長-07-02-C02-S01" commentator="朱熹">朱子曰。仲由可使治賦。才也。不知其仁。以學言。</sub_commentary>
+      <commentary id="論語-公冶長-07-02-C01" commentator="朱熹">賦。兵也。古者。以田賦出兵。故謂兵爲賦。春秋傳<annotation type="sound">去聲後凡言春秋傳者同</annotation>所謂悉索<annotation type="sound">所白反</annotation>敝賦。是也。<annotation type="source">左傳。襄公八年。悉索敝賦以討于蔡。三十一年。悉索敝賦以來會時事。</annotation>言子路之才可見者如此。仁則不能知也。</commentary>
+      <sub_commentary id="論語-公冶長-07-02-C01-S01" commentator="朱熹">朱子曰。仲由可使治賦。才也。不知其仁。以學言。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-07-03">
@@ -156,8 +159,7 @@
     <hanmun_text>
       <canon id="論語-公冶長-07-04">赤也。何如。子曰。赤也。束帶立於朝。可使與賓客言也。不知其仁也。<annotation type="sound">朝音潮。</annotation>
 </canon>
-      <commentary id="論語-公冶長-07-04-C01" commentator="朱熹">赤。孔子弟子。姓公西。字子華<annotation type="biographical">魯人。</annotation>
-</commentary>
+      <commentary id="論語-公冶長-07-04-C01" commentator="朱熹">赤。孔子弟子。姓公西。字子華<annotation type="biographical">魯人。</annotation></commentary>
       <sub_commentary id="論語-公冶長-07-04-C01-S01" commentator="朱熹">○朱子曰。渾然天理。便是仁。有一毫私意。便是不仁。三子之心。不是都不仁。但是不純爾。○問三子雖全體未是仁。苟於一事上能當理而無私心。亦可謂之一事之仁否。曰。不然。蓋纔說箇仁字。便用以全體言。若一事上能盡仁。便是他全體是仁了。若全體有虧。這一事上必不能盡仁。纔說箇仁字。便包盡許多事無不當理而無私了。所以三子當不得箇仁字。聖人只稱其才。聖門工夫。不過居敬窮理以脩身也。由求只是這些工夫未到。故夫子所以知其未仁。若能主敬以窮理。工夫到此。則德性常用。物欲不行。而仁流行矣。</sub_commentary>
       <sub_commentary id="論語-公冶長-07-04-C01-S02" commentator="輔廣">○慶源輔氏曰。諸子之於仁。蓋亦勉焉而未能有諸己也。故或日一至焉。或月一至焉。能造其域而不能久耳。方其志氣淸明。存養不懈。則是心存而有其仁。及私意橫生。一有間斷。則是心亡而無其仁矣。將以爲有。則有時而無。將以爲無。則有時而有。旣不能必其有無。則以不知告之。</sub_commentary>
       <sub_commentary id="論語-公冶長-07-04-C01-S03" commentator="熊禾">○勿軒熊氏曰。此與後篇由可使有勇。求可使足民赤願爲小相章互見。兵財禮樂。乃國之大政。而三子之意。不足以當之。見聖門有用之學。然治事之才易見。本心之德難全。故夫子皆不許其仁。</sub_commentary>
@@ -185,12 +187,13 @@
   <text_unit id="論語集註大全-公冶長-08-03">
     <hanmun_text>
       <canon id="論語-公冶長-08-03">子曰。弗如也。吾與女。弗如也。</canon>
-      <commentary id="論語-公冶長-08-03-C01" commentator="朱熹">與。許也。○胡氏曰。子貢方人。夫子旣語<annotation type="sound">音御</annotation>以不暇。又問其與回孰愈。以觀其自知之如何。聞一知十。上知<annotation type="sound">去聲</annotation>之資。生知之亞也。聞一知二。中人以上之資。學而知之之才也。子貢。平日以己方回。見其不可企<annotation type="sound">丘氏去智二反</annotation>及。故喩之如此。夫子以其自知之明。而又不難於自屈。</commentary>
-      <sub_commentary id="論語-公冶長-08-03-C01-S01" commentator="朱熹">朱子曰。凡人有不及人處。多不能自知。雖知亦不肯屈服。如子貢自屈於顔子。可謂高明。夫子所以與其弗如之說。</sub_commentary>
-      <sub_commentary id="論語-公冶長-08-03-C01-S02" commentator="輔廣">○慶源輔氏曰。自屈生於自知。自知之明。則不容於不自屈也。且自知之明。則不安於已知。不難於自屈。則不畫於已至。此夫子所以許之。</sub_commentary>
-      <commentary id="論語-公冶長-08-03-C02" commentator="朱熹">故旣然之。又重<annotation type="sound">去聲</annotation>許之。此其所以終聞性與天道。不特聞一知二而已也。</commentary>
-      <sub_commentary id="論語-公冶長-08-03-C02-S01" commentator="朱熹">朱子曰。聖人之道。大段用敏悟曉得底。敏悟曉得時。方擔荷得去。如子貢雖所行未實。然他却極是曉得。擔荷得去。使其見處更長一格。則所行自然又進一步。聖門自曾顔而下。便用還子貢。如冉閔非無德行。然終是曉不甚得。擔荷聖人之道不去。所以孔子愛呼子貢而與之語。意蓋如此。</sub_commentary>
-      <sub_commentary id="論語-公冶長-08-03-C02-S02" commentator="陳櫟">○新安陳氏曰。孔門穎悟。莫如顔子。子貢可以亞之。所以終得聞性與天道。與一以貫之。豈局於聞一知二者哉。</sub_commentary>
+      <commentary id="論語-公冶長-08-03-C01" commentator="朱熹">與。許也。</commentary>
+      <commentary id="論語-公冶長-08-03-C02" commentator="朱熹">○胡氏曰。子貢方人。夫子旣語<annotation type="sound">音御</annotation>以不暇。又問其與回孰愈。以觀其自知之如何。聞一知十。上知<annotation type="sound">去聲</annotation>之資。生知之亞也。聞一知二。中人以上之資。學而知之之才也。子貢。平日以己方回。見其不可企<annotation type="sound">丘氏去智二反</annotation>及。故喩之如此。夫子以其自知之明。而又不難於自屈。</commentary>
+      <sub_commentary id="論語-公冶長-08-03-C02-S01" commentator="朱熹">朱子曰。凡人有不及人處。多不能自知。雖知亦不肯屈服。如子貢自屈於顔子。可謂高明。夫子所以與其弗如之說。</sub_commentary>
+      <sub_commentary id="論語-公冶長-08-03-C02-S02" commentator="輔廣">○慶源輔氏曰。自屈生於自知。自知之明。則不容於不自屈也。且自知之明。則不安於已知。不難於自屈。則不畫於已至。此夫子所以許之。</sub_commentary>
+      <commentary id="論語-公冶長-08-03-C03" commentator="朱熹">故旣然之。又重<annotation type="sound">去聲</annotation>許之。此其所以終聞性與天道。不特聞一知二而已也。</commentary>
+      <sub_commentary id="論語-公冶長-08-03-C03-S01" commentator="朱熹">朱子曰。聖人之道。大段用敏悟曉得底。敏悟曉得時。方擔荷得去。如子貢雖所行未實。然他却極是曉得。擔荷得去。使其見處更長一格。則所行自然又進一步。聖門自曾顔而下。便用還子貢。如冉閔非無德行。然終是曉不甚得。擔荷聖人之道不去。所以孔子愛呼子貢而與之語。意蓋如此。</sub_commentary>
+      <sub_commentary id="論語-公冶長-08-03-C03-S02" commentator="陳櫟">○新安陳氏曰。孔門穎悟。莫如顔子。子貢可以亞之。所以終得聞性與天道。與一以貫之。豈局於聞一知二者哉。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-09-01">
@@ -259,11 +262,13 @@
   <text_unit id="論語集註大全-公冶長-13-01">
     <hanmun_text>
       <canon id="論語-公冶長-13-01">○子路。有聞。未之能行。唯恐有聞。</canon>
-      <commentary id="論語-公冶長-13-01-C01" commentator="朱熹">前所聞者。旣未及行。故恐復<annotation type="sound">扶又反</annotation>有所聞。而行之不給也。○范氏曰。子路聞善。勇於必行。門人自以爲弗及也。故著之。若子路可謂能用其勇矣。</commentary>
-      <sub_commentary id="論語-公冶長-13-01-C01-S01" commentator="朱熹">朱子曰。子路不急於聞。而急於行。此古人爲己之實處。如人之飮食。珍羞羅列。須喫盡方好。喫不盡。又增加亦徒然。</sub_commentary>
-      <sub_commentary id="論語-公冶長-13-01-C01-S02" commentator="張栻">○南軒張氏曰。有所聞而實未副。勇者之所恥也。唯恐有聞。則其篤於躬行可知。門人記此。亦可謂善觀子路者矣。然比之得一善。拳拳服膺而不失者。則未免有强力之意耳。</sub_commentary>
-      <sub_commentary id="論語-公冶長-13-01-C01-S03" commentator="輔廣">○慶源輔氏曰。人之有勇。多有用於非所當用者。子路之勇。用以力行。眞能用其勇。矣</sub_commentary>
-      <sub_commentary id="論語-公冶長-13-01-C01-S04" commentator="熊禾">○勿軒熊氏曰。子路勇於力行。而致知工夫不及。所以死於孔悝之難。○或曰。此卽子路聞斯行之之勇。門人以爲弗及而著之。夫子以爲兼人而退之。何也。雲峯胡氏曰。著之者。門人弗及其行之勇。推敬之辭也。退之者。夫子恐其徙事乎行之勇。陶成之術也。</sub_commentary>
+      <commentary id="論語-公冶長-13-01-C01" commentator="朱熹">前所聞者。旣未及行。故恐復<annotation type="sound">扶又反</annotation>有所聞。而行之不給也。</commentary>
+      <commentary id="論語-公冶長-13-01-C02" commentator="朱熹">○范氏曰。子路聞善。勇於必行。門人自以爲弗及也。故著之。若子路可謂能用其勇矣。</commentary>
+      <sub_commentary id="論語-公冶長-13-01-C02-S01" commentator="朱熹">朱子曰。子路不急於聞。而急於行。此古人爲己之實處。如人之飮食。珍羞羅列。須喫盡方好。喫不盡。又增加亦徒然。</sub_commentary>
+      <sub_commentary id="論語-公冶長-13-01-C02-S02" commentator="張栻">○南軒張氏曰。有所聞而實未副。勇者之所恥也。唯恐有聞。則其篤於躬行可知。門人記此。亦可謂善觀子路者矣。然比之得一善。拳拳服膺而不失者。則未免有强力之意耳。</sub_commentary>
+      <sub_commentary id="論語-公冶長-13-01-C02-S03" commentator="輔廣">○慶源輔氏曰。人之有勇。多有用於非所當用者。子路之勇。用以力行。眞能用其勇。矣</sub_commentary>
+      <sub_commentary id="論語-公冶長-13-01-C02-S04" commentator="熊禾">○勿軒熊氏曰。子路勇於力行。而致知工夫不及。所以死於孔悝之難。</sub_commentary>
+      <sub_commentary id="論語-公冶長-13-01-C02-S05" commentator="胡炳文">○或曰。此卽子路聞斯行之之勇。門人以爲弗及而著之。夫子以爲兼人而退之。何也。雲峯胡氏曰。著之者。門人弗及其行之勇。推敬之辭也。退之者。夫子恐其徙事乎行之勇。陶成之術也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-14-01">
@@ -274,13 +279,14 @@
       <sub_commentary id="論語-公冶長-14-01-C01-S01" commentator="">恃其天資。多怠於學。</sub_commentary>
       <commentary id="論語-公冶長-14-01-C02" commentator="朱熹">位高者。多恥下問。</commentary>
       <sub_commentary id="論語-公冶長-14-01-C02-S01" commentator="">位高自驕。多恥問於卑下。</sub_commentary>
-      <commentary id="論語-公冶長-14-01-C03" commentator="朱熹">故諡法。有以勤學好問爲文者。蓋亦人所難也。孔圉得諡爲文。以此而已。○蘇氏曰。孔文子使太叔疾出其妻而妻<annotation type="sound">去聲</annotation>之。疾通於初妻之娣<annotation type="sound">大計反</annotation>。文子怒。將攻之。訪於仲尼。仲尼不對。命駕而行。疾奔宋。文子使疾弟遺。室孔姞<annotation type="sound">渠乙反。</annotation>其爲人如此。而諡曰文。此子貢之所以疑而問也。</commentary>
-      <sub_commentary id="論語-公冶長-14-01-C03-S01" commentator="">春秋左氏傳云。哀公十一年冬。衛太叔疾出奔宋。初疾娶于宋子朝。<annotation type="biographical">子朝。宋人。衛大夫。</annotation>其娣嬖。子朝出。孔文子使疾出其妻。<annotation type="gloss">出宋朝之女。</annotation>而妻之。疾使侍人誘其初妻之娣。寘於犁。<annotation type="gloss">衛邑。</annotation>而爲之一宮。如二妻。文子怒。欲攻之。仲尼止之。遂奪其妻。<annotation type="gloss">文子遂奪其女。不嫁太叔疾。</annotation>或淫于外州。外州人奪之軒以獻。<annotation type="gloss">奪太叔疾之軒車。以獻於君。</annotation>恥是二者。<annotation type="gloss">以奪妻奪軒二事爲恥。</annotation>故出。衛人立其弟遺。<annotation type="biographical">遺。疾之弟。</annotation>使室孔姞。<annotation type="gloss">孔姞文子之女。疾之妻也。使遺室之。</annotation>孔文子之將攻太叔也。訪於仲尼。仲尼曰。胡簋之事。<annotation type="gloss">胡簋。禮器也。夏曰胡。周曰簋。</annotation>則嘗學之矣。甲兵之事。未之聞也。退命駕而行。</sub_commentary>
-      <commentary id="論語-公冶長-14-01-C04" commentator="朱熹">孔子不沒其善。言能如此。亦足以爲文矣。非經天緯地之文也。</commentary>
-      <sub_commentary id="論語-公冶長-14-01-C04-S01" commentator="">史記謚法解。惟周公旦。太公望。嗣王業建功于牧野。終將葬。乃制謚。遂叙謚法。謚者。行之迹。號者。功之表。有大功則賜之善號。以爲稱也。車服者。位之章也。是以大行受大名。細行受細名。行出於己。名出於人。名。謂謚號。經緯天地文。道德博聞文。勤學好問文。慈惠愛民文。愍民惠禮文。賜民爵位文。</sub_commentary>
-      <sub_commentary id="論語-公冶長-14-01-C04-S02" commentator="朱熹">○朱子曰。此章因論謚而發。然人有一善之可稱。聖人亦必取之。此天地之量也。○問孔姞事如此不好。便敏學好問。濟得甚事。曰。古謚法甚寬。所謂節以一惠。言只有一善亦取之。節者。節略而取其一善也。孔文子固是不好。只敏學下問。亦是他好處。周禮。謚只有二十八字。不成說孔文子與文王一般。蓋人有善多者。則摘其尤善者一事以爲謚。亦有只有一善。則只取其一善以爲謚。而隱其惡。如孔文子是也。惟無一善可稱。而純於惡。然後名曰幽厲耳。○如織布絹。經是直底。緯是橫底。經天緯地。是一橫一直。皆是文理。故謂之文。裁成天地之道。輔相天地之宜。此便是經緯天地之文。</sub_commentary>
-      <sub_commentary id="論語-公冶長-14-01-C04-S03" commentator="胡寅">○胡氏曰。日月星辰。風雨霜露。天文也。山嶽河海。草木花卉。地文也。微而鳥獸蟲魚。皆有文焉。舜在璿璣玉衡。以齊七政。經天之文也。封山濬川。若草木鳥獸。緯地之文也。天文粲乎上。地文陳乎下。聖人處乎中而經緯之。所以裁成輔相之以爲用也。</sub_commentary>
-      <sub_commentary id="論語-公冶長-14-01-C04-S04" commentator="馮椅">○厚齋馮氏曰。謚法之爲文者六。而勤學好問居其一。殆取諸此歟。</sub_commentary>
+      <commentary id="論語-公冶長-14-01-C03" commentator="朱熹">故諡法。有以勤學好問爲文者。蓋亦人所難也。孔圉得諡爲文。以此而已。</commentary>
+      <commentary id="論語-公冶長-14-01-C04" commentator="朱熹">○蘇氏曰。孔文子使太叔疾出其妻而妻<annotation type="sound">去聲</annotation>之。疾通於初妻之娣<annotation type="sound">大計反</annotation>。文子怒。將攻之。訪於仲尼。仲尼不對。命駕而行。疾奔宋。文子使疾弟遺。室孔姞<annotation type="sound">渠乙反。</annotation>其爲人如此。而諡曰文。此子貢之所以疑而問也。</commentary>
+      <sub_commentary id="論語-公冶長-14-01-C04-S01" commentator="">春秋左氏傳云。哀公十一年冬。衛太叔疾出奔宋。初疾娶于宋子朝。<annotation type="biographical">子朝。宋人。衛大夫。</annotation>其娣嬖。子朝出。孔文子使疾出其妻。<annotation type="gloss">出宋朝之女。</annotation>而妻之。疾使侍人誘其初妻之娣。寘於犁。<annotation type="gloss">衛邑。</annotation>而爲之一宮。如二妻。文子怒。欲攻之。仲尼止之。遂奪其妻。<annotation type="gloss">文子遂奪其女。不嫁太叔疾。</annotation>或淫于外州。外州人奪之軒以獻。<annotation type="gloss">奪太叔疾之軒車。以獻於君。</annotation>恥是二者。<annotation type="gloss">以奪妻奪軒二事爲恥。</annotation>故出。衛人立其弟遺。<annotation type="biographical">遺。疾之弟。</annotation>使室孔姞。<annotation type="gloss">孔姞文子之女。疾之妻也。使遺室之。</annotation>孔文子之將攻太叔也。訪於仲尼。仲尼曰。胡簋之事。<annotation type="gloss">胡簋。禮器也。夏曰胡。周曰簋。</annotation>則嘗學之矣。甲兵之事。未之聞也。退命駕而行。</sub_commentary>
+      <commentary id="論語-公冶長-14-01-C05" commentator="朱熹">孔子不沒其善。言能如此。亦足以爲文矣。非經天緯地之文也。</commentary>
+      <sub_commentary id="論語-公冶長-14-01-C05-S01" commentator="">史記謚法解。惟周公旦。太公望。嗣王業建功于牧野。終將葬。乃制謚。遂叙謚法。謚者。行之迹。號者。功之表。有大功則賜之善號。以爲稱也。車服者。位之章也。是以大行受大名。細行受細名。行出於己。名出於人。名。謂謚號。經緯天地文。道德博聞文。勤學好問文。慈惠愛民文。愍民惠禮文。賜民爵位文。</sub_commentary>
+      <sub_commentary id="論語-公冶長-14-01-C05-S02" commentator="朱熹">○朱子曰。此章因論謚而發。然人有一善之可稱。聖人亦必取之。此天地之量也。○問孔姞事如此不好。便敏學好問。濟得甚事。曰。古謚法甚寬。所謂節以一惠。言只有一善亦取之。節者。節略而取其一善也。孔文子固是不好。只敏學下問。亦是他好處。周禮。謚只有二十八字。不成說孔文子與文王一般。蓋人有善多者。則摘其尤善者一事以爲謚。亦有只有一善。則只取其一善以爲謚。而隱其惡。如孔文子是也。惟無一善可稱。而純於惡。然後名曰幽厲耳。○如織布絹。經是直底。緯是橫底。經天緯地。是一橫一直。皆是文理。故謂之文。裁成天地之道。輔相天地之宜。此便是經緯天地之文。</sub_commentary>
+      <sub_commentary id="論語-公冶長-14-01-C05-S03" commentator="胡寅">○胡氏曰。日月星辰。風雨霜露。天文也。山嶽河海。草木花卉。地文也。微而鳥獸蟲魚。皆有文焉。舜在璿璣玉衡。以齊七政。經天之文也。封山濬川。若草木鳥獸。緯地之文也。天文粲乎上。地文陳乎下。聖人處乎中而經緯之。所以裁成輔相之以爲用也。</sub_commentary>
+      <sub_commentary id="論語-公冶長-14-01-C05-S04" commentator="馮椅">○厚齋馮氏曰。謚法之爲文者六。而勤學好問居其一。殆取諸此歟。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-15-01">
@@ -293,7 +299,7 @@
       <sub_commentary id="論語-公冶長-15-01-C02-S02" commentator="朱熹">○朱子曰。有章。是有章程條法。有服。是貴賤衣冠。各有制度。鄭國人謂取我田疇而伍之。取我衣冠而褚之。是子産爲國時。衣服有定制。不敢著底。皆收之囊中。故曰。取而褚之。又曰。有章。是一都一鄙。各有規矩。有服。是衣冠服用。皆有等級高卑。義字有剛斷之意。其養民則惠。及使民則義。惠與義相反。便見得子産之政。不專在於寬。就都鄙有章處。見得義字在子産上。不在民上。○或問四者亦有序乎。曰。行己恭則其事上。非有容悅之私而能敬矣。惠於民而後使之以義。則民雖勞而不怨矣。</sub_commentary>
       <sub_commentary id="論語-公冶長-15-01-C02-S03" commentator="陳櫟">○新安陳氏曰。事上之敬。卽行己之恭之所推。使民之義。又所以濟其養民之惠也。</sub_commentary>
       <commentary id="論語-公冶長-15-01-C03" commentator="朱熹">○吳氏曰。數<annotation type="sound">上聲下同</annotation>其事而責之者。其所善者多也。臧文仲不仁者三。不知<annotation type="sound">去聲</annotation>者三是也。</commentary>
-      <sub_commentary id="論語-公冶長-15-01-C03-S01" commentator="張庸">張氏存中曰。左傳。文公三年秋。八月丁卯。大事于大廟。躋僖公。逆祀也。僖是閔兄。嘗爲臣。位應在下。今躋居閔上。故曰逆祀。仲尼曰。臧文仲不仁者三。不知者三。下展禽。展禽。柳下惠也。文仲知其賢。而使在下位。不與立於朝也。廢六關。塞關。陽關之屬。凡六關。所以禁絶來遊而廢之。妾織蒲。以蒲爲席。是與民爭利。三不仁也。作虛器。謂居蔡之室。而山節藻梲也。有其器。無其位。故曰虛。縱逆祀。聽夏父弗忌躋僖公。祀爰居。爰居。海鳥也。三不知也。又按家語顔回篇曰。置六關。王肅云。六關。關名。魯本無此關。文仲置之。以稅行客。故爲不仁。傳曰。廢六關。未知孰是。姑倂錄之。</sub_commentary>
+      <sub_commentary id="論語-公冶長-15-01-C03-S01" commentator="張庸">張氏存中曰。左傳。文公三年秋。八月丁卯。大事于大廟。躋僖公。逆祀也。<annotation type="gloss">僖是閔兄。嘗爲臣。位應在下。今躋居閔上。故曰逆祀。</annotation>仲尼曰。臧文仲不仁者三。不知者三。下展禽。<annotation type="gloss">展禽。柳下惠也。文仲知其賢。而使在下位。不與立於朝也。</annotation>廢六關。<annotation type="gloss">塞關。陽關之屬。凡六關。所以禁絶來遊而廢之。</annotation>妾織蒲。<annotation type="gloss">以蒲爲席。是與民爭利。</annotation>三不仁也。作虛器。<annotation type="gloss">謂居蔡之室。而山節藻梲也。有其器。無其位。故曰虛。</annotation>縱逆祀。<annotation type="gloss">聽夏父弗忌躋僖公。</annotation>祀爰居。<annotation type="gloss">爰居。海鳥也。</annotation>三不知也。又按家語顔回篇曰。置六關。王肅云。六關。關名。魯本無此關。文仲置之。以稅行客。故爲不仁。傳曰。廢六關。未知孰是。姑倂錄之。</sub_commentary>
       <commentary id="論語-公冶長-15-01-C04" commentator="朱熹">數其事而稱之者。猶有所未至也。子産有君子之道四焉是也。今或以一言蓋一人。一事蓋一時。皆非也。</commentary>
       <sub_commentary id="論語-公冶長-15-01-C04-S01" commentator="馮椅">厚齋馮氏曰。自其立謗政。作丘賦。制參辟。鑄刑書言之。其所未盡者誠多也。自春秋之時言之。知君子之道者誠寡也。聖人之言。褒不溢美。貶不溢惡。稱其所長之多。而所短自不能掩爾。</sub_commentary>
       <sub_commentary id="論語-公冶長-15-01-C04-S02" commentator="胡炳文">○雲峯胡氏曰。集註於使民義。獨跡其實而言者。子産爲政三年。輿人頌之曰。我有子弟。子産敎之。我有田疇。子産植之。及其卒也。孔子聞之曰。古之遺愛也。先儒云。子産精神全在義字上。夫民之所以頌之。夫子所以取之者。以其惠而能義。孟子所謂惠而不知爲政。姑指濟人一事而言爾。</sub_commentary>
@@ -302,11 +308,12 @@
   <text_unit id="論語集註大全-公冶長-16-01">
     <hanmun_text>
       <canon id="論語-公冶長-16-01">○子曰。晏平仲。善與人交。久而敬之。</canon>
-      <commentary id="論語-公冶長-16-01-C01" commentator="朱熹">晏平仲。齊大夫。名嬰。程子曰。人交久則敬衰。久而能敬。所以爲善。</commentary>
-      <sub_commentary id="論語-公冶長-16-01-C01-S01" commentator="張栻">南軒張氏曰。聖人論豫之六二。介于石。不終日貞吉。以爲君子上交不諂。下交不瀆。爲知幾。蓋交道易以凌夷。非正其志者。莫之能守也。交久而敬不衰。亦可謂善矣。聖人於人雖一善必錄。天地之心也。</sub_commentary>
-      <sub_commentary id="論語-公冶長-16-01-C01-S02" commentator="黃榦">○勉齋黃氏曰。朋友人倫之一。可不敬乎。攝以威儀。相觀以善。一有不敬。則失朋友之道矣。惟其久而敬也。則愈久而愈親。拍肩執袂。以爲氣合。酒食遊戲相徵逐。以爲生死不相背負。未有能全交者也。夫子美平仲之善。交友之道。盡於此矣。</sub_commentary>
-      <sub_commentary id="論語-公冶長-16-01-C01-S03" commentator="葉夢得">○葉氏少蘊曰。夫子在齊。與平仲處者八年。故知其如此。</sub_commentary>
-      <sub_commentary id="論語-公冶長-16-01-C01-S04" commentator="陳櫟">○新安陳氏曰。常人之交。初則敬久則玩。久而玩。必不能全交。久而不替初心之敬。所以爲善交也。</sub_commentary>
+      <commentary id="論語-公冶長-16-01-C01" commentator="朱熹">晏平仲。齊大夫。名嬰。</commentary>
+      <commentary id="論語-公冶長-16-01-C02" commentator="朱熹">程子曰。人交久則敬衰。久而能敬。所以爲善。</commentary>
+      <sub_commentary id="論語-公冶長-16-01-C02-S01" commentator="張栻">南軒張氏曰。聖人論豫之六二。介于石。不終日貞吉。以爲君子上交不諂。下交不瀆。爲知幾。蓋交道易以凌夷。非正其志者。莫之能守也。交久而敬不衰。亦可謂善矣。聖人於人雖一善必錄。天地之心也。</sub_commentary>
+      <sub_commentary id="論語-公冶長-16-01-C02-S02" commentator="黃榦">○勉齋黃氏曰。朋友人倫之一。可不敬乎。攝以威儀。相觀以善。一有不敬。則失朋友之道矣。惟其久而敬也。則愈久而愈親。拍肩執袂。以爲氣合。酒食遊戲相徵逐。以爲生死不相背負。未有能全交者也。夫子美平仲之善。交友之道。盡於此矣。</sub_commentary>
+      <sub_commentary id="論語-公冶長-16-01-C02-S03" commentator="葉夢得">○葉氏少蘊曰。夫子在齊。與平仲處者八年。故知其如此。</sub_commentary>
+      <sub_commentary id="論語-公冶長-16-01-C02-S04" commentator="陳櫟">○新安陳氏曰。常人之交。初則敬久則玩。久而玩。必不能全交。久而不替初心之敬。所以爲善交也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-17-01">
@@ -320,7 +327,8 @@
       <sub_commentary id="論語-公冶長-17-01-C02-S02" commentator="張栻">○南軒張氏曰。所貴乎知者。爲其明見理之是非也。方其時。世俗以小慧爲知。故於文仲有惑焉。夫子明之。使人知夫所謂知者。在此而不在彼也。</sub_commentary>
       <sub_commentary id="論語-公冶長-17-01-C02-S03" commentator="陳櫟">○新安陳氏曰。不務民義。本文無此意。然諂瀆鬼神者。必不務民義。務民義者。必不諂瀆鬼神。二者常相關。樊遲問知。子曰。務民之義。敬鬼神而遠之。可謂知矣。朱子蓋卽答樊遲問知之意。以斷臧文仲歟。</sub_commentary>
       <commentary id="論語-公冶長-17-01-C03" commentator="朱熹">○張子曰。<annotation type="biographical">張子。名載。字子厚。號橫渠先生。長安人。</annotation>山節藻梲。爲藏龜之室。祀爰居之義。同歸於不知宜矣。</commentary>
-      <sub_commentary id="論語-公冶長-17-01-C03-S01" commentator="朱熹">朱子曰。三不知。皆是諂瀆鬼神之事。○國語魯語。海鳥曰爰居。止於魯東門之外三日。臧文仲使國人祭之。文仲以爲神。故命人祭之。</sub_commentary>
+      <sub_commentary id="論語-公冶長-17-01-C03-S01" commentator="朱熹">朱子曰。三不知。皆是諂瀆鬼神之事。</sub_commentary>
+      <sub_commentary id="論語-公冶長-17-01-C03-S02" commentator="">○國語魯語。海鳥曰爰居。止於魯東門之外三日。臧文仲使國人祭之。文仲以爲神。故命人祭之。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-18-01">
@@ -332,7 +340,8 @@
       <commentary id="論語-公冶長-18-01-C02" commentator="朱熹">其爲人也喜怒不形。物我無間<annotation type="sound">去聲</annotation>。知有其國。而不知有其身。其忠盛矣。故子張疑其仁。</commentary>
       <sub_commentary id="論語-公冶長-18-01-C02-S01" commentator="黃榦">勉齋黃氏曰。喜怒不形。釋三仕三已無喜慍。物我無間。釋舊政告新。知有其國。而不知有其身。通釋上兩節。</sub_commentary>
       <commentary id="論語-公冶長-18-01-C03" commentator="朱熹">然其所以三仕三已。而告新令尹者。未知其皆出於天理。而無人欲之私也。是以夫子但許其忠。而未許其仁也。</commentary>
-      <sub_commentary id="論語-公冶長-18-01-C03-S01" commentator="朱熹">或問令尹子文忠矣。孔子不許其仁。何也。程子曰。此只是忠。不可謂之仁。若比干之忠。見得時便是仁也。○問令尹子文之忠。若其果無私意。出於至誠惻怛。便可謂之仁否。朱子曰。固是。然不消泥他事上說。須看他三仕三已。還是當否。以舊政告新令尹。又須看他告得是否。只緣他大體旣不是了。故其小節有不足取。如管仲之三歸反坫。聖人却與其仁之功者。以其立義正也。故管仲是天下之大義。子文是一人之私行耳。</sub_commentary>
+      <sub_commentary id="論語-公冶長-18-01-C03-S01" commentator="程子">或問令尹子文忠矣。孔子不許其仁。何也。程子曰。此只是忠。不可謂之仁。若比干之忠。見得時便是仁也。</sub_commentary>
+      <sub_commentary id="論語-公冶長-18-01-C03-S02" commentator="朱熹">○問令尹子文之忠。若其果無私意。出於至誠惻怛。便可謂之仁否。朱子曰。固是。然不消泥他事上說。須看他三仕三已。還是當否。以舊政告新令尹。又須看他告得是否。只緣他大體旣不是了。故其小節有不足取。如管仲之三歸反坫。聖人却與其仁之功者。以其立義正也。故管仲是天下之大義。子文是一人之私行耳。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-18-02">
@@ -345,16 +354,16 @@
       <sub_commentary id="論語-公冶長-18-02-C02-S01" commentator="朱熹">朱子曰。有人事當於理。而未必無私心。有人無私心。而處事又未必當於理。惟仁者內無私心。而外之處事。又當於理。須表裏心事。一皆純乎天理。而無一毫之私乃可。</sub_commentary>
       <commentary id="論語-公冶長-18-02-C03" commentator="朱熹">今以是而觀二子之事。雖其制行<annotation type="sound">去聲</annotation>之高。若不可及。然皆未有以見其必當於理。而眞無私心也。子張未識仁體。而悅於苟難。</commentary>
       <sub_commentary id="論語-公冶長-18-02-C03-S01" commentator="">荀子不苟篇曰。君子行不貴苟難。唯其當之爲貴。註。當。謂合禮義也。</sub_commentary>
-      <commentary id="論語-公冶長-18-02-C04" commentator="朱熹">遂以小者<annotation type="gloss">二子之小善</annotation>。信其大者<annotation type="gloss">仁</annotation>。夫子之不許也宜哉。讀者於此。更以上章不知其仁。</commentary>
-      <sub_commentary id="論語-公冶長-18-02-C04-S01" commentator="">雍也仁而不佞。及孟武伯問子路仁乎。</sub_commentary>
-      <commentary id="論語-公冶長-18-02-C05" commentator="朱熹">後篇仁則吾不知之語。<annotation type="gloss">憲問克伐怨欲不行。</annotation>幷與三仁。<annotation type="gloss">微子箕子比干。</annotation>夷齊之事<annotation type="gloss">求仁得仁</annotation>。觀之。則彼此交盡。而仁之爲義可識矣。</commentary>
-      <sub_commentary id="論語-公冶長-18-02-C05-S01" commentator="">問陳文子之淸。令尹子文之忠。使聖人爲之。則是仁否。程子曰。不然。聖人爲之。亦只是淸忠。</sub_commentary>
-      <sub_commentary id="論語-公冶長-18-02-C05-S02" commentator="朱熹">○朱子曰。仁者心之德。聖人所以不許二子者。正以其事雖可觀。而其本心或有不然也。子文三仕三已。略無喜慍。盡以舊政告之新尹。文子有馬十乘。棄之如敝屣然。此豈是易事。後人因孔子不許之以仁。便以二子之事。爲未足道。此却不可。須當思二子所爲如此高絶。而聖人不許之以仁者。因如何。便見得二子不可易及。仁之體段。實是如何。切不可容易看。○二子忠淸。只就事上說。若比干夷齊之忠淸。只就心上說。比干夷齊。是有本底忠淸。忠淸裏有仁。二子之忠淸。只喚做忠淸。○問子文文子之事。程子謂聖人爲之。亦只是淸忠。夫聖人無一事之非仁。而乃云爾者。何也。南軒張氏曰。程子之意。大要以爲此事。只得謂之淸忠。然在二子爲之。曰忠曰淸而止矣。仁則未知也。在聖人。事或有類此者。以其事言。亦只得謂之忠淸。然而所以然者。則亦不妨其爲仁也。如伯夷之事。雖以淸目之。亦何害其爲仁乎。</sub_commentary>
-      <sub_commentary id="論語-公冶長-18-02-C05-S03" commentator="胡寅">○胡氏曰。不知其仁。謂非全體不息者。不足以當之也。仁則吾不知。謂仁則天理渾然。自無克伐怨欲之累。不行不足以言之也。殷有三仁。謂三人同出於至誠惻怛之意。故不咈乎愛之理。而有以全其心之德也。夷齊之仁。謂皆求合乎天理之正。而卽乎人心之安也。夫全體者。無虧欠也。不息者。無間斷也。至於外若無虧欠間斷。而中之私意根萌猶在焉。亦不得謂之仁。必其見於事者。皆當於理。而發於心者。皆無所私。然後可以謂之仁也。</sub_commentary>
-      <sub_commentary id="論語-公冶長-18-02-C05-S04" commentator="饒魯">○雙峯饒氏曰。論語言仁。有以德言者。有以事言者。如雍也仁而不佞。問子路仁乎。克伐怨欲不行焉。可以爲難。皆是以德言。子文文子未知焉得仁。夷齊求仁得仁。殷有三仁。皆是以事言。以德言。非全體而不息。不足以當之。以事言。則須當理而無私心。乃可以當之。顔子於仁。可言全體。仲弓便不可謂之全體。顔子三月不違。庶幾久而不息。日月至焉。能至而不能久。不可謂之不息。夷齊三仁。事當理而心無私。故皆可謂之仁。子文文子之事。非特心未能無私。而事亦不當理。何以得爲仁乎。</sub_commentary>
-      <commentary id="論語-公冶長-18-02-C06" commentator="朱熹">今以他書考之。子文之相<annotation type="sound">去聲</annotation>楚。所謀者。無非僭王猾<annotation type="sound">戶八反</annotation>夏之事。</commentary>
-      <sub_commentary id="論語-公冶長-18-02-C06-S01" commentator="">左傳莊公三十年。楚殺令尹子元。以鬬穀於菟爲令尹。僖公二十三年。楚成得臣伐陳。取焦夷。子文以爲功。使子玉爲令尹。子文爲令尹。凡二十八年。註。杜氏曰。按莊公三十年。楚成王立九年矣。僖公二十三年。卽成王之三十六年也。楚自武王三十七年。僭稱王。魯桓公之八年也。武王五十一年卒。子文王立。文王十三年卒。子堵敖立。堵敖五年卒。弟成王立。僖公元年。楚成王之十四年也。楚伐鄭。鄭卽齊故也。五年。楚鬬穀於菟滅弦。六年。楚子圍許。許男面縛銜璧。乃釋之。十二年。楚人滅黃。十五年。楚人伐隨。二十年。隨以漢東諸侯叛楚。楚鬬穀於菟帥師伐隨。取成而還。二十一年。宋人以爲鹿上之盟。以求諸侯於楚。楚人許之。諸侯會宋公于孟。楚執宋公以伐宋。已而釋之。二十二年。楚人伐宋。宋公及楚人戰于泓。宋師敗績。公傷股。明年宋襄公死。二十三年。楚師伐陳。討其貳於宋也。此僭王猾夏之事也。</sub_commentary>
-      <commentary id="論語-公冶長-18-02-C07" commentator="朱熹">文子之仕齊。旣失正君討賊之義。<annotation type="gloss">上不能規正莊公。次不能討杼弑逆。</annotation>又不數歲而復<annotation type="sound">扶又反</annotation>反於齊焉。</commentary>
+      <commentary id="論語-公冶長-18-02-C04" commentator="朱熹">遂以小者<annotation type="gloss">二子之小善</annotation>。信其大者<annotation type="gloss">仁</annotation>。夫子之不許也宜哉。讀者於此。更以上章不知其仁。<annotation type="gloss">雍也仁而不佞。及孟武伯問子路仁乎。</annotation>後篇仁則吾不知之語。<annotation type="gloss">憲問克伐怨欲不行。</annotation>幷與三仁。<annotation type="gloss">微子箕子比干。</annotation>夷齊之事<annotation type="gloss">求仁得仁</annotation>。觀之。則彼此交盡。而仁之爲義可識矣。</commentary>
+      <sub_commentary id="論語-公冶長-18-02-C04-S01" commentator="">問陳文子之淸。令尹子文之忠。使聖人爲之。則是仁否。程子曰。不然。聖人爲之。亦只是淸忠。</sub_commentary>
+      <sub_commentary id="論語-公冶長-18-02-C04-S02" commentator="朱熹">○朱子曰。仁者心之德。聖人所以不許二子者。正以其事雖可觀。而其本心或有不然也。子文三仕三已。略無喜慍。盡以舊政告之新尹。文子有馬十乘。棄之如敝屣然。此豈是易事。後人因孔子不許之以仁。便以二子之事。爲未足道。此却不可。須當思二子所爲如此高絶。而聖人不許之以仁者。因如何。便見得二子不可易及。仁之體段。實是如何。切不可容易看。○二子忠淸。只就事上說。若比干夷齊之忠淸。只就心上說。比干夷齊。是有本底忠淸。忠淸裏有仁。二子之忠淸。只喚做忠淸。○問子文文子之事。程子謂聖人爲之。亦只是淸忠。夫聖人無一事之非仁。而乃云爾者。何也。南軒張氏曰。程子之意。大要以爲此事。只得謂之淸忠。然在二子爲之。曰忠曰淸而止矣。仁則未知也。在聖人。事或有類此者。以其事言。亦只得謂之忠淸。然而所以然者。則亦不妨其爲仁也。如伯夷之事。雖以淸目之。亦何害其爲仁乎。</sub_commentary>
+      <sub_commentary id="論語-公冶長-18-02-C04-S03" commentator="胡寅">○胡氏曰。不知其仁。謂非全體不息者。不足以當之也。仁則吾不知。謂仁則天理渾然。自無克伐怨欲之累。不行不足以言之也。殷有三仁。謂三人同出於至誠惻怛之意。故不咈乎愛之理。而有以全其心之德也。夷齊之仁。謂皆求合乎天理之正。而卽乎人心之安也。夫全體者。無虧欠也。不息者。無間斷也。至於外若無虧欠間斷。而中之私意根萌猶在焉。亦不得謂之仁。必其見於事者。皆當於理。而發於心者。皆無所私。然後可以謂之仁也。</sub_commentary>
+      <sub_commentary id="論語-公冶長-18-02-C04-S04" commentator="饒魯">○雙峯饒氏曰。論語言仁。有以德言者。有以事言者。如雍也仁而不佞。問子路仁乎。克伐怨欲不行焉。可以爲難。皆是以德言。子文文子未知焉得仁。夷齊求仁得仁。殷有三仁。皆是以事言。以德言。非全體而不息。不足以當之。以事言。則須當理而無私心。乃可以當之。顔子於仁。可言全體。仲弓便不可謂之全體。顔子三月不違。庶幾久而不息。日月至焉。能至而不能久。不可謂之不息。夷齊三仁。事當理而心無私。故皆可謂之仁。子文文子之事。非特心未能無私。而事亦不當理。何以得爲仁乎。</sub_commentary>
+      <commentary id="論語-公冶長-18-02-C05" commentator="朱熹">今以他書考之。子文之相<annotation type="sound">去聲</annotation>楚。所謀者。無非僭王猾<annotation type="sound">戶八反</annotation>夏之事。</commentary>
+      <sub_commentary id="論語-公冶長-18-02-C05-S01" commentator="">左傳莊公三十年。楚殺令尹子元。以鬬穀於菟爲令尹。僖公二十三年。楚成得臣伐陳。取焦夷。子文以爲功。使子玉爲令尹。子文爲令尹。凡二十八年。註。杜氏曰。按莊公三十年。楚成王立九年矣。僖公二十三年。卽成王之三十六年也。楚自武王三十七年。僭稱王。魯桓公之八年也。武王五十一年卒。子文王立。文王十三年卒。子堵敖立。堵敖五年卒。弟成王立。僖公元年。楚成王之十四年也。楚伐鄭。鄭卽齊故也。五年。楚鬬穀於菟滅弦。六年。楚子圍許。許男面縛銜璧。乃釋之。十二年。楚人滅黃。十五年。楚人伐隨。二十年。隨以漢東諸侯叛楚。楚鬬穀於菟帥師伐隨。取成而還。二十一年。宋人以爲鹿上之盟。以求諸侯於楚。楚人許之。諸侯會宋公于孟。楚執宋公以伐宋。已而釋之。二十二年。楚人伐宋。宋公及楚人戰于泓。宋師敗績。公傷股。明年宋襄公死。二十三年。楚師伐陳。討其貳於宋也。此僭王猾夏之事也。</sub_commentary>
+      <commentary id="論語-公冶長-18-02-C06" commentator="朱熹">文子之仕齊。旣失正君討賊之義。</commentary>
+      <sub_commentary id="論語-公冶長-18-02-C06-S01" commentator="">上不能規正莊公。次不能討杼弑逆。</sub_commentary>
+      <commentary id="論語-公冶長-18-02-C07" commentator="朱熹">又不數歲而復<annotation type="sound">扶又反</annotation>反於齊焉。</commentary>
       <sub_commentary id="論語-公冶長-18-02-C07-S01" commentator="">左傳襄公二十七年。宋向戍欲弭諸侯之兵以爲名。欲獲息民之名。如晉告趙孟。晉人許之。如楚。楚亦許之。如齊。齊人難之。陳文子曰。晉楚許之。我焉已。且人曰弭兵。而我弗許。則固携吾民矣。將焉用之。齊人許之。註。杜氏曰。按襄公二十五年。崔杼弑齊君。是時陳文子出奔。二十六年不經見。二十七年。文子存弭兵之說。則文子自出奔復反於齊。凡二年。</sub_commentary>
       <commentary id="論語-公冶長-18-02-C08" commentator="朱熹">則其不仁。亦可見矣。</commentary>
       <sub_commentary id="論語-公冶長-18-02-C08-S01" commentator="朱熹">朱子曰。仁者。心之德而天之理也。自非至誠盡性。通貫全體。如天地一元之氣。化育流行。無少間息。不足以名之。今子文仕於蠻荊。執其政柄。至於再三。旣不能革其僭王之號。又不能止其猾夏之心。至於滅弦伐隨之事。至乃以身爲之而不知其爲罪。文子立於淫亂之朝。旣不能正君禦亂。又不能先事而潔身。至於簒弑之禍已作。又不能上告天子。下請方伯。以討其賊。去國二年。又無故而自還。復與亂臣共事。此二者。平日之所爲。止於如此。其不得爲仁也明矣。然聖人之言。辭不迫切而意已獨至。雖不輕許。而亦不輕絶也。學者因其言。而反以求之。則於仁之理。與人之所以得是名者。庶幾其可黙識乎。</sub_commentary>
@@ -398,13 +407,15 @@
     <hanmun_text>
       <canon id="論語-公冶長-21-01">○子在陳曰。歸與歸與。吾黨之小子。狂簡。斐然成章。不知所以裁之。<annotation type="sound">與平聲。斐音匪。</annotation>
 </canon>
-      <commentary id="論語-公冶長-21-01-C01" commentator="朱熹">此孔子周流四方。道不行。而思歸之歎也。吾黨小子。指門人之在魯者。狂簡。志大而略於事也。斐。文貌。成章。言其文理成就。有可觀者。裁。割正也。夫子初心。欲行其道於天下。至是而知其終不用也。於是始欲成就後學。以傳道於來世。又不得中行之士。而思其次。<annotation type="gloss">本孟子不得中行而與之一章說。</annotation>以爲狂士。志意高遠。猶或可與進於道也。但恐其過中失正。而或陷於異端耳。</commentary>
-      <sub_commentary id="論語-公冶長-21-01-C01-S01" commentator="">如曾點之狂。易流於老莊。</sub_commentary>
-      <commentary id="論語-公冶長-21-01-C02" commentator="朱熹">故欲歸而裁之也。</commentary>
-      <sub_commentary id="論語-公冶長-21-01-C02-S01" commentator="朱熹">問何故只思狂士。不及狷者。朱子曰。狂底却有軀殼。可以驅策。狷者只是自守得些。便道是了。所謂言必信行必果者是也。○成章。是有首有尾。雖狂簡非中。然却做得這箇道理。成箇物事。不是半上落下。故聖人雖謂其狂簡不知所裁。然亦取其成一箇道理。大率孔門弟子。隨其資質。各能成就。如子路之勇。眞箇成一箇勇。冉求之藝。眞箇成一箇藝。言語德行之科。一齊被他做得成了。○成章。是做得成片段。有文理可觀。蓋他狂也是做得箇狂人成。○問孔子欲歸而裁之。後來曾晳之徒。吊喪而歌。全似老莊。聖人旣裁之後。何故如此。曰。裁之在聖人。聽不聽在他。</sub_commentary>
-      <sub_commentary id="論語-公冶長-21-01-C02-S02" commentator="輔廣">○慶源輔氏曰。大凡學者。易得有狂簡之病。非篤志爲己者。不能免也。雖琴張曾點。猶或墮於此失。志意高遠。卽所謂志大也。過中失正。卽其略於事者也。大凡人之志意高遠。則勢利拘絆他不住。故或可與進於道。然溺於高遠。又有脫略世故之弊。故過中失正。而或陷於異端。是以不可不有以裁之。而使歸於中正也。</sub_commentary>
-      <sub_commentary id="論語-公冶長-21-01-C02-S03" commentator="程若庸">○徽庵程氏曰。狂簡者。志大而略於事。宜其梗槩疏率。乃能斐然成章者。蓋其禀氣英明。賦質堅勁。雖致廣大。而不屑於精微。然其規模之廣大。實非卑下者所能攀。雖極高明。而不屑於中庸。然其志趣之高明。實非平凡者所能企也。其立心制行。豈不斐然可觀。但各矜所自得。非得聖人以裁之。則廣大雖可觀。而精微有未究。高明雖可喜。而中庸有未協。且有琴張曾晳牧皮之夷考其行而不掩焉者矣。</sub_commentary>
-      <sub_commentary id="論語-公冶長-21-01-C02-S04" commentator="陳櫟">○新安陳氏曰。狂者易過中失正。得聖人裁之。則得中正矣。狂則必貴於裁。裁則不終於狂也。</sub_commentary>
+      <commentary id="論語-公冶長-21-01-C01" commentator="朱熹">此孔子周流四方。道不行。而思歸之歎也。吾黨小子。指門人之在魯者。狂簡。志大而略於事也。斐。文貌。成章。言其文理成就。有可觀者。裁。割正也。夫子初心。欲行其道於天下。至是而知其終不用也。於是始欲成就後學。以傳道於來世。又不得中行之士。而思其次。</commentary>
+      <sub_commentary id="論語-公冶長-21-01-C01-S01" commentator="">本孟子不得中行而與之一章說。</sub_commentary>
+      <commentary id="論語-公冶長-21-01-C02" commentator="朱熹">以爲狂士。志意高遠。猶或可與進於道也。但恐其過中失正。而或陷於異端耳。</commentary>
+      <sub_commentary id="論語-公冶長-21-01-C02-S01" commentator="">如曾點之狂。易流於老莊。</sub_commentary>
+      <commentary id="論語-公冶長-21-01-C03" commentator="朱熹">故欲歸而裁之也。</commentary>
+      <sub_commentary id="論語-公冶長-21-01-C03-S01" commentator="朱熹">問何故只思狂士。不及狷者。朱子曰。狂底却有軀殼。可以驅策。狷者只是自守得些。便道是了。所謂言必信行必果者是也。○成章。是有首有尾。雖狂簡非中。然却做得這箇道理。成箇物事。不是半上落下。故聖人雖謂其狂簡不知所裁。然亦取其成一箇道理。大率孔門弟子。隨其資質。各能成就。如子路之勇。眞箇成一箇勇。冉求之藝。眞箇成一箇藝。言語德行之科。一齊被他做得成了。○成章。是做得成片段。有文理可觀。蓋他狂也是做得箇狂人成。○問孔子欲歸而裁之。後來曾晳之徒。吊喪而歌。全似老莊。聖人旣裁之後。何故如此。曰。裁之在聖人。聽不聽在他。</sub_commentary>
+      <sub_commentary id="論語-公冶長-21-01-C03-S02" commentator="輔廣">○慶源輔氏曰。大凡學者。易得有狂簡之病。非篤志爲己者。不能免也。雖琴張曾點。猶或墮於此失。志意高遠。卽所謂志大也。過中失正。卽其略於事者也。大凡人之志意高遠。則勢利拘絆他不住。故或可與進於道。然溺於高遠。又有脫略世故之弊。故過中失正。而或陷於異端。是以不可不有以裁之。而使歸於中正也。</sub_commentary>
+      <sub_commentary id="論語-公冶長-21-01-C03-S03" commentator="程若庸">○徽庵程氏曰。狂簡者。志大而略於事。宜其梗槩疏率。乃能斐然成章者。蓋其禀氣英明。賦質堅勁。雖致廣大。而不屑於精微。然其規模之廣大。實非卑下者所能攀。雖極高明。而不屑於中庸。然其志趣之高明。實非平凡者所能企也。其立心制行。豈不斐然可觀。但各矜所自得。非得聖人以裁之。則廣大雖可觀。而精微有未究。高明雖可喜。而中庸有未協。且有琴張曾晳牧皮之夷考其行而不掩焉者矣。</sub_commentary>
+      <sub_commentary id="論語-公冶長-21-01-C03-S04" commentator="陳櫟">○新安陳氏曰。狂者易過中失正。得聖人裁之。則得中正矣。狂則必貴於裁。裁則不終於狂也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-22-01">
@@ -412,19 +423,25 @@
       <canon id="論語-公冶長-22-01">○子曰。伯夷叔齊。不念舊惡。怨是用希。</canon>
       <commentary id="論語-公冶長-22-01-C01" commentator="朱熹">伯夷叔齊。孤竹君之二子。</commentary>
       <sub_commentary id="論語-公冶長-22-01-C01-S01" commentator="">史記列傳索隱。孤竹君。是殷湯所封。相傳至夷齊之父。姓墨胎氏。名初。字子朝。伯夷。名允。字公信。叔齊。名智。字公達。夷齊。其謚也。地理志云。孤竹城。在遼西令支縣。</sub_commentary>
-      <commentary id="論語-公冶長-22-01-C02" commentator="朱熹">孟子稱其不立於惡人之朝<annotation type="sound">音潮</annotation>。不與惡人言。與鄕人立。其冠不正。望望然去之。若將浼焉。其介如此。<annotation type="gloss">介。孤特而有分辨之意。</annotation>宜若無所容矣。然其所惡<annotation type="sound">烏路反</annotation>之人。能改卽止。故人亦不甚怨之也。○程子曰。不念舊惡。此淸者之量<annotation type="sound">去聲</annotation>。又曰。二子之心。非夫子。孰能知之。</commentary>
-      <sub_commentary id="論語-公冶長-22-01-C02-S01" commentator="朱熹">朱子曰。伯夷介僻。宜其惡惡直是惡之。然能不念舊惡。却是他淸之好處。伯夷平日以隘聞。故特明之。○伯夷叔齊。不念舊惡。要見得他胸中都是義理。人之有惡。不是惡其人。是惡其惡耳。到他旣改其惡。便自無可惡者。今人見人有惡便惡之。固是。然那人旣改其惡。又從而追之。此便是因人一事之惡。而遂惡其人。却不是惡其惡也。此與不遷怒一般。其所惡者。因其人可惡而惡之。而所惡不在我。及其能改。又只見他善處。不見他惡處。聖賢之心。皆是如此。</sub_commentary>
-      <sub_commentary id="論語-公冶長-22-01-C02-S02" commentator="張栻">○南軒張氏曰。以夷齊平日之節觀之。疑其狹隘而不容矣。今夫子乃稱其不念舊惡。何其宏裕也。蓋於其所爲。亦率夫天理之常。而其胸中休休然。初無一毫介於其間也。若有一毫介於其間。則是私意之所執。而豈夷齊之心哉。</sub_commentary>
+      <commentary id="論語-公冶長-22-01-C02" commentator="朱熹">孟子稱其不立於惡人之朝<annotation type="sound">音潮</annotation>。不與惡人言。與鄕人立。其冠不正。望望然去之。若將浼焉。其介如此。</commentary>
+      <sub_commentary id="論語-公冶長-22-01-C02-S01" commentator="">介。孤特而有分辨之意。</sub_commentary>
+      <commentary id="論語-公冶長-22-01-C03" commentator="朱熹">宜若無所容矣。然其所惡<annotation type="sound">烏路反</annotation>之人。能改卽止。故人亦不甚怨之也。</commentary>
+      <commentary id="論語-公冶長-22-01-C04" commentator="朱熹">○程子曰。不念舊惡。此淸者之量<annotation type="sound">去聲</annotation>。又曰。二子之心。非夫子。孰能知之。</commentary>
+      <sub_commentary id="論語-公冶長-22-01-C04-S01" commentator="朱熹">朱子曰。伯夷介僻。宜其惡惡直是惡之。然能不念舊惡。却是他淸之好處。伯夷平日以隘聞。故特明之。○伯夷叔齊。不念舊惡。要見得他胸中都是義理。人之有惡。不是惡其人。是惡其惡耳。到他旣改其惡。便自無可惡者。今人見人有惡便惡之。固是。然那人旣改其惡。又從而追之。此便是因人一事之惡。而遂惡其人。却不是惡其惡也。此與不遷怒一般。其所惡者。因其人可惡而惡之。而所惡不在我。及其能改。又只見他善處。不見他惡處。聖賢之心。皆是如此。</sub_commentary>
+      <sub_commentary id="論語-公冶長-22-01-C04-S02" commentator="張栻">○南軒張氏曰。以夷齊平日之節觀之。疑其狹隘而不容矣。今夫子乃稱其不念舊惡。何其宏裕也。蓋於其所爲。亦率夫天理之常。而其胸中休休然。初無一毫介於其間也。若有一毫介於其間。則是私意之所執。而豈夷齊之心哉。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-23-01">
     <hanmun_text>
       <canon id="論語-公冶長-23-01">○子曰。孰謂微生高直。或乞醯焉。乞諸其鄰而與之。<annotation type="sound">醯呼西反。</annotation>
 </canon>
-      <commentary id="論語-公冶長-23-01-C01" commentator="朱熹">微生。姓。高。名。魯人。素有直名者。醯。醋也。人來乞時。其家無有。故乞諸鄰家以與之。夫子言此。譏其曲意徇物。掠<annotation type="sound">力灼反</annotation>美市恩。不得爲直也。○程子曰。微生高所枉雖小。害直爲大。<annotation type="gloss">事有小大。理無小大。</annotation>范氏曰。是曰是非曰非有謂有無謂無曰直。聖人觀人於其一介之取予<annotation type="sound">通作與</annotation>。而千駟萬鍾。從可知焉。故以微事斷<annotation type="sound">都玩反</annotation>之。所以敎人不可不謹也。</commentary>
-      <sub_commentary id="論語-公冶長-23-01-C01-S01" commentator="朱熹">朱子曰。如此予。必如此取。只看他小事尙如此。到處千駟萬鍾。亦只是這模樣。范氏云。害其所以養心者。不在於大。此語尤痛切。醯。至易得之物。尙委曲如此。若臨大事。如何得當。纔枉其小。便害其大。此皆不可謂誠實也。○問看孔子說微生高一章。雖一事之微。亦可見王霸心術之異處。一便見得皥皥氣象。一便見得驩虞氣象。曰。然。</sub_commentary>
-      <sub_commentary id="論語-公冶長-23-01-C01-S02" commentator="輔廣">○慶源輔氏曰。平心順理以應物。則爲直。若有一毫計較作爲。則不得爲直。知乞醯以應人之求爲不直。則知所以爲直矣。</sub_commentary>
-      <sub_commentary id="論語-公冶長-23-01-C01-S03" commentator="馮椅">○厚齋馮氏曰。人謂申棖剛。夫子以慾知其非剛。人謂文仲知。夫子以居蔡知其不知。人謂微生高直。夫子以乞醯知其非直。夫子知人之道。於衆好之而必察蓋如此。</sub_commentary>
+      <commentary id="論語-公冶長-23-01-C01" commentator="朱熹">微生。姓。高。名。魯人。素有直名者。醯。醋也。人來乞時。其家無有。故乞諸鄰家以與之。夫子言此。譏其曲意徇物。掠<annotation type="sound">力灼反</annotation>美市恩。不得爲直也。</commentary>
+      <commentary id="論語-公冶長-23-01-C02" commentator="朱熹">○程子曰。微生高所枉雖小。害直爲大。</commentary>
+      <sub_commentary id="論語-公冶長-23-01-C02-S01" commentator="">事有小大。理無小大。</sub_commentary>
+      <commentary id="論語-公冶長-23-01-C03" commentator="朱熹">范氏曰。是曰是非曰非有謂有無謂無曰直。聖人觀人於其一介之取予<annotation type="sound">通作與</annotation>。而千駟萬鍾。從可知焉。故以微事斷<annotation type="sound">都玩反</annotation>之。所以敎人不可不謹也。</commentary>
+      <sub_commentary id="論語-公冶長-23-01-C03-S01" commentator="朱熹">朱子曰。如此予。必如此取。只看他小事尙如此。到處千駟萬鍾。亦只是這模樣。范氏云。害其所以養心者。不在於大。此語尤痛切。醯。至易得之物。尙委曲如此。若臨大事。如何得當。纔枉其小。便害其大。此皆不可謂誠實也。○問看孔子說微生高一章。雖一事之微。亦可見王霸心術之異處。一便見得皥皥氣象。一便見得驩虞氣象。曰。然。</sub_commentary>
+      <sub_commentary id="論語-公冶長-23-01-C03-S02" commentator="輔廣">○慶源輔氏曰。平心順理以應物。則爲直。若有一毫計較作爲。則不得爲直。知乞醯以應人之求爲不直。則知所以爲直矣。</sub_commentary>
+      <sub_commentary id="論語-公冶長-23-01-C03-S03" commentator="馮椅">○厚齋馮氏曰。人謂申棖剛。夫子以慾知其非剛。人謂文仲知。夫子以居蔡知其不知。人謂微生高直。夫子以乞醯知其非直。夫子知人之道。於衆好之而必察蓋如此。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-公冶長-24-01">
@@ -434,7 +451,8 @@
       <commentary id="論語-公冶長-24-01-C01" commentator="朱熹">足。過也。</commentary>
       <sub_commentary id="論語-公冶長-24-01-C01-S01" commentator="朱熹">朱子曰。足者。謂本當如此。我却以爲未足而添足之。故謂之足。若本當如此。則是自足了。乃不是足。凡制字如此類者。皆有兩意。</sub_commentary>
       <commentary id="論語-公冶長-24-01-C02" commentator="朱熹">程子曰。左丘明。古之聞人也。</commentary>
-      <sub_commentary id="論語-公冶長-24-01-C02-S01" commentator="朱熹">或問左丘明非傳春秋者邪。朱子曰。未可知也。先友鄧著作名世。考之氏姓書曰。此人蓋左丘姓而明名。傳春秋者。乃左氏耳。○左丘明所恥巧言。左傳必非其所作。</sub_commentary>
+      <sub_commentary id="論語-公冶長-24-01-C02-S01" commentator="朱熹">或問左丘明非傳春秋者邪。朱子曰。未可知也。先友鄧著作名世。考之氏姓書曰。此人蓋左丘姓而明名。傳春秋者。乃左氏耳。</sub_commentary>
+      <sub_commentary id="論語-公冶長-24-01-C02-S02" commentator="">○左丘明所恥巧言。左傳必非其所作。</sub_commentary>
       <commentary id="論語-公冶長-24-01-C03" commentator="朱熹">謝氏曰。二者之可恥。有甚於穿窬也。</commentary>
       <sub_commentary id="論語-公冶長-24-01-C03-S01" commentator="輔廣">慶源輔氏曰。此雖與穿窬事不類。然其心。陰巧譎詐以取悅媚。謀傾陷。則甚於穿窬。</sub_commentary>
       <sub_commentary id="論語-公冶長-24-01-C03-S02" commentator="陳淳">○陳氏曰。穿窬者之志。不過陰取貨財而止。若過諂以事人。匿怨而面友。其所包藏。豈止於取貨財之謂邪。故可恥有甚於穿窬也。</sub_commentary>
