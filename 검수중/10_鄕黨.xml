@@ -27,12 +27,16 @@
     <hanmun_text>
       <canon id="論語-鄕黨-01-02">其在宗廟朝廷。便便言。唯謹爾。<annotation type="sound">朝直遙反下同。便旁連反。</annotation>
 </canon>
-      <commentary id="論語-鄕黨-01-02-C01" commentator="朱熹">便便。辯也。宗廟。禮法之所在。朝廷。政事之所出。言不可以不明辯<annotation type="gloss">總言</annotation>。故必詳問。<annotation type="gloss">據入太廟每事問而言。在太廟如此。</annotation>而極言之。<annotation type="gloss">在朝廷如此。</annotation>但謹而不放爾。</commentary>
-      <sub_commentary id="論語-鄕黨-01-02-C01-S01" commentator="吳迂">吳氏曰。宗。尊也。尊奉之。故曰宗。宗廟朝廷。皆謂魯也。</sub_commentary>
-      <commentary id="論語-鄕黨-01-02-C02" commentator="朱熹">○此一節。記孔子在鄕黨宗廟朝廷。言貌之不同。</commentary>
-      <sub_commentary id="論語-鄕黨-01-02-C02-S01" commentator="胡寅">胡氏曰。在宗廟而明辯。則可以識制度文物之精微。升降揖遜之委折。在朝廷而明辯。則上之所布者。不悖於理。下之所受者。不被其害。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-01-02-C02-S02" commentator="馮椅">○厚齋馮氏曰。古人於言語所不能形容。輒以連綿字狀之。如詩之詠文王曰。穆穆亹亹。雝雝肅肅。如見文王之德容心志也。此篇最工於形容夫子之動容周旋。睟然於言辭之表見之。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-01-02-C02-S03" commentator="胡炳文">○雲峯胡氏曰。此篇記夫子之容貌言動。然紀動莫先於紀言。故首一節以言先之。夫子在鄕黨非不言。而似不能言。在宗廟朝廷。則當言必言。而猶謹於言。言。心聲也。此心信實。則訥而不發。此心謹愼。雖不訥而亦不輕發。信實謹愼。不足以言夫子之聖。而愈見夫子之所以聖。</sub_commentary>
+      <commentary id="論語-鄕黨-01-02-C01" commentator="朱熹">便便。辯也。宗廟。禮法之所在。朝廷。政事之所出。言不可以不明辯<annotation type="gloss">總言</annotation>。故必詳問。</commentary>
+      <sub_commentary id="論語-鄕黨-01-02-C01-S01" commentator="">據入太廟每事問而言。在太廟如此。</sub_commentary>
+      <commentary id="論語-鄕黨-01-02-C02" commentator="朱熹">而極言之。</commentary>
+      <sub_commentary id="論語-鄕黨-01-02-C02-S01" commentator="">在朝廷如此。</sub_commentary>
+      <commentary id="論語-鄕黨-01-02-C03" commentator="朱熹">但謹而不放爾。</commentary>
+      <sub_commentary id="論語-鄕黨-01-02-C03-S01" commentator="吳迂">吳氏曰。宗。尊也。尊奉之。故曰宗。宗廟朝廷。皆謂魯也。</sub_commentary>
+      <commentary id="論語-鄕黨-01-02-C04" commentator="朱熹">○此一節。記孔子在鄕黨宗廟朝廷。言貌之不同。</commentary>
+      <sub_commentary id="論語-鄕黨-01-02-C04-S01" commentator="胡寅">胡氏曰。在宗廟而明辯。則可以識制度文物之精微。升降揖遜之委折。在朝廷而明辯。則上之所布者。不悖於理。下之所受者。不被其害。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-01-02-C04-S02" commentator="馮椅">○厚齋馮氏曰。古人於言語所不能形容。輒以連綿字狀之。如詩之詠文王曰。穆穆亹亹。雝雝肅肅。如見文王之德容心志也。此篇最工於形容夫子之動容周旋。睟然於言辭之表見之。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-01-02-C04-S03" commentator="胡炳文">○雲峯胡氏曰。此篇記夫子之容貌言動。然紀動莫先於紀言。故首一節以言先之。夫子在鄕黨非不言。而似不能言。在宗廟朝廷。則當言必言。而猶謹於言。言。心聲也。此心信實。則訥而不發。此心謹愼。雖不訥而亦不輕發。信實謹愼。不足以言夫子之聖。而愈見夫子之所以聖。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-鄕黨-02-01">
@@ -74,8 +78,10 @@
     <hanmun_text>
       <canon id="論語-鄕黨-03-01">○君召使擯。色勃如也。足躩如也。<annotation type="sound">擯必忍反。躩驅若反。</annotation>
 </canon>
-      <commentary id="論語-鄕黨-03-01-C01" commentator="朱熹">擯。主國之君。所使出接賓者。勃。變色貌。躩。盤辟貌。<annotation type="sound">辟音璧。與躄同。</annotation><annotation type="gloss">○盤辟。乃盤旋曲折之意。</annotation>皆敬君命故也。</commentary>
-      <sub_commentary id="論語-鄕黨-03-01-C01-S01" commentator="輔廣">慶源輔氏曰。擯。人主使之接賓。此見儀禮。所以接賓者。盡人主之禮意。而欲賓之無違於禮也。勃如。顔色之變。躩如。容止之變。心敬於中。則容變於外。自然之符也。聖人固未嘗不敬。但君命之臨。則敬心愈至耳。</sub_commentary>
+      <commentary id="論語-鄕黨-03-01-C01" commentator="朱熹">擯。主國之君。所使出接賓者。勃。變色貌。躩。盤辟貌。<annotation type="sound">辟音璧。與躄同。</annotation></commentary>
+      <sub_commentary id="論語-鄕黨-03-01-C01-S01" commentator="">○盤辟。乃盤旋曲折之意。</sub_commentary>
+      <commentary id="論語-鄕黨-03-01-C02" commentator="朱熹">皆敬君命故也。</commentary>
+      <sub_commentary id="論語-鄕黨-03-01-C02-S01" commentator="輔廣">慶源輔氏曰。擯。人主使之接賓。此見儀禮。所以接賓者。盡人主之禮意。而欲賓之無違於禮也。勃如。顔色之變。躩如。容止之變。心敬於中。則容變於外。自然之符也。聖人固未嘗不敬。但君命之臨。則敬心愈至耳。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-鄕黨-03-02">
@@ -87,9 +93,10 @@
       <sub_commentary id="論語-鄕黨-03-02-C01-S02" commentator="朱熹">○朱子曰。古者相見之禮。主人有擯。賓有介。賓傳命於上介。上介傳之次介。次介傳之末介。傳介傳之末擯。末擯傳之次擯。次擯傳之上擯。上擯傳之主人。然後賓主方相見。</sub_commentary>
       <sub_commentary id="論語-鄕黨-03-02-C01-S03" commentator="蔡模">○蔡氏模曰。賓主各有副。賓副曰介。主副曰擯。</sub_commentary>
       <commentary id="論語-鄕黨-03-02-C02" commentator="朱熹">揖左人則左其手。揖右人則右其手。襜。整貌。</commentary>
-      <sub_commentary id="論語-鄕黨-03-02-C02-S01" commentator="">周禮。春官。大宗伯以九儀之命。正邦國之位。壹命受職。始見命爲正吏受職事。再命受服。受祭衣服爲上士。三命受位。受下大夫之位。四命受器。受祭器爲上大夫。五命受則。則者。法也。地未成國之名。王之下。大夫四命。出封加一等。五命賜之以方百里。二百里之地者。方三百里以上爲成國。六命受官。子男入爲卿。治一官也。此王六命之卿賜官者。使得自置其臣治家邑。七命賜國。王之卿六命。出封加一等者。就侯伯之國。八命作牧。侯伯有功德者。加命得專征伐於諸侯。爲一州之牧。九命作伯。上公有功德者。加命爲二伯。得征五侯。九命者。長諸侯爲方伯。○秋官。司寇大行人。以九儀辨諸侯之命。等諸臣之爵。以司邦國之禮。而待其賓客。九儀。謂命者五。公侯伯子男也。爵者四。孤卿大夫士也。上公之禮。執桓圭九寸。冕服九章。介九人。禮九牢。擯者五人。諸侯之禮。執信圭七寸。信音身。冕服七章。介七人。禮七牢。擯者四人。諸伯執躬圭。其他皆如諸侯之禮。諸子執穀璧五寸。冕服五章。介五人。禮五牢。擯者五人。諸男執蒲璧。其他皆如諸子之禮。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-03-02-C02-S02" commentator="朱熹">○朱子曰。揖左人。傳命出。揖右人。傳命入也。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-03-02-C02-S03" commentator="輔廣">○慶源輔氏曰。左右手。如賓自南而北。則居東者在賓之右。而賓在其左。故用左手以揖賓。居西者在賓之左。而賓居其右。故用右手以揖賓。如此然後兩相向也。又曰。襜如。言其衣之前後襜如其齊整也。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-03-02-C02-S01" commentator="">周禮。春官。大宗伯以九儀之命。正邦國之位。壹命受職。<annotation type="gloss">始見命爲正吏受職事。</annotation>再命受服。<annotation type="gloss">受祭衣服爲上士。</annotation>三命受位。<annotation type="gloss">受下大夫之位。</annotation>四命受器。<annotation type="gloss">受祭器爲上大夫。</annotation>五命受則。<annotation type="gloss">則者。法也。地未成國之名。王之下。大夫四命。出封加一等。五命賜之以方百里。二百里之地者。方三百里以上爲成國。</annotation>六命受官。<annotation type="gloss">子男入爲卿。治一官也。此王六命之卿賜官者。使得自置其臣治家邑。</annotation>七命賜國。<annotation type="gloss">王之卿六命。出封加一等者。就侯伯之國。</annotation>八命作牧。<annotation type="gloss">侯伯有功德者。加命得專征伐於諸侯。爲一州之牧。</annotation>九命作伯。<annotation type="gloss">上公有功德者。加命爲二伯。得征五侯。九命者。長諸侯爲方伯。</annotation></sub_commentary>
+      <sub_commentary id="論語-鄕黨-03-02-C02-S02" commentator="">○秋官。司寇大行人。以九儀辨諸侯之命。等諸臣之爵。以司邦國之禮。而待其賓客。<annotation type="gloss">九儀。謂命者五。公侯伯子男也。爵者四。孤卿大夫士也。</annotation>上公之禮。執桓圭九寸。冕服九章。介九人。禮九牢。擯者五人。諸侯之禮。執信圭七寸。<annotation type="sound">信音身。</annotation>冕服七章。介七人。禮七牢。擯者四人。諸伯執躬圭。其他皆如諸侯之禮。諸子執穀璧五寸。冕服五章。介五人。禮五牢。擯者五人。諸男執蒲璧。其他皆如諸子之禮。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-03-02-C02-S03" commentator="朱熹">○朱子曰。揖左人。傳命出。揖右人。傳命入也。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-03-02-C02-S04" commentator="輔廣">○慶源輔氏曰。左右手。如賓自南而北。則居東者在賓之右。而賓在其左。故用左手以揖賓。居西者在賓之左。而賓居其右。故用右手以揖賓。如此然後兩相向也。又曰。襜如。言其衣之前後襜如其齊整也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-鄕黨-03-03">
@@ -122,11 +129,12 @@
     <hanmun_text>
       <canon id="論語-鄕黨-04-02">立不中門。行不履閾。<annotation type="sound">閾于逼反。</annotation>
 </canon>
-      <commentary id="論語-鄕黨-04-02-C01" commentator="朱熹">中門。中於門也。謂當棖<annotation type="sound">除庚反</annotation>闑<annotation type="sound">倪結反</annotation>之間。君出入處也。閾。門限也。禮。士大夫出入公門。由闑右。不踐閾<annotation type="gloss">見禮記</annotation>。謝氏曰。立中門則當尊。行履閾則不恪<annotation type="sound">克各反</annotation>。</commentary>
-      <sub_commentary id="論語-鄕黨-04-02-C01-S01" commentator="朱熹">○朱子曰。棖。如今袞頭相似。闑。當中礙門者。今城門有之。古人常掩左扉。人君多出在門外見人。當棖闑之間爲君位。○或問中門之說。曰。疏云。門中有闑。兩旁有棖。中門。謂棖闑之中。然則門之左右扉各有中。所謂闔門左扉。立于其中是也。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-04-02-C01-S02" commentator="張栻">○南軒張氏曰。立不中門。避所尊也。行不履閾。行以度也。非獨入公門爲然。特於此記之耳。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-04-02-C01-S03" commentator="饒魯">○雙峯饒氏曰。中間有闑。兩旁有棖。棖是大門兩旁之木。如今壁尺相似。闑。是中間兩扉相合之處。又有一木常設而不動。東西兩扉各有中。君出入。則皆由左。出則以東扉爲左。入則以西扉爲左。士大夫出入君門。則皆由右。出以闑西爲右。入以闑東爲右。然雖由右。亦不敢正當棖闑之中。但挨闑旁而行。蓋避君出入處也。行旣不敢當中。則立亦不可當中。故立不中門。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-04-02-C01-S04" commentator="吳迂">○吳氏曰。按鄕黨所記夫子之事。有常禮者。有夫子所行不與他人同者。如入太廟每事問。此夫子不與他人同者。如立不中門。行不履閾。此常禮也。</sub_commentary>
+      <commentary id="論語-鄕黨-04-02-C01" commentator="朱熹">中門。中於門也。謂當棖<annotation type="sound">除庚反</annotation>闑<annotation type="sound">倪結反</annotation>之間。君出入處也。閾。門限也。禮。士大夫出入公門。由闑右。不踐閾<annotation type="gloss">見禮記</annotation>。</commentary>
+      <commentary id="論語-鄕黨-04-02-C02" commentator="朱熹">謝氏曰。立中門則當尊。行履閾則不恪<annotation type="sound">克各反</annotation>。</commentary>
+      <sub_commentary id="論語-鄕黨-04-02-C02-S01" commentator="朱熹">○朱子曰。棖。如今袞頭相似。闑。當中礙門者。今城門有之。古人常掩左扉。人君多出在門外見人。當棖闑之間爲君位。○或問中門之說。曰。疏云。門中有闑。兩旁有棖。中門。謂棖闑之中。然則門之左右扉各有中。所謂闔門左扉。立于其中是也。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-04-02-C02-S02" commentator="張栻">○南軒張氏曰。立不中門。避所尊也。行不履閾。行以度也。非獨入公門爲然。特於此記之耳。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-04-02-C02-S03" commentator="饒魯">○雙峯饒氏曰。中間有闑。兩旁有棖。棖是大門兩旁之木。如今壁尺相似。闑。是中間兩扉相合之處。又有一木常設而不動。東西兩扉各有中。君出入。則皆由左。出則以東扉爲左。入則以西扉爲左。士大夫出入君門。則皆由右。出以闑西爲右。入以闑東爲右。然雖由右。亦不敢正當棖闑之中。但挨闑旁而行。蓋避君出入處也。行旣不敢當中。則立亦不可當中。故立不中門。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-04-02-C02-S04" commentator="吳迂">○吳氏曰。按鄕黨所記夫子之事。有常禮者。有夫子所行不與他人同者。如入太廟每事問。此夫子不與他人同者。如立不中門。行不履閾。此常禮也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-鄕黨-04-03">
@@ -168,8 +176,9 @@
       <canon id="論語-鄕黨-05-01">○執圭。鞠躬如也。如不勝。上如揖。下如授。勃如戰色。足蹜蹜如有循。<annotation type="sound">勝平聲。蹜色六反。</annotation>
 </canon>
       <commentary id="論語-鄕黨-05-01-C01" commentator="朱熹">圭。諸侯命圭。聘問隣國。則使大夫執以通信。</commentary>
-      <sub_commentary id="論語-鄕黨-05-01-C01-S01" commentator="">周禮。冬官考工記。命圭九寸。謂之桓圭。公守之。命圭七寸。謂之信圭。侯守之。命圭七寸。謂之躬圭。伯守之。命圭者。王所命之圭也。朝覲執焉。居則守之。子守穀璧。男守蒲璧。不言之者闕耳。○禮郊特牲云。大夫執圭而使。所以申信也。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-05-01-C01-S02" commentator="朱熹">○朱子曰。圭。自通贄見。通信之物。只是捧至君前而已。少間仍退還。○或問命圭。曰。古者諸侯受封。天子授之以圭。以爲瑞節。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-05-01-C01-S01" commentator="">周禮。冬官考工記。命圭九寸。謂之桓圭。公守之。命圭七寸。謂之信圭。侯守之。命圭七寸。謂之躬圭。伯守之。<annotation type="gloss">命圭者。王所命之圭也。朝覲執焉。居則守之。子守穀璧。男守蒲璧。不言之者闕耳。</annotation></sub_commentary>
+      <sub_commentary id="論語-鄕黨-05-01-C01-S02" commentator="">○禮郊特牲云。大夫執圭而使。所以申信也。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-05-01-C01-S03" commentator="朱熹">○朱子曰。圭。自通贄見。通信之物。只是捧至君前而已。少間仍退還。○或問命圭。曰。古者諸侯受封。天子授之以圭。以爲瑞節。</sub_commentary>
       <commentary id="論語-鄕黨-05-01-C02" commentator="朱熹">如不勝。執主器。執輕如不克。</commentary>
       <sub_commentary id="論語-鄕黨-05-01-C02-S01" commentator="">出記曲禮下。</sub_commentary>
       <commentary id="論語-鄕黨-05-01-C03" commentator="朱熹">敬謹之至也。</commentary>
@@ -260,9 +269,10 @@
     <hanmun_text>
       <canon id="論語-鄕黨-06-06">必有寢衣。長。一身有半。<annotation type="sound">長去聲。</annotation>
 </canon>
-      <commentary id="論語-鄕黨-06-06-C01" commentator="朱熹">齊<annotation type="sound">側皆反</annotation>主於敬。不可解衣而寢。又不可著<annotation type="sound">陟略反</annotation>明衣而寢。故別有寢衣。其半。蓋以覆<annotation type="sound">敷救反</annotation>足。程子曰。此錯簡。當在齊必有明衣布之下。愚謂如此。則此條與明衣變食。旣得以類相從。而褻裘狐貉。亦得以類相從矣。</commentary>
-      <sub_commentary id="論語-鄕黨-06-06-C01-S01" commentator="張栻">南軒張氏曰。程子云。疑上文當連齊而言。故曰必有。蓋齊日不用常日之寢衣。所以致其嚴也。長一身有半。因是而言寢衣之制也。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-06-06-C01-S02" commentator="陳櫟">○新安陳氏曰。齊寢不以衾。致嚴也。半以覆足。可寢不可行。專爲齊之寢衣而已。</sub_commentary>
+      <commentary id="論語-鄕黨-06-06-C01" commentator="朱熹">齊<annotation type="sound">側皆反</annotation>主於敬。不可解衣而寢。又不可著<annotation type="sound">陟略反</annotation>明衣而寢。故別有寢衣。其半。蓋以覆<annotation type="sound">敷救反</annotation>足。</commentary>
+      <commentary id="論語-鄕黨-06-06-C02" commentator="朱熹">程子曰。此錯簡。當在齊必有明衣布之下。愚謂如此。則此條與明衣變食。旣得以類相從。而褻裘狐貉。亦得以類相從矣。</commentary>
+      <sub_commentary id="論語-鄕黨-06-06-C02-S01" commentator="張栻">南軒張氏曰。程子云。疑上文當連齊而言。故曰必有。蓋齊日不用常日之寢衣。所以致其嚴也。長一身有半。因是而言寢衣之制也。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-06-06-C02-S02" commentator="陳櫟">○新安陳氏曰。齊寢不以衾。致嚴也。半以覆足。可寢不可行。專爲齊之寢衣而已。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-鄕黨-06-07">
@@ -325,7 +335,7 @@
 </canon>
       <commentary id="論語-鄕黨-07-01-C01" commentator="朱熹">齊必沐浴。浴竟卽著<annotation type="sound">陟略反</annotation>明衣。所以明潔其體也。以布爲之。</commentary>
       <sub_commentary id="論語-鄕黨-07-01-C01-S01" commentator="">明衣布。浴衣見玉藻註。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-07-01-C01-S02" commentator="陳用之">○陳氏用之曰。明衣。以其致精明之德。用布。以其有齊素之心。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-07-01-C01-S02" commentator="陳祥道">○陳氏用之曰。明衣。以其致精明之德。用布。以其有齊素之心。</sub_commentary>
       <commentary id="論語-鄕黨-07-01-C02" commentator="朱熹">此下。脫前章寢衣一簡。</commentary>
     </hanmun_text>
   </text_unit>
@@ -371,7 +381,7 @@
       <commentary id="論語-鄕黨-08-03-C01" commentator="朱熹">割肉不方正者。不食。造<annotation type="sound">七到反</annotation>次不離<annotation type="sound">去聲</annotation>於正也。漢陸續之母。切肉。未嘗不方。斷<annotation type="sound">音短</annotation>葱。以寸爲度。蓋其質美。與此暗合也。</commentary>
       <sub_commentary id="論語-鄕黨-08-03-C01-S01" commentator="">後漢陸續傳。續詣洛陽詔獄。明帝時。楚王英謀反。連及太守尹興。續時爲尹興掾。故坐就獄。續被掠考。肌肉消爛。終無異辭。母遠至京師。覘侯消息。獄事特急。無緣與續相聞。母但作饋食。付門卒進之。續雖見考苦毒。而辭色慷慨。未嘗容易。唯對食悲泣。不能自勝。使者怪而問故。曰。母來不得相見。故泣耳。使者大怒。以爲獄門吏卒。通傳意氣。續曰。因食餉羹。識母自調和。故知來耳。非人告也。使者問何以知母所作乎。曰。母切肉。未嘗不方。斷葱以寸爲度。是以知之。使者問諸謁舍。停主人之舍也。續母果來。於是陰嘉之。上書說續行狀。帝卽赦興等事還里。禁錮終身。續以老病卒。</sub_commentary>
       <commentary id="論語-鄕黨-08-03-C02" commentator="朱熹">食肉用醬。各有所宜。不得則不食。惡<annotation type="sound">去聲</annotation>其不備也。</commentary>
-      <sub_commentary id="論語-鄕黨-08-03-C02-S01" commentator="">禮記內則。濡豚包苦實蓼。濡。烹煮之以汁調和也。以苦荼包豚。殺其惡氣。破開腹實蓼其中。更縫合也。濡雞醢醬實蓼。濡魚卵醬實蓼。卵。鄭氏讀爲鯤。鯤。魚子也。以魚子爲醬。濡鱉醢醬實蓼。魚膾芥醬。麋腥醢醬。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-08-03-C02-S01" commentator="">禮記內則。濡豚包苦實蓼。<annotation type="gloss">濡。烹煮之以汁調和也。以苦荼包豚。殺其惡氣。破開腹實蓼其中。更縫合也。</annotation>濡雞醢醬實蓼。濡魚卵醬實蓼。<annotation type="gloss">卵。鄭氏讀爲鯤。鯤。魚子也。以魚子爲醬。</annotation>濡鱉醢醬實蓼。魚膾芥醬。麋腥醢醬。</sub_commentary>
       <sub_commentary id="論語-鄕黨-08-03-C02-S02" commentator="朱熹">○朱子曰。醬。非今所謂醬。如內則中數般醬。隨其所用而不同。</sub_commentary>
       <sub_commentary id="論語-鄕黨-08-03-C02-S03" commentator="饒魯">○雙峯饒氏曰。當看其字。其。是指其所食物而言。醬之爲品非一。飮食各有所宜。如食魚膾。宜入芥醬。食濡魚。用卵醬。食麋腥濡雞濡鱉。用醯醬。如內則所云是也。古之制飮食者。使人食某物。則用某醬。必有意義。不是氣味相宜。必是相制。不得之。則非特不備。食之亦必有害。故不食也。</sub_commentary>
       <commentary id="論語-鄕黨-08-03-C03" commentator="朱熹">此二者。無害於人。但不以嗜味而苟食耳。</commentary>
@@ -474,7 +484,7 @@
       <canon id="論語-鄕黨-10-02">鄕人儺。朝服而立於阼階。<annotation type="sound">儺乃多反。</annotation>
 </canon>
       <commentary id="論語-鄕黨-10-02-C01" commentator="朱熹">儺。所以逐疫。周禮。方相氏掌之。</commentary>
-      <sub_commentary id="論語-鄕黨-10-02-C01-S01" commentator="">夏官。方相氏。掌蒙熊皮。黃金四目。玄衣朱裳。執戈揚盾。方相。猶言放想。如今魁頭是也。帥與率同百隸隸同而時難儺同以索室敺疫。以索室中疫鬼而驅逐之也。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-10-02-C01-S01" commentator="">夏官。方相氏。掌蒙熊皮。黃金四目。玄衣朱裳。執戈揚盾。<annotation type="gloss">方相。猶言放想。如今魁頭是也。帥與率同</annotation>百隸<annotation type="sound">隸同</annotation>而時難<annotation type="sound">儺同</annotation>以索室敺疫。<annotation type="gloss">以索室中疫鬼而驅逐之也。</annotation></sub_commentary>
       <commentary id="論語-鄕黨-10-02-C02" commentator="朱熹">阼階。東階也。儺雖古禮。而近於戲。亦朝服而臨之者。無所不用其誠敬也。或曰。恐其驚先祖五祀之神。欲其依己而安也。</commentary>
       <sub_commentary id="論語-鄕黨-10-02-C02-S01" commentator="朱熹">問子孫之精神。卽祖考之精神。故祖考之精神依於己。若門庭戶竈之屬。吾身朝夕之所出處。則鬼神亦必依己而存。朱子曰。一家之主。則一家之鬼神屬焉。諸侯守一國。則一國之鬼神屬焉。天子有天下。則天下鬼神屬焉。看來爲天子者。這一箇神明。是多少大。如何有些子差忒得。若縱欲無度。天上許多星辰。地下許多山川。如何不變怪。○問鄕人儺。古人此禮節目不可考。想模樣亦非後世俚俗之所爲者。曰。後漢志中有此。想亦近古之遺法。</sub_commentary>
       <sub_commentary id="論語-鄕黨-10-02-C02-S02" commentator="馮椅">○厚齋馮氏曰。禮郊特牲云。鄕人禓音傷。夫子朝服立於阼。存室神也。以其達陽氣。故禓於文從示從易。以逐疫去難。故儺於文從人從難。蓋鄕人之意。主於逐疫。而先王制禮不禁。因以達陽氣也。禓儺。通稱也。儺出於鄕俗。其事幾於戲矣。而儼然朝服以立于阼階。外示其敬。而鄕人亦知所止。不敢升階以驚室神。神亦得以依己而安也。</sub_commentary>
@@ -513,18 +523,26 @@
   <text_unit id="論語集註大全-鄕黨-13-01">
     <hanmun_text>
       <canon id="論語-鄕黨-13-01">○君賜食。必正席先嘗之。君賜腥。必熟而薦之。君賜生。必畜之。</canon>
-      <commentary id="論語-鄕黨-13-01-C01" commentator="朱熹">食。恐或餕<annotation type="sound">音俊</annotation>餘。故不以薦。<annotation type="gloss">曲禮曰。餕餘不祭。</annotation>正席先嘗。如對君也。言先嘗。則餘當以頒賜矣。</commentary>
-      <sub_commentary id="論語-鄕黨-13-01-C01-S01" commentator="朱熹">或問不正不坐。豈必賜食而從正之。朱子曰。席固正矣。至此又正以爲禮也。曲禮。主人請入爲席矣。賓旣升又跪正席。豈先爲不正之席。至此然後正之哉。蓋敬愼之至耳。</sub_commentary>
-      <sub_commentary id="論語-鄕黨-13-01-C01-S02" commentator="饒魯">○雙峯饒氏曰。賜食有親。當先以奉親。夫子先嘗。時已孤故矣。</sub_commentary>
-      <commentary id="論語-鄕黨-13-01-C02" commentator="朱熹">腥。生肉。熟而薦之祖考。榮君賜也。畜<annotation type="sound">許六反</annotation>之者。仁君之惠。無故不敢殺也。</commentary>
-      <sub_commentary id="論語-鄕黨-13-01-C02-S01" commentator="輔廣">慶源輔氏曰。所賜旣殊。所處亦異。如鑑照形。毫釐不差。聖人之時中也。</sub_commentary>
+      <commentary id="論語-鄕黨-13-01-C01" commentator="朱熹">食。恐或餕<annotation type="sound">音俊</annotation>餘。故不以薦。</commentary>
+      <sub_commentary id="論語-鄕黨-13-01-C01-S01" commentator="">曲禮曰。餕餘不祭。</sub_commentary>
+      <commentary id="論語-鄕黨-13-01-C02" commentator="朱熹">正席先嘗。如對君也。言先嘗。則餘當以頒賜矣。</commentary>
+      <sub_commentary id="論語-鄕黨-13-01-C02-S01" commentator="朱熹">或問不正不坐。豈必賜食而從正之。朱子曰。席固正矣。至此又正以爲禮也。曲禮。主人請入爲席矣。賓旣升又跪正席。豈先爲不正之席。至此然後正之哉。蓋敬愼之至耳。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-13-01-C02-S02" commentator="饒魯">○雙峯饒氏曰。賜食有親。當先以奉親。夫子先嘗。時已孤故矣。</sub_commentary>
+      <commentary id="論語-鄕黨-13-01-C03" commentator="朱熹">腥。生肉。熟而薦之祖考。榮君賜也。畜<annotation type="sound">許六反</annotation>之者。仁君之惠。無故不敢殺也。</commentary>
+      <sub_commentary id="論語-鄕黨-13-01-C03-S01" commentator="輔廣">慶源輔氏曰。所賜旣殊。所處亦異。如鑑照形。毫釐不差。聖人之時中也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-鄕黨-13-02">
     <hanmun_text>
       <canon id="論語-鄕黨-13-02">侍食於君。君祭。先飯。</canon>
-      <commentary id="論語-鄕黨-13-02-C01" commentator="朱熹">周禮。王日一擧。<annotation type="gloss">古註云。殺牲盛饌。曰擧。每日一番盛饌也。</annotation>膳<annotation type="sound">時戰反</annotation>夫授祭<annotation type="gloss">飮食必祭。授王所祭之物</annotation>品嘗食。<annotation type="gloss">每品物皆先嘗之。示無毒也。</annotation>王乃食。故侍食者。君祭則己不祭而先飯。若爲<annotation type="sound">去聲</annotation>君嘗食然。不敢當客禮也。</commentary>
-      <sub_commentary id="論語-鄕黨-13-02-C01-S01" commentator="張栻">南軒張氏曰。禮。賜之食而君客之。則命之祭然後祭。今於君之祭。己則先飯。恐君之客己也。必先飯者。以食爲先也。</sub_commentary>
+      <commentary id="論語-鄕黨-13-02-C01" commentator="朱熹">周禮。王日一擧。</commentary>
+      <sub_commentary id="論語-鄕黨-13-02-C01-S01" commentator="">古註云。殺牲盛饌。曰擧。每日一番盛饌也。</sub_commentary>
+      <commentary id="論語-鄕黨-13-02-C02" commentator="朱熹">膳<annotation type="sound">時戰反</annotation>夫授祭</commentary>
+      <sub_commentary id="論語-鄕黨-13-02-C02-S01" commentator="">飮食必祭。授王所祭之物</sub_commentary>
+      <commentary id="論語-鄕黨-13-02-C03" commentator="朱熹">品嘗食。</commentary>
+      <sub_commentary id="論語-鄕黨-13-02-C03-S01" commentator="">每品物皆先嘗之。示無毒也。</sub_commentary>
+      <commentary id="論語-鄕黨-13-02-C04" commentator="朱熹">王乃食。故侍食者。君祭則己不祭而先飯。若爲<annotation type="sound">去聲</annotation>君嘗食然。不敢當客禮也。</commentary>
+      <sub_commentary id="論語-鄕黨-13-02-C04-S01" commentator="張栻">南軒張氏曰。禮。賜之食而君客之。則命之祭然後祭。今於君之祭。己則先飯。恐君之客己也。必先飯者。以食爲先也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-鄕黨-13-03">
@@ -581,7 +599,8 @@
     <hanmun_text>
       <canon id="論語-鄕黨-16-02">見齊衰者。雖狎。必變。見冕者與瞽者。雖褻。必以貌。</canon>
       <commentary id="論語-鄕黨-16-02-C01" commentator="朱熹">狎。謂素親狎。褻。謂燕見。貌。謂禮貌。餘見<annotation type="sound">形甸反</annotation>前篇。</commentary>
-      <sub_commentary id="論語-鄕黨-16-02-C01-S01" commentator="張栻">南軒張氏曰。狎。謂與習熟者。褻。謂見之頻數者。洪氏曰。雖少必作。過之必趨。謂不相識者也。雖狎必變。雖褻必以貌。謂素所親比者也。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-16-02-C01-S01" commentator="張栻">南軒張氏曰。狎。謂與習熟者。褻。謂見之頻數者。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-16-02-C01-S02" commentator="洪興祖">洪氏曰。雖少必作。過之必趨。謂不相識者也。雖狎必變。雖褻必以貌。謂素所親比者也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-鄕黨-16-03">
@@ -590,7 +609,7 @@
       <commentary id="論語-鄕黨-16-03-C01" commentator="朱熹">式。車前橫木。有所敬。則俯而憑之。負版。持邦國圖籍者。式此二者。哀有喪重民數也。人惟萬物之靈。而王者之所天也。</commentary>
       <sub_commentary id="論語-鄕黨-16-03-C01-S01" commentator="">前漢書。酈食其音異基曰。王者以民爲天。民以食爲天。天者。人資而生者也。</sub_commentary>
       <commentary id="論語-鄕黨-16-03-C02" commentator="朱熹">故周禮。獻民數於王。王拜受之。況其下者。敢不敬乎。</commentary>
-      <sub_commentary id="論語-鄕黨-16-03-C02-S01" commentator="">周禮。秋官。司民。掌登萬民之數。自生齒以上。皆書於版。男八月。女七月。而生齒。版。今戶籍也。歲登下其死生。及三年大比。以萬民之數詔司寇。司寇獻其數于王。王拜受之。登於天府。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-16-03-C02-S01" commentator="">周禮。秋官。司民。掌登萬民之數。自生齒以上。皆書於版。<annotation type="gloss">男八月。女七月。而生齒。版。今戶籍也。</annotation>歲登下其死生。及三年大比。以萬民之數詔司寇。司寇獻其數于王。王拜受之。登於天府。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-鄕黨-16-04">
@@ -646,7 +665,7 @@
       <canon id="論語-鄕黨-17-04">曰。山梁雌雉。時哉時哉。子路共之。三嗅而作。<annotation type="sound">共九用反又居勇反。嗅許又反。</annotation>
 </canon>
       <commentary id="論語-鄕黨-17-04-C01" commentator="朱熹">邢氏曰。<annotation type="biographical">邢氏。名昺。濟陰人。</annotation>梁。橋也。時哉。言雉之飮啄得其時。子路不達。以爲時物而共具之<annotation type="sound">共九用反</annotation>。孔子不食。三嗅其氣而起。鼂氏曰。石經。嗅。作戞。謂雉鳴也。劉聘君曰。嗅。當作狊。古闃反<annotation type="sound">闃古璧反</annotation>。張兩翅也。見<annotation type="sound">形甸反</annotation>爾雅。愚按如後兩說。則共<annotation type="sound">居勇反</annotation>字。當爲拱執之義。然此必有闕文。不可强<annotation type="sound">上聲</annotation>爲之說。姑記所聞以俟知者。</commentary>
-      <sub_commentary id="論語-鄕黨-17-04-C01-S01" commentator="">爾雅釋獸須屬。獸曰釁。許靳反。獸之自奮迅動作名釁。人曰橋。紀小反。人之罷倦。頻伸夭橋舒展屈折名橋。魚曰須。魚之鼓動兩頰。若人之欠須導其氣息者名須。鳥曰臭。鳥之張兩翅。狊狊然搖動者名狊。此皆氣倦體罷。其所須若此。故題云須屬也。</sub_commentary>
+      <sub_commentary id="論語-鄕黨-17-04-C01-S01" commentator="">爾雅釋獸須屬。獸曰釁。<annotation type="gloss">許靳反。獸之自奮迅動作名釁。</annotation>人曰橋。<annotation type="gloss">紀小反。人之罷倦。頻伸夭橋舒展屈折名橋。</annotation>魚曰須。<annotation type="gloss">魚之鼓動兩頰。若人之欠須導其氣息者名須。</annotation>鳥曰臭。<annotation type="gloss">鳥之張兩翅。狊狊然搖動者名狊。此皆氣倦體罷。其所須若此。故題云須屬也。</annotation></sub_commentary>
       <sub_commentary id="論語-鄕黨-17-04-C01-S02" commentator="輔廣">○慶源輔氏曰。退當見幾。進當思義。</sub_commentary>
       <sub_commentary id="論語-鄕黨-17-04-C01-S03" commentator="眞德秀">○西山眞氏曰。色斯擧矣。去之速矣。衛靈公問陳。而孔子行。魯受女樂。而孔子去。卽此義也。翔而後集。就之遲也。伊尹俟湯三聘而後。幡然以起。大公伯夷。聞文王善養老而後出。卽此義也。古人所謂三揖而進。一辭而退。雖相見會聚之間。猶謹諸此。况仕止久速之際乎。賈誼賦所謂鳳縹縹而高逝兮。夫固自引而遠去。此卽色斯擧矣之意。又曰鳳凰翔于千仭兮。覽德輝而下之。此卽翔而後集之意。後世如漢穆生。以楚王戊不設醴而去。諸葛武侯。必待先主三顧而後從之。皆有得乎此者。</sub_commentary>
       <sub_commentary id="論語-鄕黨-17-04-C01-S04" commentator="陳櫟">○新安陳氏曰。此章文義略不順。而意亦可通。色擧翔集。卽謂雉也。夫子見雉如此。曰。此山橋邊之雌雉。其見幾而擧。詳審而集。時哉時哉。蓋謂時當飛而飛。時當下而下。皆得其時也。子路不悟。以爲時物。取雉供之。夫子不食。三嗅而起。聖人寬洪不直拒人也。雉一禽耳。去就猶得其時如此。君子之去就。何可不得其時哉。若移山梁雌雉一句。冠於此章之首。則辭意似尤明云。</sub_commentary>
