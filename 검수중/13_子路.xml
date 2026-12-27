@@ -65,7 +65,7 @@
       <sub_commentary id="論語-子路-03-02-C01-S01" commentator="陳櫟">新安陳氏曰。蒯聵乃輒之父也。蒯聵欲入君衛。而輒拒之。是不父其父。父廟曰禰。輒繼靈公。是禰其祖。</sub_commentary>
       <commentary id="論語-子路-03-02-C02" commentator="朱熹">名實紊<annotation type="sound">音問</annotation>矣。故孔子以正名爲先。謝氏曰。正名。雖爲<annotation type="sound">去聲</annotation>衛君而言。然爲政之道。皆當以此爲先。</commentary>
       <sub_commentary id="論語-子路-03-02-C02-S01" commentator="吳迂">吳氏曰。凡事皆有名。不可不正。亦不特衛輒父子爲然。</sub_commentary>
-      <sub_commentary id="論語-子路-03-02-C02-S02" commentator="齊氏">○齊氏曰。祖非禰也而禰之。父非讎也而讎之。無父之人。非君也而君之。名之不正。孰大於是。</sub_commentary>
+      <sub_commentary id="論語-子路-03-02-C02-S02" commentator="齊夢龍">○齊氏曰。祖非禰也而禰之。父非讎也而讎之。無父之人。非君也而君之。名之不正。孰大於是。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-03-03">
@@ -85,9 +85,10 @@
     <hanmun_text>
       <canon id="論語-子路-03-05">名不正則言不順。言不順則事不成。</canon>
       <commentary id="論語-子路-03-05-C01" commentator="朱熹">楊氏曰。名不當其實。則言不順。言不順。則無以考實而事不成。</commentary>
-      <sub_commentary id="論語-子路-03-05-C01-S01" commentator="陳櫟">新安陳氏曰。集註於正名。名不正。凡三以實字言。前云名實紊。此云名不當其實。又云無以考其實。蓋名當其實。則名正。名實紊則名不正。名者實之賓。實者名之主也。實字於名最緊切。○問言與事。似不相干涉。朱子曰。如一人被火。急取水來救始得。却敎他取火來。此便是言不順。如何得事成。○輒以兵拒父。以父爲賊。是多少不順。其何以爲國。何以臨民。</sub_commentary>
-      <sub_commentary id="論語-子路-03-05-C01-S02" commentator="饒魯">○雙峯饒氏曰。夫子謂必也正名。是事事皆要正名。君臣父子。固是正名中之大者。然不可專指此。大凡一事才不正名。便開口有礙。說不去了。旣說不去。如何行得去。</sub_commentary>
-      <sub_commentary id="論語-子路-03-05-C01-S03" commentator="吳迂">○吳氏曰。名正言順。卽下文禮樂之本。名正。禮也。言順。樂也。</sub_commentary>
+      <sub_commentary id="論語-子路-03-05-C01-S01" commentator="陳櫟">新安陳氏曰。集註於正名。名不正。凡三以實字言。前云名實紊。此云名不當其實。又云無以考其實。蓋名當其實。則名正。名實紊則名不正。名者實之賓。實者名之主也。實字於名最緊切。</sub_commentary>
+      <sub_commentary id="論語-子路-03-05-C01-S02" commentator="朱熹">○問言與事。似不相干涉。朱子曰。如一人被火。急取水來救始得。却敎他取火來。此便是言不順。如何得事成。○輒以兵拒父。以父爲賊。是多少不順。其何以爲國。何以臨民。</sub_commentary>
+      <sub_commentary id="論語-子路-03-05-C01-S03" commentator="饒魯">○雙峯饒氏曰。夫子謂必也正名。是事事皆要正名。君臣父子。固是正名中之大者。然不可專指此。大凡一事才不正名。便開口有礙。說不去了。旣說不去。如何行得去。</sub_commentary>
+      <sub_commentary id="論語-子路-03-05-C01-S04" commentator="吳迂">○吳氏曰。名正言順。卽下文禮樂之本。名正。禮也。言順。樂也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-03-06">
@@ -106,7 +107,7 @@
       <commentary id="論語-子路-03-07-C01" commentator="朱熹">程子曰。名實相須。一事苟。則其餘皆苟矣。</commentary>
       <sub_commentary id="論語-子路-03-07-C01-S01" commentator="陳櫟">新安陳氏曰。名。指名之言。實。指可行言。謂行事之實也。一事苟。謂言之苟。其餘皆苟。謂事不成。禮樂不興。刑罰不中也。夫子所謂名不正以下。是反說。名之必可言。照應前面名不正。則言不順。言之必可行。照應前面言不順。則事不成。此是正說。言無所苟。又反說。從名正言順來。蓋於言苟且。卽是名不正。言不順。其餘必無往而不苟且矣。</sub_commentary>
       <commentary id="論語-子路-03-07-C02" commentator="朱熹">○胡氏曰。衛世子蒯<annotation type="sound">苦怪反</annotation>聵<annotation type="sound">五怪反</annotation>。恥其母南子之淫亂。欲殺之。不果而出奔。</commentary>
-      <sub_commentary id="論語-子路-03-07-C02-S01" commentator="">左傳定公十四年。衛侯爲夫人南子本宋女召宋朝宋公子太子蒯聵過宋野。野人歌之曰。旣定爾婁豬求子豬也。喩南子。盍歸吾艾豭。艾。老也。貑。牡豕也。喩宋朝。太子羞之。謂戲許宜反陽速曰太子家臣從我而朝少君。少君見我。我顧。乃殺之。速曰諾。乃朝夫人。夫人見大子。大子三顧。速不進。夫人見其色。啼而走曰。蒯聵將殺余。公執其手以登臺。大子奔宋。盡逐其黨。</sub_commentary>
+      <sub_commentary id="論語-子路-03-07-C02-S01" commentator="">左傳定公十四年。衛侯爲夫人南子<annotation type="biographical">本宋女</annotation>召宋朝<annotation type="biographical">宋公子</annotation>太子蒯聵過宋野。野人歌之曰。旣定爾婁豬<annotation type="gloss">求子豬也。喩南子</annotation>。盍歸吾艾豭。<annotation type="gloss">艾。老也。貑。牡豕也。喩宋朝。</annotation>太子羞之。謂戲<annotation type="sound">許宜反</annotation>陽速曰<annotation type="biographical">太子家臣</annotation>從我而朝少君。少君見我。我顧。乃殺之。速曰諾。乃朝夫人。夫人見大子。大子三顧。速不進。夫人見其色。啼而走曰。蒯聵將殺余。公執其手以登臺。大子奔宋。盡逐其黨。</sub_commentary>
       <commentary id="論語-子路-03-07-C03" commentator="朱熹">靈公欲立公子郢<annotation type="sound">以幷反。</annotation><annotation type="biographical">靈公次子</annotation>。郢辭。公卒。夫人立之。又辭。乃立蒯聵之子輒。以拒蒯聵。</commentary>
       <sub_commentary id="論語-子路-03-07-C03-S01" commentator="">左傳哀公二年。初衛侯遊於郊。子南僕郢御車。公曰。余無子<annotation type="gloss">蒯聵奔</annotation>將立女。對曰。郢不足以辱社稷。君其改圖。衛靈公卒。夫人曰。命公子郢爲大子。君命也。對曰。郢異於他子<annotation type="gloss">言用意不同</annotation>。且君沒於吾手。若有之。郢必聞之。且亡人之子輒在。乃立輒。晉趙鞅納衛大子于戚。</sub_commentary>
       <commentary id="論語-子路-03-07-C04" commentator="朱熹">夫<annotation type="sound">音扶</annotation>蒯聵欲殺母。得罪於父。而輒據國以拒父。皆無父之人也。其不可有國也明矣。夫子爲政而以正名爲先。必將具其事之本末。告諸天王。請于方伯。命公子郢而立之。則人倫正。天理得。名正言順而事成矣。夫子告之之詳如此。而子路終不喩也。故事輒不去。卒死其難<annotation type="sound">去聲下同</annotation>。徒知食焉不避其難之爲義。而不知食輒之食爲非義也。</commentary>
@@ -126,7 +127,8 @@
     <hanmun_text>
       <canon id="論語-子路-04-02">樊遲出。子曰。小人哉。樊須也。</canon>
       <commentary id="論語-子路-04-02-C01" commentator="朱熹">小人。謂細民。孟子所謂小人之事者也。</commentary>
-      <sub_commentary id="論語-子路-04-02-C01-S01" commentator="陳櫟">新安陳氏曰。此小人。是以位而言者。下文集註云。禮義信。大人之事也。是自此小人上推廣而對言之。南軒曰。孟子所謂有大人之。事有小人之事。正本此意。○問古之聖賢。若大舜伊尹。皆躬耕畎畝。習農圃事。何聖人深斥樊遲。潛室陳氏曰。遇此時則習此事。遊聖人之門。所學者何事。</sub_commentary>
+      <sub_commentary id="論語-子路-04-02-C01-S01" commentator="陳櫟">新安陳氏曰。此小人。是以位而言者。下文集註云。禮義信。大人之事也。是自此小人上推廣而對言之。南軒曰。孟子所謂有大人之。事有小人之事。正本此意。</sub_commentary>
+      <sub_commentary id="論語-子路-04-02-C01-S02" commentator="朱熹">○問古之聖賢。若大舜伊尹。皆躬耕畎畝。習農圃事。何聖人深斥樊遲。潛室陳氏曰。遇此時則習此事。遊聖人之門。所學者何事。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-04-03">
@@ -176,8 +178,9 @@
       <commentary id="論語-子路-08-01-C02" commentator="朱熹">○楊氏曰。務爲全美。則累物而驕吝之心生。</commentary>
       <sub_commentary id="論語-子路-08-01-C02-S01" commentator="輔廣">慶源輔氏曰。居室務爲全美。是爲外物所累。得之則驕心生。失之則吝心生。</sub_commentary>
       <commentary id="論語-子路-08-01-C03" commentator="朱熹">公子荊。皆曰苟而已。則不以外物爲心。其欲易<annotation type="sound">去聲</annotation>足故也。</commentary>
-      <sub_commentary id="論語-子路-08-01-C03-S01" commentator="陳櫟">新安陳氏曰。楊氏只於苟字上。見有節不盡美之意。不見循序不欲速之意。必如上文朱子之說。則該備矣。○問公子荊善居室也。無甚高處。聖人稱善何也。朱子曰。常人居室不極其華麗。則墻傾壁倒。全不理會。子荊自合而完而美。循循有序。而又皆曰苟而已。初不以此累其心。在聖人德盛。此等事皆化了不足言。在公子荊能如此。故聖人稱之。○問公子荊。夫子止稱其居室之善如何。曰。此亦姑擧其一事之善而稱之。又安知其他無所長乎。</sub_commentary>
-      <sub_commentary id="論語-子路-08-01-C03-S02" commentator="長樂陳氏">○長樂陳氏曰。士庶之家多循理。世祿之家多怙侈。其勢然也。荊爲衛之公子。善於居室。而未始有累焉。此季札所以謂之君子也。</sub_commentary>
+      <sub_commentary id="論語-子路-08-01-C03-S01" commentator="陳櫟">新安陳氏曰。楊氏只於苟字上。見有節不盡美之意。不見循序不欲速之意。必如上文朱子之說。則該備矣。</sub_commentary>
+      <sub_commentary id="論語-子路-08-01-C03-S02" commentator="朱熹">○問公子荊善居室也。無甚高處。聖人稱善何也。朱子曰。常人居室不極其華麗。則墻傾壁倒。全不理會。子荊自合而完而美。循循有序。而又皆曰苟而已。初不以此累其心。在聖人德盛。此等事皆化了不足言。在公子荊能如此。故聖人稱之。○問公子荊。夫子止稱其居室之善如何。曰。此亦姑擧其一事之善而稱之。又安知其他無所長乎。</sub_commentary>
+      <sub_commentary id="論語-子路-08-01-C03-S03" commentator="陳祥道">○長樂陳氏曰。士庶之家多循理。世祿之家多怙侈。其勢然也。荊爲衛之公子。善於居室。而未始有累焉。此季札所以謂之君子也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-09-01">
@@ -209,9 +212,9 @@
       <commentary id="論語-子路-09-04-C02" commentator="朱熹">○胡氏曰。天生斯民。立之司牧。而寄以三事。</commentary>
       <sub_commentary id="論語-子路-09-04-C02-S01" commentator="輔廣">慶源輔氏曰。父生師敎君治。爲三事。○或曰。庶富敎是也。</sub_commentary>
       <commentary id="論語-子路-09-04-C03" commentator="朱熹">然自三代之後。能擧此職者。百無一二。漢之文明。唐之太宗。亦云庶且富矣。西京之敎無聞焉。<annotation type="gloss">前漢文帝都長安。是爲西京。</annotation>明帝。尊師重傅。臨雍拜老。宗戚子弟莫不受學。</commentary>
-      <sub_commentary id="論語-子路-09-04-C03-S01" commentator="">東漢禮儀志。明帝永平二年三月。上始帥羣臣躬養三老五更于辟雍。三老。老人知天地人之事。五更。老人知五行更代之事者。明帝紀三老。謂李躬年耆學明。五更謂桓榮授帝尙書也。辟雍。天子之學名。三老五更。皆齊于大學講堂。其日乘輿先到辟雍禮殿。御坐東廂。遣使者安車迎三老五更。安車。坐乘之車。以蒲裹輪。令老者坐而安穩也。天子迎于門屛交禮。報拜也。道自阼階。三老升自賓階。至階。天子揖如禮。三老升東面。三公設几。九卿正履。天子親袒割牲。執醬而饋。執爵而酳音胤。漱也。祝鯁在前。祝噎在後。老人食多鯁饐。故置人於前後祝之。使不鯁饐也。五更南面。三公進供。禮亦如之。明日皆詣闕謝恩。以見禮遇大尊顯故也。</sub_commentary>
+      <sub_commentary id="論語-子路-09-04-C03-S01" commentator="">東漢禮儀志。明帝永平二年三月。上始帥羣臣躬養三老五更于辟雍。<annotation type="gloss">三老。老人知天地人之事。五更。老人知五行更代之事者。明帝紀三老。謂李躬年耆學明。五更謂桓榮授帝尙書也。辟雍。天子之學名。</annotation>三老五更。皆齊于大學講堂。其日乘輿先到辟雍禮殿。御坐東廂。遣使者安車迎三老五更。<annotation type="gloss">安車。坐乘之車。以蒲裹輪。令老者坐而安穩也。</annotation>天子迎于門屛交禮。<annotation type="gloss">報拜也。</annotation>道自阼階。三老升自賓階。至階。天子揖如禮。三老升東面。三公設几。九卿正履。天子親袒割牲。執醬而饋。執爵而酳<annotation type="gloss">音胤。漱也。</annotation>祝鯁在前。祝噎在後。<annotation type="gloss">老人食多鯁饐。故置人於前後祝之。使不鯁饐也。</annotation>五更南面。三公進供。禮亦如之。明日皆詣闕謝恩。以見禮遇大尊顯故也。</sub_commentary>
       <commentary id="論語-子路-09-04-C04" commentator="朱熹">唐太宗。大召名儒。增廣生員。</commentary>
-      <sub_commentary id="論語-子路-09-04-C04-S01" commentator="">唐書儒學傳。貞觀六年。詔罷周公祠。初祀周公爲先聖。至此罷。更以孔子爲先聖。顔氏爲先師。盡召天下惇師考德以爲學官。數臨幸觀釋菜。命祭酒博士講論經義。賜以束帛。生能通一經者得署吏。廣學舍千二百區。諸生員至三千二百。自玄武屯營飛騎。皆給博士受經。能通一經者。聽入貢限。四方秀艾挾策負素。坌去聲集京師。文治煟于貴反勃興。於是新羅。高昌。百濟。吐蕃。高麗等。羣酋長並遣子弟入學。鼓笥踵堂者。凡八千餘人。紆侈袂。曳方履。誾誾秋秋。雖三代之盛。所未聞也。</sub_commentary>
+      <sub_commentary id="論語-子路-09-04-C04-S01" commentator="">唐書儒學傳。貞觀六年。詔罷周公祠。<annotation type="gloss">初祀周公爲先聖。至此罷。</annotation>更以孔子爲先聖。顔氏爲先師。盡召天下惇師考德以爲學官。數臨幸觀釋菜。命祭酒博士講論經義。賜以束帛。生能通一經者得署吏。廣學舍千二百區。諸生員至三千二百。自玄武屯營飛騎。皆給博士受經。能通一經者。聽入貢限。四方秀艾挾策負素。坌去聲集京師。文治煟<annotation type="sound">于貴反</annotation>勃興。於是新羅。高昌。百濟。吐蕃。高麗等。羣酋長並遣子弟入學。鼓笥踵堂者。凡八千餘人。紆侈袂。曳方履。誾誾秋秋。雖三代之盛。所未聞也。</sub_commentary>
       <commentary id="論語-子路-09-04-C05" commentator="朱熹">敎亦至矣。<annotation type="gloss">此下總說二君。</annotation>然而未知所以敎也。三代之敎。天子公卿。躬行於上。言行<annotation type="sound">去聲</annotation>政事。皆可師法。彼二君者。其能然乎。</commentary>
     </hanmun_text>
   </text_unit>
@@ -241,12 +244,14 @@
   <text_unit id="論語集註大全-子路-12-01">
     <hanmun_text>
       <canon id="論語-子路-12-01">○子曰。如有王者。必世而後仁。</canon>
-      <commentary id="論語-子路-12-01-C01" commentator="朱熹">王者。謂聖人受命而興也。三十年爲一世。<annotation type="gloss">說文。三十年爲一世。從世而曳長之。</annotation>仁。謂敎化浹<annotation type="sound">卽業反</annotation>也。程子曰。周自文武。至于成王而後。禮樂興。卽其效也。</commentary>
-      <sub_commentary id="論語-子路-12-01-C01-S01" commentator="朱熹">朱子曰。自己之仁而言之。這箇道理。浸灌透徹。自天下言之。擧一世之人。皆是這箇道理。浸灌透徹。○所以仁者。以其天理流行。融液洞徹。而無一物之不體也。擧一世而言。固無一人之不然。卽一人而言。又無一事之不然也。求之詩書。惟成康之世足以當之。</sub_commentary>
-      <sub_commentary id="論語-子路-12-01-C01-S02" commentator="饒魯">○雙峯饒氏曰。此仁字。是敎化浹洽。無一人不貫徹底意思。與其他仁字不同。蓋仁者以天地萬物爲一體。須漸民以仁。摩民以義。節民以禮。使其化薰蒸透徹。融液周徧。以至四海之內。無一人不歸於善。如人一身之間。生意貫徹。四肢百骸。無少痿痺相似。故謂之仁。且如堯舜之世。固是黎民於變。比屋可封。然苗頑猶未卽工。亦是堯舜之化未貫徹處。必三苗旣格。然後東漸西被。朔南曁聲敎無處不貫徹。方是堯舜致治之仁。</sub_commentary>
-      <commentary id="論語-子路-12-01-C02" commentator="朱熹">○或問三年必世。遲速不同。何也。程子曰。三年有成。謂法度紀綱。有成而化行也。漸<annotation type="sound">將廉反</annotation>民以仁。摩民以義。使之浹於肌膚。淪於骨髓。而禮樂可興。所謂仁也。此非積久。何以能致。</commentary>
-      <sub_commentary id="論語-子路-12-01-C02-S01" commentator="張栻">南軒張氏曰。使民皆由於仁。非仁心涵養之深。仁政薰陶之久。莫能然也。此則非善人所能及矣。</sub_commentary>
-      <sub_commentary id="論語-子路-12-01-C02-S02" commentator="胡炳文">○雲峯胡氏曰。勝殘去殺者。如能去人之疾。而使之不至於死者也。仁則如人元氣渾全。而自無疾者也。天下無一人非天理之融徹。無一處非天理之流通。故曰仁。</sub_commentary>
+      <commentary id="論語-子路-12-01-C01" commentator="朱熹">王者。謂聖人受命而興也。三十年爲一世。</commentary>
+      <sub_commentary id="論語-子路-12-01-C01-S01" commentator="">說文。三十年爲一世。從世而曳長之。</sub_commentary>
+      <commentary id="論語-子路-12-01-C02" commentator="朱熹">仁。謂敎化浹<annotation type="sound">卽業反</annotation>也。程子曰。周自文武。至于成王而後。禮樂興。卽其效也。</commentary>
+      <sub_commentary id="論語-子路-12-01-C02-S01" commentator="朱熹">朱子曰。自己之仁而言之。這箇道理。浸灌透徹。自天下言之。擧一世之人。皆是這箇道理。浸灌透徹。○所以仁者。以其天理流行。融液洞徹。而無一物之不體也。擧一世而言。固無一人之不然。卽一人而言。又無一事之不然也。求之詩書。惟成康之世足以當之。</sub_commentary>
+      <sub_commentary id="論語-子路-12-01-C02-S02" commentator="饒魯">○雙峯饒氏曰。此仁字。是敎化浹洽。無一人不貫徹底意思。與其他仁字不同。蓋仁者以天地萬物爲一體。須漸民以仁。摩民以義。節民以禮。使其化薰蒸透徹。融液周徧。以至四海之內。無一人不歸於善。如人一身之間。生意貫徹。四肢百骸。無少痿痺相似。故謂之仁。且如堯舜之世。固是黎民於變。比屋可封。然苗頑猶未卽工。亦是堯舜之化未貫徹處。必三苗旣格。然後東漸西被。朔南曁聲敎無處不貫徹。方是堯舜致治之仁。</sub_commentary>
+      <commentary id="論語-子路-12-01-C03" commentator="朱熹">○或問三年必世。遲速不同。何也。程子曰。三年有成。謂法度紀綱。有成而化行也。漸<annotation type="sound">將廉反</annotation>民以仁。摩民以義。使之浹於肌膚。淪於骨髓。而禮樂可興。所謂仁也。此非積久。何以能致。</commentary>
+      <sub_commentary id="論語-子路-12-01-C03-S01" commentator="張栻">南軒張氏曰。使民皆由於仁。非仁心涵養之深。仁政薰陶之久。莫能然也。此則非善人所能及矣。</sub_commentary>
+      <sub_commentary id="論語-子路-12-01-C03-S02" commentator="胡炳文">○雲峯胡氏曰。勝殘去殺者。如能去人之疾。而使之不至於死者也。仁則如人元氣渾全。而自無疾者也。天下無一人非天理之融徹。無一處非天理之流通。故曰仁。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-13-01">
@@ -304,10 +309,11 @@
   <text_unit id="論語集註大全-子路-15-05">
     <hanmun_text>
       <canon id="論語-子路-15-05">如其善而莫之違也。不亦善乎。如不善而莫之違也。不幾乎一言而喪邦乎。</canon>
-      <commentary id="論語-子路-15-05-C01" commentator="朱熹">范氏曰。如不善而莫之違。則忠言不至於耳。君日驕而臣日諂<annotation type="sound">丑驗反</annotation>。未有不喪邦者也。○謝氏曰。知爲君之難。則必敬謹以持之。唯其言而莫予違。則讒諂面諛之人至矣。邦未必遽興喪也。而興喪之源。分於此。然此非識微之君子。何足以知之。</commentary>
-      <sub_commentary id="論語-子路-15-05-C01-S01" commentator="胡寅">胡氏曰。幾。舊說或以爲近。或以爲微。近與不幾乎之義同。與若是其幾之幾不協。微則其文義皆不可讀。故不可從也。謝氏說邦未必遽興喪。則似以幾爲近。又曰興喪之源分於此。非識微者不足以知之。則又似以幾訓微。終取之者。豈以其大旨有所發明歟。</sub_commentary>
-      <sub_commentary id="論語-子路-15-05-C01-S02" commentator="饒魯">○雙峯饒氏曰。聖人說話直是平。無些子高低。謂一言便能興邦喪邦固不可。謂一言不可以興邦喪邦亦不可。又如唯其言而莫予違固不是。然善而莫之違猶自可。故又分兩股說。一輕一重之間。斟酌劑量。不令分毫有偏。</sub_commentary>
-      <sub_commentary id="論語-子路-15-05-C01-S03" commentator="吳迂">○吳氏曰。定公之問。亦可謂有意於治矣。使其能用夫子之言。兢兢業業。以媚己之人爲可畏。三子之徒庶其小悛。而魯其或興也。惜乎女樂之事。公旣欲之。而桓子又助成之。是亦言不善而莫之違之類。是以用夫子而不克終也。</sub_commentary>
+      <commentary id="論語-子路-15-05-C01" commentator="朱熹">范氏曰。如不善而莫之違。則忠言不至於耳。君日驕而臣日諂<annotation type="sound">丑驗反</annotation>。未有不喪邦者也。</commentary>
+      <commentary id="論語-子路-15-05-C02" commentator="朱熹">○謝氏曰。知爲君之難。則必敬謹以持之。唯其言而莫予違。則讒諂面諛之人至矣。邦未必遽興喪也。而興喪之源。分於此。然此非識微之君子。何足以知之。</commentary>
+      <sub_commentary id="論語-子路-15-05-C02-S01" commentator="胡寅">胡氏曰。幾。舊說或以爲近。或以爲微。近與不幾乎之義同。與若是其幾之幾不協。微則其文義皆不可讀。故不可從也。謝氏說邦未必遽興喪。則似以幾爲近。又曰興喪之源分於此。非識微者不足以知之。則又似以幾訓微。終取之者。豈以其大旨有所發明歟。</sub_commentary>
+      <sub_commentary id="論語-子路-15-05-C02-S02" commentator="饒魯">○雙峯饒氏曰。聖人說話直是平。無些子高低。謂一言便能興邦喪邦固不可。謂一言不可以興邦喪邦亦不可。又如唯其言而莫予違固不是。然善而莫之違猶自可。故又分兩股說。一輕一重之間。斟酌劑量。不令分毫有偏。</sub_commentary>
+      <sub_commentary id="論語-子路-15-05-C02-S03" commentator="吳迂">○吳氏曰。定公之問。亦可謂有意於治矣。使其能用夫子之言。兢兢業業。以媚己之人爲可畏。三子之徒庶其小悛。而魯其或興也。惜乎女樂之事。公旣欲之。而桓子又助成之。是亦言不善而莫之違之類。是以用夫子而不克終也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-16-01">
@@ -323,8 +329,9 @@
 </canon>
       <commentary id="論語-子路-16-02-C01" commentator="朱熹">被其澤則說。聞其風則來。然必近者說而後。遠者來也。</commentary>
       <sub_commentary id="論語-子路-16-02-C01-S01" commentator="張栻">南軒張氏曰。近者樂其澤。遠者慕其風。然未有澤不及於近。而能使人慕之者也。</sub_commentary>
-      <sub_commentary id="論語-子路-16-02-C01-S02" commentator="黃榦">○勉齋黃氏曰。此非有意於求其說且來也。有意於求其說且來。則必有不說不來者矣。行吾之所當行。而其效如此。乃所謂政。○或謂此章言其效。而不言其所以致之何也。吳氏曰。葉公。楚名臣。或不待贅言。使其再問。夫子必更有說。夫子入楚。接輿輩交議之。葉公雖能問。而不能相與反復也。豈不惜夫。</sub_commentary>
-      <sub_commentary id="論語-子路-16-02-C01-S03" commentator="陳櫟">○新安陳氏曰。近說遠來。皆政之驗。非媚於民而求其說也。失人心之事不行。而所行皆不咈民心之事。近者自說矣。遠者聞其風。卽聞近者說之風也。</sub_commentary>
+      <sub_commentary id="論語-子路-16-02-C01-S02" commentator="黃榦">○勉齋黃氏曰。此非有意於求其說且來也。有意於求其說且來。則必有不說不來者矣。行吾之所當行。而其效如此。乃所謂政。</sub_commentary>
+      <sub_commentary id="論語-子路-16-02-C01-S03" commentator="吳迂">○或謂此章言其效。而不言其所以致之何也。吳氏曰。葉公。楚名臣。或不待贅言。使其再問。夫子必更有說。夫子入楚。接輿輩交議之。葉公雖能問。而不能相與反復也。豈不惜夫。</sub_commentary>
+      <sub_commentary id="論語-子路-16-02-C01-S04" commentator="陳櫟">○新安陳氏曰。近說遠來。皆政之驗。非媚於民而求其說也。失人心之事不行。而所行皆不咈民心之事。近者自說矣。遠者聞其風。卽聞近者說之風也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-17-01">
@@ -337,7 +344,8 @@
       <sub_commentary id="論語-子路-17-01-C01-S03" commentator="饒魯">○雙峯饒氏曰。見小與欲速相因。纔要速成。便只是見得目前小小利便處。所以急要收效。若是胸中有遠大規模。自然是急不得。</sub_commentary>
       <commentary id="論語-子路-17-01-C02" commentator="朱熹">○程子曰。子張問政。子曰。居之無倦。行之以忠。子夏問政。子曰。無欲速。無見小利。子張。常過高而未仁。子夏之病。常在近小。故各以切己之事告之。</commentary>
       <sub_commentary id="論語-子路-17-01-C02-S01" commentator="輔廣">慶源輔氏曰。居之而易得倦。行之而不盡心。此過高而未仁之證也。欲速見小利。此近小而不及之證也。聖人之敎人。如良醫之治疾。藥雖不同。效則一也。</sub_commentary>
-      <sub_commentary id="論語-子路-17-01-C02-S02" commentator="陳櫟">○新安陳氏曰。過於高者。藥之以誠實。不及而近小者。藥之以寬大。皆以切己者告之也。○胡氏明仲曰。聖人之言。雖救子夏之失。然天下後世。皆可爲法。兩漢以來爲政者。皆未免欲速見小利之病也。</sub_commentary>
+      <sub_commentary id="論語-子路-17-01-C02-S02" commentator="陳櫟">○新安陳氏曰。過於高者。藥之以誠實。不及而近小者。藥之以寬大。皆以切己者告之也。</sub_commentary>
+      <sub_commentary id="論語-子路-17-01-C02-S03" commentator="胡寅">○胡氏明仲曰。聖人之言。雖救子夏之失。然天下後世。皆可爲法。兩漢以來爲政者。皆未免欲速見小利之病也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-18-01">
@@ -351,11 +359,13 @@
     <hanmun_text>
       <canon id="論語-子路-18-02">孔子曰。吾黨之直者。異於是。父爲子隱。子爲父隱。直在其中矣。<annotation type="sound">爲去聲。</annotation>
 </canon>
-      <commentary id="論語-子路-18-02-C01" commentator="朱熹">父子相隱。天理人情之至也。故不求爲直。而直在其中。○謝氏曰。順理爲直。父不爲子隱。子不爲父隱。於理順邪<annotation type="gloss">俗作耶</annotation>。瞽瞍殺人。舜竊負而逃。遵海濱而處<annotation type="sound">上聲</annotation>。當是時。愛親之心勝。其於直不直。何暇計哉。</commentary>
-      <sub_commentary id="論語-子路-18-02-C01-S01" commentator="朱熹">問父子相隱之說。朱子曰。邢氏引律大功以上。得相容隱。告言父祖者入十惡。以爲得此意。善乎其推言之也。諸說或本乎情。或本乎理。各有不同。今試以身處之。則所謂情者。蓋可體而易見。所謂理者。近於汎而不切。然徒徇夫易見之近情。而不要之以至正之公理。則人情之或邪或正。初無準則。若之何必順此。而皆可以爲直邪。苟順其情而皆可以謂之直。則霍光之夫婦。相隱可以爲直。而周公之兄弟。石碏之父子。皆咈其情。而反陷於曲矣。而可乎。</sub_commentary>
-      <sub_commentary id="論語-子路-18-02-C01-S02" commentator="胡寅">○胡氏曰。是曰是。非曰非。有謂有。無謂無曰直。直之常也。父爲子隱。子爲父隱。權也。故曰直在其中。非指隱以爲直也。如學以自脩。而祿在其中。亦然。蓋直躬。人之細行。父子人之大倫。伸一己之細行。傷人道之大倫。非天理也。父子主恩。委曲以全其恩。雖不得正謂之直。然亦理所當然。順理而行。不失其爲直也。葉公徒知一偏一曲之異乎人者爲高。夫子則合全體大用而觀之也。夫一偏一曲之高。非不足尙。於正理一有所虧。尙何言哉。</sub_commentary>
-      <sub_commentary id="論語-子路-18-02-C01-S03" commentator="饒魯">○雙峯饒氏曰。父子主恩。於理當相隱。於情亦當相隱。故以是順天理合人情。而直在其中。若是父子相證。則天理人情。兩有所乖。何取其爲直。集註順理爲直。是說理。愛親之心勝。是說情。○問父當爲子隱。而石碏莅殺子厚如何。陳氏曰。證父。家之私事。事主恩。故見父而不見他人。除亂。國之大事。事主義。故見君而不見其子。道理不可執一。當在父子。則父子重。當在君臣。則君臣重。爲子止孝。爲臣止忠。地位各不同也。</sub_commentary>
-      <sub_commentary id="論語-子路-18-02-C01-S04" commentator="吳迂">○吳氏曰。直。天理也。父子之親。又天理之大者也。二者相礙。則屈直以伸親。非不貴乎直也。當是時。父子之情勝。而直不直。固有所不知也。陳司敗以隱君之惡爲黨。葉公以證父之惡爲直。徒知直之爲公。黨之爲私。而君臣之義。父子之親。乃有不察。微夫子。則一偏一曲之說起。而仁義塞矣。</sub_commentary>
+      <commentary id="論語-子路-18-02-C01" commentator="朱熹">父子相隱。天理人情之至也。故不求爲直。而直在其中。</commentary>
+      <commentary id="論語-子路-18-02-C02" commentator="朱熹">○謝氏曰。順理爲直。父不爲子隱。子不爲父隱。於理順邪<annotation type="gloss">俗作耶</annotation>。瞽瞍殺人。舜竊負而逃。遵海濱而處<annotation type="sound">上聲</annotation>。當是時。愛親之心勝。其於直不直。何暇計哉。</commentary>
+      <sub_commentary id="論語-子路-18-02-C02-S01" commentator="朱熹">問父子相隱之說。朱子曰。邢氏引律大功以上。得相容隱。告言父祖者入十惡。以爲得此意。善乎其推言之也。諸說或本乎情。或本乎理。各有不同。今試以身處之。則所謂情者。蓋可體而易見。所謂理者。近於汎而不切。然徒徇夫易見之近情。而不要之以至正之公理。則人情之或邪或正。初無準則。若之何必順此。而皆可以爲直邪。苟順其情而皆可以謂之直。則霍光之夫婦。相隱可以爲直。而周公之兄弟。石碏之父子。皆咈其情。而反陷於曲矣。而可乎。</sub_commentary>
+      <sub_commentary id="論語-子路-18-02-C02-S02" commentator="胡寅">○胡氏曰。是曰是。非曰非。有謂有。無謂無曰直。直之常也。父爲子隱。子爲父隱。權也。故曰直在其中。非指隱以爲直也。如學以自脩。而祿在其中。亦然。蓋直躬。人之細行。父子人之大倫。伸一己之細行。傷人道之大倫。非天理也。父子主恩。委曲以全其恩。雖不得正謂之直。然亦理所當然。順理而行。不失其爲直也。葉公徒知一偏一曲之異乎人者爲高。夫子則合全體大用而觀之也。夫一偏一曲之高。非不足尙。於正理一有所虧。尙何言哉。</sub_commentary>
+      <sub_commentary id="論語-子路-18-02-C02-S03" commentator="饒魯">○雙峯饒氏曰。父子主恩。於理當相隱。於情亦當相隱。故以是順天理合人情。而直在其中。若是父子相證。則天理人情。兩有所乖。何取其爲直。集註順理爲直。是說理。愛親之心勝。是說情。</sub_commentary>
+      <sub_commentary id="論語-子路-18-02-C02-S04" commentator="陳櫟">○問父當爲子隱。而石碏莅殺子厚如何。陳氏曰。證父。家之私事。事主恩。故見父而不見他人。除亂。國之大事。事主義。故見君而不見其子。道理不可執一。當在父子。則父子重。當在君臣。則君臣重。爲子止孝。爲臣止忠。地位各不同也。</sub_commentary>
+      <sub_commentary id="論語-子路-18-02-C02-S05" commentator="吳迂">○吳氏曰。直。天理也。父子之親。又天理之大者也。二者相礙。則屈直以伸親。非不貴乎直也。當是時。父子之情勝。而直不直。固有所不知也。陳司敗以隱君之惡爲黨。葉公以證父之惡爲直。徒知直之爲公。黨之爲私。而君臣之義。父子之親。乃有不察。微夫子。則一偏一曲之說起。而仁義塞矣。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-19-01">
@@ -392,9 +402,11 @@
     <hanmun_text>
       <canon id="論語-子路-20-02">曰。敢問其次。曰。宗族稱孝焉。鄕黨稱弟焉。<annotation type="sound">弟去聲。</annotation>
 </canon>
-      <commentary id="論語-子路-20-02-C01" commentator="朱熹">此。本立而材不足者。<annotation type="gloss">有孝弟爲本立。此外無材可見。</annotation>故爲其次。</commentary>
-      <sub_commentary id="論語-子路-20-02-C01-S01" commentator="朱熹">朱子曰。孝弟豈不是第一等人。而聖人未以爲士之上者。僅能使其身無過。而無益於人之國。守一夫之私行。而不能廣其固有之良心也。</sub_commentary>
-      <sub_commentary id="論語-子路-20-02-C01-S02" commentator="饒魯">○雙峯饒氏曰。行己有恥。是事事不苟且。孝弟固是行之大者。然只是士行中之一端。而又無其能。故以爲士之次。</sub_commentary>
+      <commentary id="論語-子路-20-02-C01" commentator="朱熹">此。本立而材不足者。</commentary>
+      <sub_commentary id="論語-子路-20-02-C01-S01" commentator="">有孝弟爲本立。此外無材可見。</sub_commentary>
+      <commentary id="論語-子路-20-02-C02" commentator="朱熹">故爲其次。</commentary>
+      <sub_commentary id="論語-子路-20-02-C02-S01" commentator="朱熹">朱子曰。孝弟豈不是第一等人。而聖人未以爲士之上者。僅能使其身無過。而無益於人之國。守一夫之私行。而不能廣其固有之良心也。</sub_commentary>
+      <sub_commentary id="論語-子路-20-02-C02-S02" commentator="饒魯">○雙峯饒氏曰。行己有恥。是事事不苟且。孝弟固是行之大者。然只是士行中之一端。而又無其能。故以爲士之次。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-20-03">
@@ -411,15 +423,17 @@
     <hanmun_text>
       <canon id="論語-子路-20-04">曰。今之從政者。何如。子曰。噫。斗筲之人。何足算也。<annotation type="sound">筲所交反。算亦作筭。悉亂反。</annotation>
 </canon>
-      <commentary id="論語-子路-20-04-C01" commentator="朱熹">今之從政者。蓋如魯三家之屬。噫。心不平聲。斗。量<annotation type="sound">去聲</annotation>名。容十升。筲。竹器。容斗二升。斗筲之人。言鄙細也。算。數<annotation type="sound">上聲</annotation>也。子貢之問每下。故夫子以是警之。○程子曰。子貢之意。蓋欲爲皎皎之行<annotation type="sound">去聲</annotation>聞於人者。夫子告之。皆篤實自得之事。</commentary>
-      <sub_commentary id="論語-子路-20-04-C01-S01" commentator="朱熹">問程子謂子貢欲爲皎皎之行。是如此否。朱子曰。子貢平日雖有此意思。然這章却是他大段平實了。渠見行己有恥。使不辱命。不是些小事。故又問其次。凡此節次。皆是要向平實處做工夫。每問皆下。到下面問今之從政者。却問錯了。聖人便與他截斷。</sub_commentary>
+      <commentary id="論語-子路-20-04-C01" commentator="朱熹">今之從政者。蓋如魯三家之屬。噫。心不平聲。斗。量<annotation type="sound">去聲</annotation>名。容十升。筲。竹器。容斗二升。斗筲之人。言鄙細也。算。數<annotation type="sound">上聲</annotation>也。子貢之問每下。故夫子以是警之。</commentary>
+      <commentary id="論語-子路-20-04-C02" commentator="朱熹">○程子曰。子貢之意。蓋欲爲皎皎之行<annotation type="sound">去聲</annotation>聞於人者。夫子告之。皆篤實自得之事。</commentary>
+      <sub_commentary id="論語-子路-20-04-C02-S01" commentator="朱熹">問程子謂子貢欲爲皎皎之行。是如此否。朱子曰。子貢平日雖有此意思。然這章却是他大段平實了。渠見行己有恥。使不辱命。不是些小事。故又問其次。凡此節次。皆是要向平實處做工夫。每問皆下。到下面問今之從政者。却問錯了。聖人便與他截斷。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-21-01">
     <hanmun_text>
       <canon id="論語-子路-21-01">○子曰。不得中行而與之。必也狂狷乎。狂者。進取。狷者。有所不爲也。</canon>
       <commentary id="論語-子路-21-01-C01" commentator="朱熹">行。道也。</commentary>
-      <sub_commentary id="論語-子路-21-01-C01-S01" commentator="張栻">南軒張氏曰。中行。謂中道上行者。○胡氏曰。道。猶路也。故行亦道也。</sub_commentary>
+      <sub_commentary id="論語-子路-21-01-C01-S01" commentator="張栻">南軒張氏曰。中行。謂中道上行者。</sub_commentary>
+      <sub_commentary id="論語-子路-21-01-C01-S02" commentator="胡寅">○胡氏曰。道。猶路也。故行亦道也。</sub_commentary>
       <commentary id="論語-子路-21-01-C02" commentator="朱熹">狂者。志極高而行<annotation type="sound">去聲下同</annotation>不掩。狷者。知未及而守有餘。</commentary>
       <sub_commentary id="論語-子路-21-01-C02-S01" commentator="朱熹">朱子曰。狂者知之過。狷者行之過。</sub_commentary>
       <sub_commentary id="論語-子路-21-01-C02-S02" commentator="饒魯">○雙峯饒氏曰。行不掩。非全然行不顧言。如說得十分。只行得五七分。這五七分。蓋那十分不過耳。</sub_commentary>
@@ -491,12 +505,16 @@
     <hanmun_text>
       <canon id="論語-子路-25-01">○子曰。君子。易事而難說也。說之不以道。不說也。及其使人也。器之。小人。難事而易說也。說之雖不以道。說也。及其使人也。求備焉。<annotation type="sound">易去聲。說音悅。</annotation>
 </canon>
-      <commentary id="論語-子路-25-01-C01" commentator="朱熹">器之。謂隨其材器而使之也。君子之心。公而恕。<annotation type="gloss">公。故難說。恕。故易事。</annotation>小人之心。私而刻。<annotation type="gloss">私。故易說。刻。故難事。</annotation>天理人欲之間。每相反而已矣。</commentary>
-      <sub_commentary id="論語-子路-25-01-C01-S01" commentator="朱熹">朱子曰。君子無許多勞攘。故易事。小人便愛些便宜。人便從那罅縫去處奉他。故易說。</sub_commentary>
-      <sub_commentary id="論語-子路-25-01-C01-S02" commentator="張栻">○南軒張氏曰。易事者。平恕之心也。難說者。正大之情也。其所說者。義理而已。而非說人之說己也。故說之不以道。則不說。與人爲善。而取之不求備。故使人則器之。若小人。則徇於一己之私而已。故順己則喜。而不察其非道也。勝己則忌。而惟欲責其全也。此公私之分也。</sub_commentary>
-      <sub_commentary id="論語-子路-25-01-C01-S03" commentator="馮椅">○厚齋馮氏曰。君子小人。蓋指當時卿大夫之得政者而言。</sub_commentary>
-      <sub_commentary id="論語-子路-25-01-C01-S04" commentator="饒魯">○雙峯饒氏曰。說不以道不說。是難說。器之是易事。說不以道亦說。是易說。求備。是難事。</sub_commentary>
-      <sub_commentary id="論語-子路-25-01-C01-S05" commentator="輔廣">○慶源輔氏曰。君子持己之道甚嚴。而待人之心甚恕。小人治己之方甚寬。而責人之意甚刻。君子說人之順理。小人說人之順己。君子貴重人材。隨才器而使之。而天下無不可用之人。小人輕視人才。故求全責備。而卒至無可用之人。</sub_commentary>
+      <commentary id="論語-子路-25-01-C01" commentator="朱熹">器之。謂隨其材器而使之也。君子之心。公而恕。</commentary>
+      <sub_commentary id="論語-子路-25-01-C01-S01" commentator="">公。故難說。恕。故易事。</sub_commentary>
+      <commentary id="論語-子路-25-01-C02" commentator="朱熹">小人之心。私而刻。</commentary>
+      <sub_commentary id="論語-子路-25-01-C02-S01" commentator="">私。故易說。刻。故難事。</sub_commentary>
+      <commentary id="論語-子路-25-01-C03" commentator="朱熹">天理人欲之間。每相反而已矣。</commentary>
+      <sub_commentary id="論語-子路-25-01-C03-S01" commentator="朱熹">朱子曰。君子無許多勞攘。故易事。小人便愛些便宜。人便從那罅縫去處奉他。故易說。</sub_commentary>
+      <sub_commentary id="論語-子路-25-01-C03-S02" commentator="張栻">○南軒張氏曰。易事者。平恕之心也。難說者。正大之情也。其所說者。義理而已。而非說人之說己也。故說之不以道。則不說。與人爲善。而取之不求備。故使人則器之。若小人。則徇於一己之私而已。故順己則喜。而不察其非道也。勝己則忌。而惟欲責其全也。此公私之分也。</sub_commentary>
+      <sub_commentary id="論語-子路-25-01-C03-S03" commentator="馮椅">○厚齋馮氏曰。君子小人。蓋指當時卿大夫之得政者而言。</sub_commentary>
+      <sub_commentary id="論語-子路-25-01-C03-S04" commentator="饒魯">○雙峯饒氏曰。說不以道不說。是難說。器之是易事。說不以道亦說。是易說。求備。是難事。</sub_commentary>
+      <sub_commentary id="論語-子路-25-01-C03-S05" commentator="輔廣">○慶源輔氏曰。君子持己之道甚嚴。而待人之心甚恕。小人治己之方甚寬。而責人之意甚刻。君子說人之順理。小人說人之順己。君子貴重人材。隨才器而使之。而天下無不可用之人。小人輕視人才。故求全責備。而卒至無可用之人。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-26-01">
@@ -515,19 +533,24 @@
       <commentary id="論語-子路-27-01-C01" commentator="朱熹">程子曰。木者。質樸。訥者。遲鈍。四者。質之近乎仁者也。楊氏曰。剛毅則不屈於物欲。木訥則不至於外馳。故近仁。</commentary>
       <sub_commentary id="論語-子路-27-01-C01-S01" commentator="朱熹">朱子曰。剛是體質堅强。不軟不屈。毅却有奮發作興氣象。○近仁之說。原聖人之意。非是敎人於此體仁。乃是言如此之人。於求仁爲近耳。雖有此質。正須實下求仁工夫。乃可實見近處。未能如此。卽須矯揉到此地位。然後於仁爲近。可下工夫。若只守却剛毅木訥四字。要想象思量出仁體來。則無是理也。</sub_commentary>
       <sub_commentary id="論語-子路-27-01-C01-S02" commentator="黃榦">○勉齋黃氏曰。剛。强勁。毅。堅忍。</sub_commentary>
-      <sub_commentary id="論語-子路-27-01-C01-S03" commentator="胡寅">○胡氏曰。剛毅則有堅强不已之意。木訥則無巧令必飾之資。故於仁爲近。然非論其問學工夫。卽其資禀而言也。資禀之近。若合於仁矣。未可以爲仁也。蓋仁雖出於天生之本然。唯上智之資氣命於理。自然合於中和。而不墮於一偏。其不屈於物欲。固剛毅矣。然待人接物。未嘗不溫然而和順也。其不至於外馳。固木訥矣。然威儀文辭。未嘗不粲然而宣明也。若資質之美。則拘於一偏而已。大約言之。固於仁爲近。由學者言之。必庶幾其全體可也。○王氏曰。剛必無欲。毅必能行。木無令色。訥無巧言。</sub_commentary>
-      <sub_commentary id="論語-子路-27-01-C01-S04" commentator="胡炳文">○雲峯胡氏曰。四者。天資之近仁者也。加以學力。則不止於近矣。</sub_commentary>
-      <sub_commentary id="論語-子路-27-01-C01-S05" commentator="陳櫟">○新安陳氏曰。反觀之。則柔脆華辨之遠於仁可知矣。</sub_commentary>
+      <sub_commentary id="論語-子路-27-01-C01-S03" commentator="胡寅">○胡氏曰。剛毅則有堅强不已之意。木訥則無巧令必飾之資。故於仁爲近。然非論其問學工夫。卽其資禀而言也。資禀之近。若合於仁矣。未可以爲仁也。蓋仁雖出於天生之本然。唯上智之資氣命於理。自然合於中和。而不墮於一偏。其不屈於物欲。固剛毅矣。然待人接物。未嘗不溫然而和順也。其不至於外馳。固木訥矣。然威儀文辭。未嘗不粲然而宣明也。若資質之美。則拘於一偏而已。大約言之。固於仁爲近。由學者言之。必庶幾其全體可也。</sub_commentary>
+      <sub_commentary id="論語-子路-27-01-C01-S04" commentator="王回">○王氏曰。剛必無欲。毅必能行。木無令色。訥無巧言。</sub_commentary>
+      <sub_commentary id="論語-子路-27-01-C01-S05" commentator="胡炳文">○雲峯胡氏曰。四者。天資之近仁者也。加以學力。則不止於近矣。</sub_commentary>
+      <sub_commentary id="論語-子路-27-01-C01-S06" commentator="陳櫟">○新安陳氏曰。反觀之。則柔脆華辨之遠於仁可知矣。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-28-01">
     <hanmun_text>
       <canon id="論語-子路-28-01">○子路問曰。何如。斯可謂之士矣。子曰。切切偲偲。怡怡如也。可謂士矣。朋友。切切偲偲。兄弟。怡怡。</canon>
-      <commentary id="論語-子路-28-01-C01" commentator="朱熹">胡氏曰。切切。懇到也。偲偲。詳勉也。怡怡。和悅也。皆子路所不足。故告之。又恐其混於所施。則兄弟有賊恩之禍。<annotation type="gloss">兄弟切偲。則易賊恩。</annotation>朋友有善柔之損。<annotation type="gloss">朋友怡怡。則失於善柔。</annotation>故又別<annotation type="sound">必列反</annotation>而言之。</commentary>
-      <sub_commentary id="論語-子路-28-01-C01-S01" commentator="朱熹">朱子曰。切切者。敎告懇惻。而不揚其過。偲偲者。勸勉詳盡。而不强其從。二者皆有忠愛之誠。而無勁訐之害。○懇到有苦切之意。然一向如此。而無浸灌之意。又不可。須詳細相勉。如此方有相親之意。○聖人見子路有粗暴底氣象。故告之以此。又恐子路一向和悅去了。又告之以朋友。則切切偲偲。兄弟則怡怡。聖人之言。是恁地密。</sub_commentary>
-      <sub_commentary id="論語-子路-28-01-C01-S02" commentator="黃榦">○勉齋黃氏曰。所謂士者。陶泳於詩書禮義之澤。必有溫良和厚之氣。此士之正也。至於發强剛毅。則亦隨事而著見耳。子路負行行之氣。而不能以自克。則切偲怡怡之意常少。故夫子箴之。</sub_commentary>
-      <sub_commentary id="論語-子路-28-01-C01-S03" commentator="饒魯">○雙峯饒氏曰。切切偲偲怡怡如也。只是一句總言士之爲士。其氣象當如此。下文又分別其義。</sub_commentary>
-      <sub_commentary id="論語-子路-28-01-C01-S04" commentator="蔡模">○覺軒蔡氏曰。黃氏云。爵有五。士居其列。民有四。士爲之先。謂之士者。誠可貴也。士之爲貴何哉。以其記誦之多。文辭之工耶。則由與賜優爲之矣。而二子乃汲汲然以士爲問何也。至夫子所以答之者。不過於行己事君。入孝出悌。言信行果。與夫處兄弟朋友之間又何耶。人之大倫五。父子也。君臣也。兄弟也。夫婦也。朋友之交也。舜命契。爲司徒。必先於敷五敎。三代之學。所以明人倫。則謂之士者。捨是何急焉。後世則不然。父兄之所告詔。師友之所訓誨。有司之所論選。記誦而已爾。人道之大端。不暇講也。如是則謂之士。其果可以當此名耶。謂之可貴。未見其眞可貴也。</sub_commentary>
+      <commentary id="論語-子路-28-01-C01" commentator="朱熹">胡氏曰。切切。懇到也。偲偲。詳勉也。怡怡。和悅也。皆子路所不足。故告之。又恐其混於所施。則兄弟有賊恩之禍。</commentary>
+      <sub_commentary id="論語-子路-28-01-C01-S01" commentator="">兄弟切偲。則易賊恩。</sub_commentary>
+      <commentary id="論語-子路-28-01-C02" commentator="朱熹">朋友有善柔之損。</commentary>
+      <sub_commentary id="論語-子路-28-01-C02-S01" commentator="">朋友怡怡。則失於善柔。</sub_commentary>
+      <commentary id="論語-子路-28-01-C03" commentator="朱熹">故又別<annotation type="sound">必列反</annotation>而言之。</commentary>
+      <sub_commentary id="論語-子路-28-01-C03-S01" commentator="朱熹">朱子曰。切切者。敎告懇惻。而不揚其過。偲偲者。勸勉詳盡。而不强其從。二者皆有忠愛之誠。而無勁訐之害。○懇到有苦切之意。然一向如此。而無浸灌之意。又不可。須詳細相勉。如此方有相親之意。○聖人見子路有粗暴底氣象。故告之以此。又恐子路一向和悅去了。又告之以朋友。則切切偲偲。兄弟則怡怡。聖人之言。是恁地密。</sub_commentary>
+      <sub_commentary id="論語-子路-28-01-C03-S02" commentator="黃榦">○勉齋黃氏曰。所謂士者。陶泳於詩書禮義之澤。必有溫良和厚之氣。此士之正也。至於發强剛毅。則亦隨事而著見耳。子路負行行之氣。而不能以自克。則切偲怡怡之意常少。故夫子箴之。</sub_commentary>
+      <sub_commentary id="論語-子路-28-01-C03-S03" commentator="饒魯">○雙峯饒氏曰。切切偲偲怡怡如也。只是一句總言士之爲士。其氣象當如此。下文又分別其義。</sub_commentary>
+      <sub_commentary id="論語-子路-28-01-C03-S04" commentator="蔡模">○覺軒蔡氏曰。黃氏云。爵有五。士居其列。民有四。士爲之先。謂之士者。誠可貴也。士之爲貴何哉。以其記誦之多。文辭之工耶。則由與賜優爲之矣。而二子乃汲汲然以士爲問何也。至夫子所以答之者。不過於行己事君。入孝出悌。言信行果。與夫處兄弟朋友之間又何耶。人之大倫五。父子也。君臣也。兄弟也。夫婦也。朋友之交也。舜命契。爲司徒。必先於敷五敎。三代之學。所以明人倫。則謂之士者。捨是何急焉。後世則不然。父兄之所告詔。師友之所訓誨。有司之所論選。記誦而已爾。人道之大端。不暇講也。如是則謂之士。其果可以當此名耶。謂之可貴。未見其眞可貴也。</sub_commentary>
     </hanmun_text>
   </text_unit>
   <text_unit id="論語集註大全-子路-29-01">
